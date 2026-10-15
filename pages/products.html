@@ -43,3 +43,42 @@
       </div>
     </nav>
   </header>
+<!-- Nội dung chính & Bộ lọc -->
+  <main class="py-5">
+    <div class="container">
+      <div class="row align-items-center mb-4">
+        <div class="col-lg-5 mb-3 mb-lg-0">
+          <h2 class="font-weight-bold section-title mb-1">Danh Mục Gói Giải Pháp</h2>
+          <p class="text-muted mb-0">Dữ liệu nạp động từ file JSON thông qua AJAX / Fetch API</p>
+        </div>
+        <div class="col-lg-7">
+          <div class="filter-wrapper">
+            <input type="text" id="searchInput" class="form-control filter-item" placeholder="Tìm kiếm gói giải pháp...">
+            <select id="categoryFilter" class="form-control custom-select filter-item">
+              <option value="all">Tất cả danh mục</option>
+              <option value="saving">Tiết kiệm tích lũy</option>
+              <option value="loan">Tín dụng học tập</option>
+              <option value="card">Thẻ sinh viên</option>
+              <option value="digital">Ngân hàng số</option>
+            </select>
+            <select id="sortBy" class="form-control custom-select filter-item">
+              <option value="default">Sắp xếp mặc định</option>
+              <option value="rate-asc">Lãi suất tăng dần</option>
+              <option value="rate-desc">Lãi suất giảm dần</option>
+              <option value="name-asc">Tên A-Z</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Vùng hiển thị thẻ Card sản phẩm (nạp tự động qua main.js) -->
+      <div class="row" id="productCardGrid">
+        <div class="col-12 text-center py-5">
+          <div class="spinner-border text-primary" role="status">
+            <span class="sr-only">Đang tải dữ liệu sản phẩm...</span>
+          </div>
+          <p class="text-muted mt-2">Đang kết nối kho dữ liệu UniFin...</p>
+        </div>
+      </div>
+    </div>
+  </main>
