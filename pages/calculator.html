@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Công Cụ Tính Lãi Suất & Khoản Vay Mô Phỏng - UniFin</title>
+  <!-- Bootstrap 4 CSS CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <!-- Cảnh báo dữ liệu giả định bắt buộc -->
+  <div class="disclaimer-banner text-center">
+    <strong>Thông báo học tập:</strong> Mọi dữ liệu về lãi suất, khoản vay và biểu phí trên UNIFIN đều là dữ liệu mô phỏng phục vụ học tập, không phải dịch vụ tài chính thực tế.
+  </div>
+
+  <!-- Header & Navigation -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom py-2">
+      <div class="container">
+        <a class="navbar-brand font-weight-bold" href="../index.html">
+          <span style="color: var(--secondary-color);">UNI</span>FIN
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCalc" aria-controls="navbarCalc" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarCalc">
+          <ul class="navbar-nav mr-auto">
+            <li class="nav-item"><a class="nav-link" href="../index.html">Trang chủ</a></li>
+            <li class="nav-item"><a class="nav-link" href="products.html">Sản phẩm số</a></li>
+            <li class="nav-item active"><a class="nav-link" href="calculator.html">Công cụ tài chính</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Đăng ký tư vấn</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">Về dự án</a></li>
+          </ul>
+          <div class="d-flex align-items-center">
+            <button class="btn btn-sm btn-outline-light mr-2" id="themeToggleBtn">🌙 Tối</button>
+            <a href="contact.html" class="btn btn-sm btn-unifin">Mở tài khoản ngay</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Nội dung chính -->
+  <main class="py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h1 class="font-weight-bold section-title">Mô Phỏng Kế Hoạch Trả Nợ & Tích Lũy</h1>
+        <p class="text-muted">Áp dụng công thức Dư nợ giảm dần theo chuẩn quy định ngân hàng số.</p>
+      </div>
+
+      <div class="row">
+        <!-- Form nhập tham số -->
+        <div class="col-lg-4 mb-4">
+          <div class="card p-4 shadow-sm border-0 bg-white">
+            <h5 class="font-weight-bold mb-3 text-primary">Thông số khoản vay</h5>
+            <form id="loanCalculatorForm">
+              <div class="form-group">
+                <label for="loanAmount">Số tiền vay (VNĐ):</label>
+                <input type="number" id="loanAmount" class="form-control" value="20000000" min="1000000" step="500000" required>
+              </div>
+              <div class="form-group">
+                <label for="loanRate">Lãi suất năm (%):</label>
+                <input type="number" id="loanRate" class="form-control" value="8.5" min="1" max="30" step="0.1" required>
+              </div>
+              <div class="form-group">
+                <label for="loanMonths">Thời gian vay (tháng):</label>
+                <select id="loanMonths" class="form-control custom-select">
+                  <option value="6">6 tháng</option>
+                  <option value="12" selected>12 tháng</option>
+                  <option value="18">18 tháng</option>
+                  <option value="24">24 tháng</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn-unifin btn-block py-2">Bắt đầu tính toán</button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Khung hiển thị biểu đồ & kết quả -->
+        <div class="col-lg-8">
+          <div id="calcResultBox">
+            <div class="row mb-4">
+              <div class="col-md-4 mb-2 mb-md-0">
+                <div class="p-3 bg-white border rounded text-center">
+                  <small class="text-muted">Tổng nợ gốc</small>
+                  <h6 class="font-weight-bold text-primary mb-0 mt-1" id="resTotalPrincipal">0 đ</h6>
+                </div>
+              </div>
+              <div class="col-md-4 mb-2 mb-md-0">
+                <div class="p-3 bg-white border rounded text-center">
+                  <small class="text-muted">Tổng tiền lãi</small>
+                  <h6 class="font-weight-bold text-danger mb-0 mt-1" id="resTotalInterest">0 đ</h6>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="p-3 bg-white border rounded text-center">
+                  <small class="text-muted">Tổng gốc + lãi</small>
+                  <h6 class="font-weight-bold text-success mb-0 mt-1" id="resTotalPayment">0 đ</h6>
+                </div>
+              </div>
+            </div>
+
+            <!-- Khung biểu đồ co giãn tỷ lệ chuẩn -->
+            <div class="card p-3 mb-4 shadow-sm border-0 bg-white">
+              <div class="chart-container-responsive">
+                <canvas id="financeChart"></canvas>
+              </div>
+            </div>
+
+            <!-- Bảng lịch chi trả chi tiết -->
+            <div class="card p-3 shadow-sm border-0 bg-white">
+              <h5 class="font-weight-bold mb-3">Lịch chi trả từng kỳ (Amortization Schedule)</h5>
+              <div class="table-responsive" style="max-height: 320px;">
+                <table class="table table-sm table-hover small mb-0">
+                  <thead class="thead-light">
+                    <tr>
+                      <th>Kỳ</th>
+                      <th>Tiền gốc</th>
+                      <th>Tiền lãi</th>
+                      <th>Tổng trả kỳ</th>
+                      <th>Dư nợ còn lại</th>
+                    </tr>
+                  </thead>
+                  <tbody id="scheduleTableBody">
+                    <tr>
+                      <td>Kỳ 1</td>
+                      <td>1.666.667 đ</td>
+                      <td>141.667 đ</td>
+                      <td>1.808.334 đ</td>
+                      <td>18.333.333 đ</td>
+                    </tr>
+                    <tr>
+                      <td>Kỳ 2</td>
+                      <td>1.666.667 đ</td>
+                      <td>129.861 đ</td>
+                      <td>1.796.528 đ</td>
+                      <td>16.666.666 đ</td>
+                    </tr>
+                    <tr>
+                      <td>Kỳ 3</td>
+                      <td>1.666.667 đ</td>
+                      <td>118.056 đ</td>
+                      <td>1.784.723 đ</td>
+                      <td>14.999.999 đ</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer Semantic -->
+  <footer class="bg-dark text-white py-4 mt-auto">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <h5 class="font-weight-bold text-warning">DỰ ÁN HỌC THUẬT UNIFIN</h5>
+          <p class="small text-muted mb-0">Học phần: Thiết kế Web (IS19A) - Khoa Hệ thống Thông tin & Kinh tế số, Học viện Ngân hàng.</p>
+          <p class="small text-muted">Dữ liệu hoàn toàn mô phỏng, không lưu trữ thông tin thực tế của khách hàng.</p>
+        </div>
+        <div class="col-md-3 mb-3">
+          <h6 class="font-weight-bold text-light">Liên kết nhanh</h6>
+          <ul class="list-unstyled small">
+            <li><a href="products.html" class="text-muted">Danh mục giải pháp</a></li>
+            <li><a href="calculator.html" class="text-muted">Công cụ lập kế hoạch</a></li>
+            <li><a href="about.html" class="text-muted">Ý tưởng khởi nghiệp</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3 mb-3">
+          <h6 class="font-weight-bold text-light">Đội ngũ thực hiện</h6>
+          <p class="small text-muted mb-1 font-weight-bold">Nhóm Seek - IS19A</p><p class="small text-muted mb-0">Thành viên: Nguyễn Văn Bảo, Nguyễn Minh Phúc, Phạm Hữu Bách, Vũ Tuấn Mạnh</p>
+          <p class="small text-muted">Hà Nội, 2026</p>
+        </div>
+      </div>
+      <div class="border-top border-secondary pt-3 text-center small text-muted">
+        &copy; 2026 UNIFIN Project. Bản quyền thuộc về Nhóm dự án IS19A.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts hỗ trợ Bootstrap, Theme Toggle và Engine tính toán -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <!-- <script src="../assets/js/calculator.js"></script> -->
+</body>
+</html>
