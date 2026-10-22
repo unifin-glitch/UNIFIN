@@ -11,101 +11,104 @@
 </head>
 <body>
 
-    <!-- Cảnh báo dữ liệu giả định bắt buộc -->
+  <!-- Cảnh báo dữ liệu giả định bắt buộc -->
   <div class="disclaimer-banner text-center">
     <strong>Thông báo học tập:</strong> Mọi dữ liệu về lãi suất, khoản vay và biểu phí trên UNIFIN đều là dữ liệu mô phỏng phục vụ học tập, không phải dịch vụ tài chính thực tế.
   </div>
 
   <!-- Header & Navigation -->
-   <header>
+  <header>
     <nav class="navbar navbar-expand-lg navbar-dark navbar-custom py-2">
       <div class="container">
-        <a class="navbar-brand font-weight-bold" href="index.html">
+        <a class="navbar-brand font-weight-bold" href="../index.html">
           <span style="color: var(--secondary-color);">UNI</span>FIN
         </a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#aboutNavbar" aria-controls="aboutNavbar" aria-expanded="false" aria-label="Toggle navigation">
           <span class="navbar-toggler-icon"></span>
         </button>
 
-        <div class="collapse navbar-collapse" id="mainNavbar">
+        <div class="collapse navbar-collapse" id="aboutNavbar">
           <ul class="navbar-nav mr-auto">
-            <li class="nav-item active"><a class="nav-link" href="index.html">Trang chủ</a></li>
-            <li class="nav-item"><a class="nav-link" href="pages/products.html">Sản phẩm số</a></li>
-            <li class="nav-item"><a class="nav-link" href="pages/calculator.html">Công cụ tài chính</a></li>
-            <li class="nav-item"><a class="nav-link" href="pages/contact.html">Đăng ký tư vấn</a></li>
-            <li class="nav-item"><a class="nav-link" href="pages/about.html">Về dự án</a></li>
+            <li class="nav-item"><a class="nav-link" href="../index.html">Trang chủ</a></li>
+            <li class="nav-item"><a class="nav-link" href="products.html">Sản phẩm số</a></li>
+            <li class="nav-item"><a class="nav-link" href="calculator.html">Công cụ tài chính</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Đăng ký tư vấn</a></li>
+            <li class="nav-item active"><a class="nav-link" href="about.html">Về dự án</a></li>
           </ul>
           <div class="d-flex align-items-center">
             <button class="btn btn-sm btn-outline-light mr-2" id="themeToggleBtn">🌙 Tối</button>
-            <a href="pages/contact.html" class="btn btn-sm btn-unifin">Mở tài khoản ngay</a>
+            <a href="contact.html" class="btn btn-sm btn-unifin">Mở tài khoản ngay</a>
           </div>
         </div>
       </div>
     </nav>
-   </header>
+  </header>
 
-   <main>
-    <!-- Hero Banner (Co giãn linh hoạt theo tỷ lệ màn hình) -->
-    <section class="hero-section text-center">
-      <div class="container">
-        <div class="row justify-content-center">
-          <div class="col-lg-10">
-            <h1 class="hero-title mb-3">Làm Chủ Tài Chính Ngay Từ Giảng Đường</h1>
-            <p class="hero-subtitle mb-4 text-light opacity-90">Giải pháp định hướng tài chính cá nhân, gói tiết kiệm tích lũy và tín dụng sinh viên thông minh.</p>
-            <div class="d-flex justify-content-center flex-wrap">
-              <a href="pages/calculator.html" class="btn btn-unifin btn-lg px-4 mr-md-3 mb-2 mb-md-0">Tính thử khoản vay</a>
-              <a href="pages/products.html" class="btn btn-outline-light btn-lg px-4 mb-2 mb-md-0">Khám phá gói dịch vụ</a>
-            </div>
+  <!-- Nội dung chính -->
+  <main class="py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h1 class="font-weight-bold text-primary section-title">Dự Án UniFin</h1>
+        <p class="text-muted">Cổng tư vấn tài chính cá nhân và giải pháp ngân hàng số dành cho sinh viên</p>
+      </div>
+
+      <!-- Bối cảnh và Cơ hội khởi nghiệp (Chuẩn đầu ra CLO2) -->
+      <div class="row mb-5">
+        <div class="col-12 col-md-6 mb-3">
+          <div class="p-4 bg-white rounded shadow-sm h-100 border">
+            <h4 class="font-weight-bold text-primary">1. Bối cảnh & Vấn đề</h4>
+            <p class="text-muted mb-0">Sinh viên và người trẻ thường thiếu kiến thức tài chính thực tế, khó tiếp cận nguồn vốn ưu đãi chính thống để chi trả học phí, mua thiết bị và dễ rơi vào bẫy tín dụng đen trên mạng xã hội.</p>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 mb-3">
+          <div class="p-4 bg-white rounded shadow-sm h-100 border">
+            <h4 class="font-weight-bold text-secondary">2. Cơ hội khởi nghiệp (FinTech)</h4>
+            <p class="text-muted mb-0">UniFin đóng vai trò là kênh Affiliate & Lead Generation kết nối ngân hàng thương mại với đối tượng sinh viên qua việc số hóa quy trình thẩm định nhu cầu và tích hợp công cụ tính toán tự động.</p>
           </div>
         </div>
       </div>
-      </section>
 
-    <!-- 3 Cột Giá trị Cốt lõi -->
-    <section class="py-5">
-      <div class="container">
-        <div class="text-center mb-5">
-          <h2 class="font-weight-bold section-title">Giá Trị Nền Tảng Dành Cho Sinh Viên</h2>
-          <p class="text-muted">Được thiết kế dựa trên nhu cầu thực tế của thế hệ số</p>
+      <!-- Đội ngũ 4 thành viên (Chuẩn Responsive M3: 1 cột mobile, 2 cột tablet, 4 cột desktop) -->
+      <h3 class="font-weight-bold mb-4 text-center section-title">Đội Ngũ Thực Hiện (IS19A)</h3>
+      <div class="row justify-content-center">
+        <div class="col-12 col-sm-6 col-lg-3 mb-3">
+          <div class="card p-3 text-center border-0 shadow-sm h-100">
+            <div class="display-4 mb-2">👨‍💻</div>
+            <h5 class="font-weight-bold mb-1">Nguyễn Văn Bảo</h5>
+            <span class="badge badge-warning text-dark mb-2">Trưởng nhóm</span>
+            <small class="text-muted">Frontend Core, State Management & Git</small>
+          </div>
         </div>
-        <div class="row">
-          <article class="col-md-4 mb-4">
-            <div class="p-4 bg-white rounded shadow-sm h-100 border text-center">
-              <div class="mb-3 display-4 text-primary">💡</div>
-              <h4 class="font-weight-bold">Minh Bạch Thông Tin</h4>
-              <p class="text-muted">So sánh lãi suất, biểu phí, kỳ hạn của các giải pháp ngân hàng mà không có chi phí ẩn.</p>
-            </div>
-          </article>
-          <article class="col-md-4 mb-4">
-            <div class="p-4 bg-white rounded shadow-sm h-100 border text-center">
-              <div class="mb-3 display-4 text-primary">📊</div>
-              <h4 class="font-weight-bold">Mô Phỏng Thực Tế</h4>
-              <p class="text-muted">Công cụ tính lãi tích lũy và kế hoạch trả nợ giảm dần chi tiết từng kỳ giúp bạn chủ động chi tiêu.</p>
-            </div>
-          </article>
-          <article class="col-md-4 mb-4">
-            <div class="p-4 bg-white rounded shadow-sm h-100 border text-center">
-              <div class="mb-3 display-4 text-primary">🚀</div>
-              <h4 class="font-weight-bold">Hỗ Trợ Khởi Nghiệp</h4>
-              <p class="text-muted">Kết nối các gói tài trợ đề tài, đồ án và vay thấu chi học tập với điều kiện ưu đãi sinh viên.</p>
-            </div>
-          </article>
+        <div class="col-12 col-sm-6 col-lg-3 mb-3">
+          <div class="card p-3 text-center border-0 shadow-sm h-100">
+            <div class="display-4 mb-2">📊</div>
+            <h5 class="font-weight-bold mb-1">Phạm Hữu Bách</h5>
+            <span class="badge badge-info mb-2">Thành viên</span>
+            <small class="text-muted">Kỹ sư Dữ liệu JSON & Bộ lọc động</small>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3 mb-3">
+          <div class="card p-3 text-center border-0 shadow-sm h-100">
+            <div class="display-4 mb-2">📈</div>
+            <h5 class="font-weight-bold mb-1">Vũ Tuấn Mạnh</h5>
+            <span class="badge badge-info mb-2">Thành viên</span>
+            <small class="text-muted">Nghiệp vụ Tính toán & Trực quan hóa Chart.js</small>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3 mb-3">
+          <div class="card p-3 text-center border-0 shadow-sm h-100">
+            <div class="display-4 mb-2">🎨</div>
+            <h5 class="font-weight-bold mb-1">Nguyễn Minh Phúc</h5>
+            <span class="badge badge-info mb-2">Thành viên</span>
+            <small class="text-muted">UI/UX CSS, Form Validation & Test Lead</small>
+          </div>
         </div>
       </div>
-    </section>
-
-    <!-- Call to Action Banner -->
-    <section class="py-5 bg-light text-center border-top">
-      <div class="container">
-        <h3 class="font-weight-bold mb-3 section-title">Bạn chưa biết chọn sản phẩm tài chính nào?</h3>
-        <p class="text-muted mb-4">Để lại thông tin để nhận gợi ý lộ trình quản lý dòng tiền dành riêng cho mục tiêu học tập của bạn.</p>
-        <a href="pages/contact.html" class="btn btn-unifin px-4 py-2">Nhận tư vấn ngay</a>
-      </div>
-    </section>
+    </div>
   </main>
 
-   <!-- Footer Semantic -->
-   <footer class="bg-dark text-white py-4 mt-auto">
+  <!-- Footer Semantic -->
+  <footer class="bg-dark text-white py-4 mt-auto">
     <div class="container">
       <div class="row">
         <div class="col-md-6 mb-3">
@@ -116,14 +119,15 @@
         <div class="col-md-3 mb-3">
           <h6 class="font-weight-bold text-light">Liên kết nhanh</h6>
           <ul class="list-unstyled small">
-            <li><a href="pages/products.html" class="text-muted">Danh mục giải pháp</a></li>
-            <li><a href="pages/calculator.html" class="text-muted">Công cụ lập kế hoạch</a></li>
-            <li><a href="pages/about.html" class="text-muted">Ý tưởng khởi nghiệp</a></li>
+            <li><a href="products.html" class="text-muted">Danh mục giải pháp</a></li>
+            <li><a href="calculator.html" class="text-muted">Công cụ lập kế hoạch</a></li>
+            <li><a href="about.html" class="text-muted">Ý tưởng khởi nghiệp</a></li>
           </ul>
         </div>
         <div class="col-md-3 mb-3">
           <h6 class="font-weight-bold text-light">Đội ngũ thực hiện</h6>
-          <p class="small text-muted mb-1 font-weight-bold">Nhóm Seek - IS19A</p><p class="small text-muted mb-0">Thành viên: Nguyễn Văn Bảo, Nguyễn Minh Phúc, Phạm Hữu Bách, Vũ Tuấn Mạnh</p>
+          <p class="small text-muted mb-1 font-weight-bold">Nhóm Seek - IS19A</p>
+          <p class="small text-muted mb-0">Thành viên: Nguyễn Văn Bảo, Nguyễn Minh Phúc, Phạm Hữu Bách, Vũ Tuấn Mạnh</p>
           <p class="small text-muted">Hà Nội, 2026</p>
         </div>
       </div>
@@ -131,12 +135,12 @@
         &copy; 2026 UNIFIN Project. Bản quyền thuộc về Nhóm dự án IS19A.
       </div>
     </div>
-    </footer>
+  </footer>
 
-   <!-- Scripts hỗ trợ Responsive Menu, Dark Mode -->
+  <!-- Scripts hỗ trợ Responsive Menu và Dark Mode -->
   <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script>
-  <script src="assets/js/main.js"></script>
-    </body>
-    </html>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
