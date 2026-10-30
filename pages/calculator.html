@@ -57,7 +57,7 @@
 
       <div class="row">
         <!-- Form nhập tham số -->
-        <div class="col-lg-4 mb-4">
+        <div class="col-12 col-lg-4 mb-4">
           <div class="card p-4 shadow-sm border-0 bg-white">
             <h5 class="font-weight-bold mb-3 text-primary">Thông số khoản vay</h5>
             <form id="loanCalculatorForm">
@@ -84,22 +84,22 @@
         </div>
 
         <!-- Khung hiển thị biểu đồ & kết quả -->
-        <div class="col-lg-8">
+        <div class="col-12 col-lg-8">
           <div id="calcResultBox">
             <div class="row mb-4">
-              <div class="col-md-4 mb-2 mb-md-0">
+              <div class="col-12 col-md-4 mb-2 mb-md-0">
                 <div class="p-3 bg-white border rounded text-center">
                   <small class="text-muted">Tổng nợ gốc</small>
                   <h6 class="font-weight-bold text-primary mb-0 mt-1" id="resTotalPrincipal">0 đ</h6>
                 </div>
               </div>
-              <div class="col-md-4 mb-2 mb-md-0">
+              <div class="col-12 col-md-4 mb-2 mb-md-0">
                 <div class="p-3 bg-white border rounded text-center">
                   <small class="text-muted">Tổng tiền lãi</small>
                   <h6 class="font-weight-bold text-danger mb-0 mt-1" id="resTotalInterest">0 đ</h6>
                 </div>
               </div>
-              <div class="col-md-4">
+              <div class="col-12 col-md-4 mb-2 mb-md-0">
                 <div class="p-3 bg-white border rounded text-center">
                   <small class="text-muted">Tổng gốc + lãi</small>
                   <h6 class="font-weight-bold text-success mb-0 mt-1" id="resTotalPayment">0 đ</h6>
@@ -117,8 +117,8 @@
             <!-- Bảng lịch chi trả chi tiết -->
             <div class="card p-3 shadow-sm border-0 bg-white">
               <h5 class="font-weight-bold mb-3">Lịch chi trả từng kỳ (Amortization Schedule)</h5>
-              <div class="table-responsive" style="max-height: 320px;">
-                <table class="table table-sm table-hover small mb-0">
+              <div class="table-responsive" style="max-height: 350px;">
+                <table class="table table-sm table-hover small mb-0 text-nowrap">
                   <thead class="thead-light">
                     <tr>
                       <th>Kỳ</th>
