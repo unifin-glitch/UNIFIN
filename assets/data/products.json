@@ -50,7 +50,7 @@
         "FullDesc": "Giải pháp giải ngân nhanh vào tài khoản số khi đến đợt nộp học phí tín chỉ, trả nợ linh hoạt",
         "Features": ["Giải ngân nhanh 15 phút","Không cần tài sản thế chấp","Miễn phí duy trì hạn mức"],
         "Eligibility": "Sinh viên đại học/cao đẳng chính quy từ năm thứ 2"
-    }
+    },
     {
         "Id": "LN02",
         "Name": "Tín Dụng Mua Sắm Laptop/Thiết Bị",
@@ -63,7 +63,7 @@
         "FullDesc": "Liên kết trực tiếp với các chuối bán lẻ công nghệ, trả góp giảm dần theo tháng",
         "Features": ["Hạn mức lên tới 30 triệu", "Thủ tục CCCD + Thẻ sinh viên", "Không phí tất toán"],
         "Eligibility": "Sinh viên hoặc người mới đi làm dưới 1 năm kinh nghiệm"
-    }
+    },
     {
         "Id": "LN03",
         "Name": "Khoản Vay Đồ Án/ Khởi Nghiệp Trẻ",
@@ -76,7 +76,7 @@
         "FullDesc": "Hỗ trợ chi phí nghiên cứu phát triển phần mềm, sản phẩm khởi nghiệp có đề cương thẩm định",
         "Features": ["Ân hạn nợ gốc 6 tháng đầu","Cố vấn kế hoạch tài chính đi kèm","Xét duyệt theo dự án"],
         "Eligibility": "Nhóm sinh viên có xác nhận của khoa/giảng viên hướng dẫn"
-    }
+    },
     {
         "Id": "CD01",
         "Name": "Thẻ Sinh Viên Tích Hợp GenZ Card",
@@ -115,7 +115,7 @@
         "FullDesc": "Phù hợp cho các bạn sinh viên chuẩn bị đi trao đổi sinh viên hoặc thi các chứng chỉ quốc tế",
         "Features": ["Miễn phí thường niên năm đầu","Tỷ giá ưu đãi sinh viên","Khóa/mở thẻ tức thì trên app"],
         "Eligibility": "Công dân từ 18 tuổi trở lên có nhu cầu thanh toán quốc tế"
-    }
+    },
     {
         "Id": "DG01",
         "Name": "Tài Khoản Số UniFin Pay",
@@ -141,7 +141,7 @@
         "FullDesc": "Tính năng công khai hóa đơn, biểu quyết rút tiền đa chữ ký số điện tử.",
         "Features": ["Sao kê tự động gửi qua mail", "Chia hóa đơn chia tiền thông minh", "Nhiều người đồng quản lý"],
         "Eligibility": "Chủ tài khoản UniFin Pay tạo và mời thành viên"
-    }
+    },
     {
         "Id": "DG03",
         "Name": "Chứng Chỉ Quỹ Đầu Tư Micro-Fin",
