@@ -334,3 +334,22 @@ img, svg, canvas {
 [data-theme="dark"] .breadcrumb-item + .breadcrumb-item::before {
   color: var(--text-muted);
 }
+/* =========================================================
+   TỐI ƯU RESPONSIVE & NÚT BẤM CẢM ỨNG (MỐC M3)
+   ========================================================= */
+
+@media (max-width: 575.98px) {
+  .card {
+    padding: 1rem !important;
+  }
+
+  .hero-section {
+    padding: 40px 15px !important;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .btn, .form-control, .custom-select {
+    min-height: 44px;
+  }
+}
