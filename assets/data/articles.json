@@ -1,0 +1,3066 @@
+[
+  {
+    "id": "quy-tac-50-30-20",
+    "category": "Quản lý chi tiêu",
+    "icon": "💰",
+    "title": "Quản lý chi tiêu sinh viên với nguyên tắc 50/30/20",
+    "summary": "Một cách đơn giản để thử phân chia tiền sinh hoạt thành nhu cầu thiết yếu, mong muốn cá nhân và khoản dành cho tương lai.",
+    "intro": "Khi mới sống tự lập, việc theo dõi tiền đi đâu mỗi tháng thường khó hơn tưởng tượng. Nguyên tắc 50/30/20 là một khung tham khảo giúp bạn bắt đầu lên kế hoạch, không phải công thức bắt buộc cho tất cả mọi người.",
+    "sections": [
+      {
+        "heading": "Hiểu đúng ba nhóm chi tiêu",
+        "paragraphs": [
+          "Nếu mỗi tháng gia đình gửi tiền sinh hoạt và bạn có thêm thu nhập từ làm thêm, hãy cộng các khoản chắc chắn nhận được rồi trừ phần phải chuyển cho mục đích khác. Đây mới là số tiền có thể phân bổ. Không tính hạn mức tín dụng như thu nhập.",
+          "Nhóm 50% dành cho các nhu cầu thiết yếu như chỗ ở, ăn uống cơ bản, đi lại và hóa đơn. Nhóm 30% là chi phí linh hoạt như xem phim, mua sắm ngoài nhu cầu, cà phê. Nhóm 20% hướng đến tiết kiệm, quỹ dự phòng hoặc trả thêm nợ sau khi đã bảo đảm nghĩa vụ bắt buộc. Việc phân loại tùy hoàn cảnh: một gói mạng phục vụ học online có thể là thiết yếu, còn gói giải trí bổ sung thì không."
+        ]
+      },
+      {
+        "heading": "Bảng phân bổ theo ba mức ngân sách",
+        "paragraphs": [
+          "Ví dụ dưới đây tính trên ngân sách sinh hoạt ròng; học phí đã được bố trí riêng. Với 4 triệu đồng, phần dành cho thiết yếu là 2 triệu, không phải số tiền bạn bắt buộc phải chi hết. Nếu tiền thuê nhà đã là 1,8 triệu, cần thay đổi tỷ lệ chứ không bỏ bữa để đạt con số 50%."
+        ],
+        "table": {
+          "caption": "Phân bổ 50/30/20 theo tháng",
+          "headers": [
+            "Ngân sách",
+            "Thiết yếu 50%",
+            "Linh hoạt 30%",
+            "Mục tiêu 20%"
+          ],
+          "rows": [
+            [
+              "3.000.000 đ",
+              "1.500.000 đ",
+              "900.000 đ",
+              "600.000 đ"
+            ],
+            [
+              "4.000.000 đ",
+              "2.000.000 đ",
+              "1.200.000 đ",
+              "800.000 đ"
+            ],
+            [
+              "6.000.000 đ",
+              "3.000.000 đ",
+              "1.800.000 đ",
+              "1.200.000 đ"
+            ]
+          ],
+          "note": "Số liệu giả định do UNIFIN xây dựng để minh họa."
+        },
+        "visual": {
+          "title": "Minh họa ngân sách 4 triệu đồng",
+          "items": [
+            {
+              "label": "Thiết yếu",
+              "value": 50,
+              "display": "2.000.000 đ · 50%"
+            },
+            {
+              "label": "Linh hoạt",
+              "value": 30,
+              "display": "1.200.000 đ · 30%"
+            },
+            {
+              "label": "Mục tiêu",
+              "value": 20,
+              "display": "800.000 đ · 20%"
+            }
+          ],
+          "unit": "%",
+          "note": "Mỗi thanh có độ dài tương ứng tỷ lệ trong tổng ngân sách."
+        }
+      },
+      {
+        "heading": "Khi 50/30/20 không phù hợp: điều chỉnh thế nào?",
+        "paragraphs": [
+          "Một khung khác là 70/20/10: 70% chi sinh hoạt, 20% tích lũy và 10% trả thêm nợ hoặc dành cho người khác. Khung này ít nhóm hơn, nhưng không tách khoản muốn khỏi khoản cần. Nếu không có nợ, phần 10% có thể chuyển sang mục tiêu khác.",
+          "Giả sử bạn có 4 triệu, tiền nhà và ăn uống hết 2,7 triệu, đi lại hết 300.000 đồng. Khi đó thiết yếu chiếm 75%. Một phương án thực tế là giới hạn chi linh hoạt ở 600.000 đồng và để dành 400.000 đồng, tương ứng 75/15/10. Đây là kịch bản thích nghi, không phải chuẩn bắt buộc."
+        ],
+        "table": {
+          "caption": "So sánh hai cách chia 4 triệu đồng",
+          "headers": [
+            "Khoản",
+            "50/30/20",
+            "75/15/10"
+          ],
+          "rows": [
+            [
+              "Thiết yếu",
+              "2.000.000 đ",
+              "3.000.000 đ"
+            ],
+            [
+              "Linh hoạt",
+              "1.200.000 đ",
+              "600.000 đ"
+            ],
+            [
+              "Tích lũy",
+              "800.000 đ",
+              "400.000 đ"
+            ]
+          ],
+          "note": "Số liệu giả định do UNIFIN xây dựng để minh họa."
+        }
+      },
+      {
+        "heading": "Thực hành lập ngân sách trong 15 phút",
+        "paragraphs": [
+          "Mở lịch sử giao dịch của tháng vừa rồi và cộng các khoản chi tiền mặt. Lập một bảng gồm tiền nhà, ăn uống, đi lại và khoản khác. Tách riêng những khoản chỉ xuất hiện mỗi học kỳ để tránh coi tháng chưa đóng học phí là tháng còn dư nhiều.",
+          "Dùng công cụ Ngân sách tháng của UNIFIN để nhập các nhóm chi thực tế. Số còn lại là điểm bắt đầu xem xét mục tiêu, không tự động là số tiền có thể tiêu tiếp. Chẳng hạn 600.000 đồng còn lại mà bạn cần đóng 400.000 đồng tiền giáo trình tuần sau thì chỉ còn 200.000 đồng chưa có nhiệm vụ."
+        ],
+        "bullets": [
+          "Ngày nhận tiền: giữ riêng chi phí bắt buộc và khoản đã cam kết.",
+          "Mỗi tuần: kiểm tra chi linh hoạt và điều chỉnh giới hạn còn lại.",
+          "Cuối tháng: ghi một nguyên nhân vượt chi và một thay đổi cụ thể cho tháng sau."
+        ]
+      },
+      {
+        "heading": "Đọc kết quả để ra quyết định",
+        "paragraphs": [
+          "Nếu ngân sách âm, hãy xác định khoản đến hạn gần nhất và xem nhóm chi nào có thể hoãn. Nếu khoản còn lại dương nhưng thường xuyên phải lấy ra để bù chi, hãy giảm mức tiết kiệm dự kiến xuống mức có thể duy trì. Sau hai hoặc ba tháng ghi chép, số liệu của chính bạn sẽ hữu ích hơn việc cố làm giống một tỷ lệ trên mạng."
+        ],
+        "callout": "Hãy đặt mục tiêu dựa trên dòng tiền thực tế. Không vay tiền chỉ để đạt tỷ lệ tiết kiệm."
+      }
+    ],
+    "image": "assets/images/editorial/quan-ly-chi-tieu.webp",
+    "imageAlt": "Sổ tay, máy tính và tài liệu trên bàn học",
+    "readMinutes": 6,
+    "featured": true,
+    "photoSource": "https://www.pexels.com/photo/5553657/",
+    "homeFeatured": true,
+    "takeaways": [
+      "Chia ngân sách theo khoản cần, khoản muốn và mục tiêu tương lai; tính trên số tiền thực sự có thể sử dụng.",
+      "Không nhất thiết phải đạt đúng 50/30/20. Tiền nhà, học phí và nghĩa vụ trả nợ đến hạn cần được bảo đảm trước.",
+      "Cuối tháng đối chiếu kế hoạch với chi tiêu thực tế, không chỉ nhìn số dư tài khoản."
+    ],
+    "faq": [
+      {
+        "question": "Có cần chia đúng 50/30/20 mỗi tháng không?",
+        "answer": "Không. Đây là khung tham khảo. Ưu tiên nhu cầu thiết yếu, khoản phải thanh toán và khả năng duy trì."
+      },
+      {
+        "question": "Tiền gia đình gửi riêng để đóng học phí tính thế nào?",
+        "answer": "Nên giữ riêng khỏi ngân sách sinh hoạt nếu khoản đó đã có mục đích cụ thể; nếu gộp vào tổng thu thì cũng phải ghi khoản học phí tương ứng."
+      },
+      {
+        "question": "Tháng này không tiết kiệm được có thất bại không?",
+        "answer": "Không. Xác định lý do, tránh tạo thêm nợ và điều chỉnh kế hoạch kỳ tới."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CFPB – Công cụ theo dõi thu chi và ngân sách",
+        "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/"
+      },
+      {
+        "label": "Timo – Khung 70/20/10 để đối chiếu",
+        "url": "https://timo.vn/blogs/quy-tac-70-20-10/"
+      }
+    ],
+    "cta": {
+      "label": "Lập ngân sách tháng của bạn",
+      "href": "products.html#ngan-sach"
+    },
+    "author": "Ban biên tập UNIFIN",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "lai-suat-du-no-giam-dan",
+    "category": "Khoản vay",
+    "icon": "📊",
+    "title": "Lãi vay theo dư nợ giảm dần: Vì sao tiền trả mỗi kỳ thay đổi?",
+    "summary": "Phân biệt tiền gốc, tiền lãi và dư nợ còn lại; hiểu cách hoạt động của công cụ Calculator trong UNIFIN.",
+    "intro": "Một khoản vay thường có ba thông số cơ bản: số tiền ban đầu, lãi suất và thời hạn vay. Cần biết rõ cách trả gốc và cách tính lãi trước khi đọc bảng lịch trả nợ.",
+    "sections": [
+      {
+        "heading": "Dư nợ giảm dần là gì?",
+        "paragraphs": [
+          "Dư nợ gốc là phần vốn chưa hoàn trả cho bên cho vay. Trong mô hình UNIFIN, bạn hoàn trả một phần gốc bằng nhau mỗi tháng, vì vậy số vốn còn nợ ở đầu tháng kế tiếp thấp hơn. Lãi của tháng sau được tính trên số vốn còn lại này.",
+          "Cần phân biệt trả gốc cố định với phương thức trả tổng tiền đều hàng tháng (annuity). Cả hai có thể tính lãi trên dư nợ giảm dần nhưng lịch phân bổ gốc và lãi khác nhau. UNIFIN hiện mô phỏng gốc cố định, không phải mọi hợp đồng vay."
+        ]
+      },
+      {
+        "heading": "Công thức tính gốc, lãi và dư nợ từng kỳ",
+        "paragraphs": [
+          "Gọi P là số tiền vay, n là số tháng, R là lãi suất năm tính bằng phần trăm. Lãi suất tháng r = R / 100 / 12. Tiền gốc mỗi tháng G = P / n. Dư nợ đầu kỳ k là P − (k − 1) × G; tiền lãi kỳ k bằng dư nợ đầu kỳ nhân r. Tiền trả kỳ k bằng G cộng lãi, dư nợ cuối kỳ bằng dư nợ đầu kỳ trừ G.",
+          "Với khoản vay 20.000.000 đồng, R = 12%, n = 12, r = 1%/tháng. Gốc mỗi kỳ khoảng 1.666.667 đồng. Tháng đầu lãi là 200.000 đồng. Tháng thứ hai còn khoảng 18.333.333 đồng dư nợ đầu kỳ, nên lãi khoảng 183.333 đồng."
+        ],
+        "table": {
+          "caption": "Trích lịch trả nợ 12 tháng",
+          "headers": [
+            "Kỳ",
+            "Gốc",
+            "Lãi",
+            "Tổng trả",
+            "Dư nợ cuối kỳ"
+          ],
+          "rows": [
+            [
+              "1",
+              "1.666.667",
+              "200.000",
+              "1.866.667",
+              "18.333.333"
+            ],
+            [
+              "2",
+              "1.666.667",
+              "183.333",
+              "1.850.000",
+              "16.666.667"
+            ],
+            [
+              "3",
+              "1.666.667",
+              "166.667",
+              "1.833.333",
+              "15.000.000"
+            ],
+            [
+              "6",
+              "1.666.667",
+              "116.667",
+              "1.783.333",
+              "10.000.000"
+            ],
+            [
+              "12",
+              "1.666.667",
+              "16.667",
+              "1.683.333",
+              "0"
+            ]
+          ],
+          "note": "Đơn vị: đồng. Tính bằng số chưa làm tròn rồi làm tròn từng ô; tổng các ô hiển thị có thể lệch vài đồng."
+        }
+      },
+      {
+        "heading": "Vay 20 triệu trong 6, 12, 24 hoặc 36 tháng trả bao nhiêu?",
+        "paragraphs": [
+          "Bảng sau giữ nguyên vốn và lãi suất danh nghĩa 12%/năm. Tổng tiền lãi được tính từ cấp số cộng của dư nợ đầu kỳ, bằng P × r × (n + 1) / 2. Kéo dài thời gian làm giảm khoản gốc mỗi tháng, nhưng vốn chưa trả tồn tại lâu hơn."
+        ],
+        "table": {
+          "caption": "So sánh kỳ hạn, không gồm phí",
+          "headers": [
+            "Kỳ hạn",
+            "Kỳ đầu",
+            "Kỳ cuối",
+            "Tổng lãi",
+            "Tổng trả"
+          ],
+          "rows": [
+            [
+              "6 tháng",
+              "3.533.333 đ",
+              "3.366.667 đ",
+              "700.000 đ",
+              "20.700.000 đ"
+            ],
+            [
+              "12 tháng",
+              "1.866.667 đ",
+              "1.683.333 đ",
+              "1.300.000 đ",
+              "21.300.000 đ"
+            ],
+            [
+              "24 tháng",
+              "1.033.333 đ",
+              "841.667 đ",
+              "2.500.000 đ",
+              "22.500.000 đ"
+            ],
+            [
+              "36 tháng",
+              "755.556 đ",
+              "561.111 đ",
+              "3.700.000 đ",
+              "23.700.000 đ"
+            ]
+          ],
+          "note": "Số liệu giả định do UNIFIN xây dựng để minh họa."
+        },
+        "visual": {
+          "title": "Tổng tiền lãi theo kỳ hạn",
+          "items": [
+            {
+              "label": "6 tháng",
+              "value": 700000,
+              "display": "700.000 đ"
+            },
+            {
+              "label": "12 tháng",
+              "value": 1300000,
+              "display": "1.300.000 đ"
+            },
+            {
+              "label": "24 tháng",
+              "value": 2500000,
+              "display": "2.500.000 đ"
+            },
+            {
+              "label": "36 tháng",
+              "value": 3700000,
+              "display": "3.700.000 đ"
+            }
+          ],
+          "unit": "đ",
+          "note": "Chi phí lãi tăng khi thời gian vay dài hơn, nếu các giả định khác không đổi."
+        }
+      },
+      {
+        "heading": "Khác gì tính lãi theo dư nợ ban đầu?",
+        "paragraphs": [
+          "Nếu vẫn chia gốc đều nhưng tính lãi mỗi tháng trên toàn bộ 20 triệu ban đầu, tiền lãi cố định 200.000 đồng. Sau 12 tháng tổng lãi là 2.400.000 đồng, cao hơn 1.100.000 đồng so với mô hình giảm dần ở cùng mức lãi suất. Không thể chỉ nhìn con số phần trăm mà bỏ qua cơ sở tính lãi."
+        ],
+        "table": {
+          "caption": "Cùng một vốn và lãi suất danh nghĩa",
+          "headers": [
+            "Chỉ tiêu",
+            "Dư nợ ban đầu",
+            "Dư nợ giảm dần"
+          ],
+          "rows": [
+            [
+              "Lãi kỳ đầu",
+              "200.000 đ",
+              "200.000 đ"
+            ],
+            [
+              "Lãi kỳ cuối",
+              "200.000 đ",
+              "16.667 đ"
+            ],
+            [
+              "Tổng lãi",
+              "2.400.000 đ",
+              "1.300.000 đ"
+            ],
+            [
+              "Tổng phải trả",
+              "22.400.000 đ",
+              "21.300.000 đ"
+            ]
+          ],
+          "note": "Số liệu giả định do UNIFIN xây dựng để minh họa."
+        }
+      },
+      {
+        "heading": "Cách kiểm tra khoản vay có phù hợp ngân sách",
+        "paragraphs": [
+          "Giả sử sau chi phí thiết yếu bạn có thể dành 1,5 triệu đồng mỗi tháng. Kịch bản 12 tháng ở trên vượt mức đó ngay kỳ đầu, dù kỳ cuối giảm. Kịch bản 24 tháng có kỳ đầu khoảng 1.033.333 đồng nhưng kéo dài thêm một năm. Hãy so cả số tiền phải trả lớn nhất, tổng chi phí và khoản đệm nếu thu nhập giảm; không chọn chỉ vì tiền góp nhìn có vẻ nhỏ.",
+          "Trước khi ký hợp đồng thật, cần xem cách tính lãi theo ngày hay tháng, phí dịch vụ, số tiền thực nhận, phí trả sớm, thời điểm thanh toán và điều kiện thay đổi lãi suất. Công cụ UNIFIN không tự cộng các khoản phí này."
+        ],
+        "bullets": [
+          "Nhập 20.000.000 đồng, lãi suất 12% và thử kỳ hạn 6, 12, 18 hoặc 24 tháng trong Calculator. Kỳ hạn 36 tháng trong bài là ví dụ tính tay ngoài các lựa chọn hiện tại.",
+          "Đối chiếu tổng gốc, tổng lãi và dư nợ cuối kỳ với bảng minh họa.",
+          "Dùng phần Ngân sách tháng để so khoản trả kỳ đầu với dòng tiền còn lại."
+        ],
+        "callout": "UNIFIN là công cụ mô phỏng giáo dục, không nhận hồ sơ vay và không đưa ra đề nghị cấp tín dụng."
+      }
+    ],
+    "image": "assets/images/editorial/lai-vay.webp",
+    "imageAlt": "Người dùng máy tính cầm tay bên máy tính xách tay",
+    "readMinutes": 5,
+    "photoSource": "https://www.pexels.com/photo/8296991/",
+    "homeFeatured": true,
+    "takeaways": [
+      "Trong mô hình gốc cố định, tiền gốc mỗi kỳ bằng số tiền vay chia số kỳ, còn lãi tính trên dư nợ đầu kỳ.",
+      "Vay 20 triệu với lãi suất giả định 12%/năm, 12 tháng: kỳ đầu khoảng 1.866.667 đ, tổng lãi 1.300.000 đ.",
+      "Khoản vay thực tế có thể khác do cách tính lãi, phí, ngày giải ngân và hợp đồng."
+    ],
+    "faq": [
+      {
+        "question": "Tại sao không lấy tổng lãi chia đều cho các tháng?",
+        "answer": "Vì dư nợ đầu kỳ thay đổi, lãi từng tháng khác nhau. Chia đều chỉ cho giá trị trung bình, không phải số tiền đến hạn."
+      },
+      {
+        "question": "Lãi suất 12%/năm trong bài có phải lãi suất hiện hành của ngân hàng không?",
+        "answer": "Không. Đây là giả định tính toán của UNIFIN, không phải báo giá."
+      },
+      {
+        "question": "Vì sao tổng các dòng có thể lệch vài đồng?",
+        "answer": "Số gốc chia đều có thể không nguyên đồng. Website tính bằng giá trị chưa làm tròn; hợp đồng thật có thể điều chỉnh kỳ cuối theo quy tắc làm tròn của bên cho vay."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Timo – Ví dụ tính trả góp và phân biệt cách tính lãi",
+        "url": "https://timo.vn/blogs/vay-20-trieu-tra-gop/"
+      },
+      {
+        "label": "CFPB – Các loại phí khoản vay",
+        "url": "https://www.consumerfinance.gov/ask-cfpb/do-personal-installment-loans-have-fees-en-2120/"
+      }
+    ],
+    "cta": {
+      "label": "Thử tính khoản vay của bạn",
+      "href": "calculator.html"
+    },
+    "author": "Ban biên tập UNIFIN",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "unifin-ke-hoach-sinh-vien",
+    "title": "UNIFIN bổ sung mục Kế hoạch sinh viên",
+    "category": "Tin dự án",
+    "summary": "Tính ngân sách tháng và lập kế hoạch tiết kiệm cho mục tiêu cá nhân.",
+    "intro": "Mục Kế hoạch sinh viên gom ba việc thường gặp vào một chỗ để bạn có thể bắt đầu với các con số của mình.",
+    "readMinutes": 4,
+    "image": "assets/images/editorial/quan-ly-chi-tieu.webp",
+    "imageAlt": "Sinh viên ghi chép tại bàn có máy tính và tài liệu",
+    "photoSource": "https://www.pexels.com/photo/5553657/",
+    "sections": [
+      {
+        "heading": "Xem tháng này còn dư bao nhiêu",
+        "paragraphs": [
+          "Mở mục Kế hoạch sinh viên, chọn Quản lý chi tiêu rồi nhập tiền có trong tháng và các khoản như tiền nhà, ăn uống, đi lại. Kết quả hiển thị tổng chi cùng số tiền còn dư hoặc mức chi vượt."
+        ]
+      },
+      {
+        "heading": "Ví dụ: từ ngân sách đến mục tiêu",
+        "paragraphs": [
+          "Một sinh viên có 4.500.000 đồng tiền sinh hoạt, trả tiền nhà 1.500.000 đồng, ăn uống 1.600.000 đồng, đi lại 300.000 đồng và các khoản khác 500.000 đồng. Công cụ ngân sách sẽ hiển thị còn 600.000 đồng. Khoản này chưa chắc đều có thể tiết kiệm nếu còn chi phí bất thường.",
+          "Bạn muốn để dành 4.800.000 đồng trong 10 tháng, hiện có 800.000 đồng. Nhập các giá trị đó ở công cụ tiết kiệm; kết quả là 400.000 đồng mỗi tháng. So với phần còn lại 600.000 đồng, kế hoạch còn 200.000 đồng đệm nếu không có chi phí khác."
+        ],
+        "table": {
+          "caption": "Chọn công cụ theo việc cần làm",
+          "headers": [
+            "Nhu cầu",
+            "Công cụ",
+            "Kết quả nhận được"
+          ],
+          "rows": [
+            [
+              "Kiểm tra thu chi tháng",
+              "Quản lý chi tiêu",
+              "Tổng chi và số còn lại"
+            ],
+            [
+              "Chuẩn bị học phí",
+              "Kế hoạch học phí",
+              "Mức góp mỗi tháng"
+            ],
+            [
+              "Mục tiêu tự chọn",
+              "Tiết kiệm theo mục tiêu",
+              "Tiến độ và số còn thiếu"
+            ]
+          ],
+          "note": "Số liệu giả định do UNIFIN xây dựng để minh họa."
+        }
+      },
+      {
+        "heading": "Cách sử dụng và cập nhật số liệu",
+        "paragraphs": [
+          "Điền từng khoản chi bằng số liệu thật nếu bạn muốn tính riêng trên thiết bị của mình, nhưng không nhập thông tin nhạy cảm. Khi có thay đổi thu nhập, hãy tính lại ngân sách rồi mới đổi mức góp. Nếu kế hoạch đang lưu, dùng nút Tạo mục tiêu mới khi muốn nhập một mục tiêu khác.",
+          "Các công cụ không tự chuyển tiền và không tạo tài khoản ngân hàng. Người dùng chủ động thực hiện các khoản dành dụm bên ngoài website; kết quả hiển thị chỉ là phép tính."
+        ],
+        "bullets": [
+          "Chọn một khoản chi cần kiểm soát trong tháng này.",
+          "Thử hai mức góp tiết kiệm và xem mức nào phù hợp với số dư.",
+          "Cuối tháng cập nhật số tiền thực đã dành dụm."
+        ]
+      },
+      {
+        "heading": "Chuẩn bị cho khoản chi lớn",
+        "paragraphs": [
+          "Chọn Kế hoạch học phí hoặc Tiết kiệm theo mục tiêu. Tự đặt tên mục tiêu, nhập số tiền mục tiêu, số tiền đã có và số tháng còn lại để xem mỗi tháng cần để dành bao nhiêu. Kế hoạch được lưu khi bạn bấm Lưu kế hoạch."
+        ]
+      }
+    ],
+    "takeaways": [
+      "Bắt đầu từ số tiền thực có và nghĩa vụ chi tiêu trong tháng.",
+      "UNIFIN có hai công cụ riêng: ngân sách tháng và tiết kiệm theo mục tiêu.",
+      "Kế hoạch tiết kiệm là mô phỏng, được lưu trên trình duyệt nếu bạn chọn lưu."
+    ],
+    "faq": [
+      {
+        "question": "Mục tiêu có phải mua laptop không?",
+        "answer": "Không. Bạn tự nhập bất kỳ mục tiêu nào phù hợp."
+      },
+      {
+        "question": "Có thể xem kế hoạch đã lưu trên máy khác không?",
+        "answer": "Không tự đồng bộ; dữ liệu lưu ở trình duyệt hiện tại, không có tài khoản máy chủ."
+      }
+    ],
+    "sources": [],
+    "cta": {
+      "label": "Mở Kế hoạch sinh viên",
+      "href": "products.html"
+    },
+    "author": "Ban biên tập UNIFIN",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "unifin-cap-nhat-cong-cu-khoan-vay",
+    "title": "UNIFIN cập nhật công cụ tính khoản vay",
+    "category": "Tin dự án",
+    "summary": "Xem khoản trả kỳ đầu ngay khi đổi số tiền, kỳ hạn hoặc lãi suất.",
+    "intro": "Phiên bản mới của công cụ khoản vay cập nhật kết quả ngay khi bạn thay đổi thông số hợp lệ, giúp việc thử và so sánh các kịch bản nhanh hơn.",
+    "readMinutes": 3,
+    "homeFeatured": true,
+    "image": "assets/images/editorial/tin-cong-cu.webp",
+    "sections": [
+      {
+        "heading": "So sánh kịch bản ngay trên màn hình",
+        "paragraphs": [
+          "Bạn có thể dùng thanh kéo để thay đổi số tiền hoặc nhập trực tiếp giá trị muốn thử. Các nút kỳ hạn giúp chuyển nhanh giữa 6, 12, 18 và 24 tháng."
+        ]
+      },
+      {
+        "heading": "Thử với hai kịch bản trước khi so sánh",
+        "paragraphs": [
+          "Nhập 12.000.000 đồng và lãi suất 12%/năm. Chọn kỳ hạn 12 tháng, ghi tổng lãi và khoản trả kỳ đầu. Sau đó chỉ đổi kỳ hạn thành 24 tháng, không đổi số tiền và lãi suất. Cách này giúp nhìn rõ tác động của một biến thay vì thay đổi nhiều điều cùng lúc."
+        ],
+        "table": {
+          "caption": "Kết quả kỳ vọng của Calculator",
+          "headers": [
+            "Kỳ hạn",
+            "Gốc/tháng",
+            "Kỳ đầu",
+            "Tổng lãi",
+            "Tổng trả"
+          ],
+          "rows": [
+            [
+              "12 tháng",
+              "1.000.000 đ",
+              "1.120.000 đ",
+              "780.000 đ",
+              "12.780.000 đ"
+            ],
+            [
+              "24 tháng",
+              "500.000 đ",
+              "620.000 đ",
+              "1.500.000 đ",
+              "13.500.000 đ"
+            ]
+          ],
+          "note": "Số liệu giả định do UNIFIN xây dựng để minh họa."
+        },
+        "visual": {
+          "title": "Khoản trả kỳ đầu",
+          "items": [
+            {
+              "label": "12 tháng",
+              "value": 1120000,
+              "display": "1.120.000 đ"
+            },
+            {
+              "label": "24 tháng",
+              "value": 620000,
+              "display": "620.000 đ"
+            }
+          ],
+          "unit": "đ",
+          "note": ""
+        }
+      },
+      {
+        "heading": "Đọc biểu đồ và bảng trả nợ",
+        "paragraphs": [
+          "Mỗi cột biểu đồ tương ứng một kỳ, phần tiền gốc bằng nhau trong cùng kịch bản và phần lãi giảm theo dư nợ. Bảng cho phép đọc số tiền cụ thể ở từng kỳ, kể cả dư nợ cuối kỳ. Khi đổi chế độ sáng/tối, chỉ màu sắc thay đổi, không thay đổi số liệu.",
+          "Nếu màn hình nhỏ, kéo ngang bảng để xem đầy đủ các cột. Nếu thư viện biểu đồ không tải được, vẫn có thể đối chiếu ba ô kết quả và bảng chi trả. Khi nhập thông số không hợp lệ, kết quả hợp lệ gần nhất không phải kết quả của thông số mới; cần sửa lại giá trị rồi kiểm tra."
+        ],
+        "bullets": [
+          "Đối chiếu tổng gốc với số tiền vay.",
+          "Kiểm tra lãi kỳ sau không tăng nếu lãi suất và cách tính không đổi.",
+          "Kiểm tra dư nợ kỳ cuối bằng 0."
+        ]
+      },
+      {
+        "heading": "Xem khoản trả kỳ đầu và lịch chi trả",
+        "paragraphs": [
+          "Kết quả chính gồm số tiền kỳ đầu, tiền gốc, tổng lãi và tổng phải trả. Chọn Xem lịch trả nợ để mở tới biểu đồ và bảng tương ứng bên dưới."
+        ]
+      }
+    ],
+    "imageAlt": "Hai sinh viên cùng xem nội dung trên máy tính xách tay",
+    "photoSource": "https://www.pexels.com/photo/8199761/",
+    "takeaways": [
+      "Calculator nhận số tiền vay, lãi suất năm và kỳ hạn.",
+      "Kết quả gồm tiền trả kỳ đầu, tổng gốc, tổng lãi, tổng trả và lịch trả nợ.",
+      "Không phải dịch vụ đăng ký vay; kết quả không bao gồm phí hợp đồng."
+    ],
+    "faq": [
+      {
+        "question": "Có nhập được lãi suất theo tháng không?",
+        "answer": "Ô nhập nhận lãi suất năm. Ví dụ 1%/tháng tương đương lãi suất danh nghĩa 12%/năm nếu quy đổi đơn giản."
+      },
+      {
+        "question": "UNIFIN có tính cả phí bảo hiểm và phí dịch vụ không?",
+        "answer": "Không. Chỉ mô phỏng gốc và lãi theo thông số nhập."
+      }
+    ],
+    "sources": [],
+    "cta": {
+      "label": "Mở Calculator",
+      "href": "calculator.html"
+    },
+    "author": "Ban biên tập UNIFIN",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "an-toan-tai-chinh-so",
+    "category": "An toàn số",
+    "icon": "🛡️",
+    "title": "5 thói quen giúp sinh viên sử dụng dịch vụ tài chính số an toàn",
+    "summary": "Những điều cần chú ý khi nhận đường link, đăng nhập tài khoản và chia sẻ thông tin trên môi trường số.",
+    "intro": "Các ứng dụng tài chính số thuận tiện nhưng cũng đi kèm rủi ro về tài khoản, danh tính và dữ liệu. Một vài thói quen kiểm tra đơn giản giúp hạn chế sai sót thường gặp.",
+    "sections": [
+      {
+        "heading": "Nhận biết yêu cầu đáng nghi",
+        "paragraphs": [
+          "Đừng xem một đường link là đáng tin chỉ vì nó có logo quen thuộc hoặc được gửi từ tài khoản giống tên tổ chức. Bạn nên tự mở ứng dụng hoặc truy cập địa chỉ chính thức thay vì bấm vào liên kết được gửi bất ngờ."
+        ]
+      },
+      {
+        "heading": "Năm điều nên thực hiện",
+        "bullets": [
+          "Không chia sẻ mật khẩu, OTP hoặc mã khôi phục cho người khác.",
+          "Dùng mật khẩu mạnh và bật xác thực nhiều lớp khi có thể.",
+          "Kiểm tra kỹ tên miền, người nhận và nội dung giao dịch.",
+          "Cập nhật phần mềm và không cài ứng dụng từ nguồn không rõ ràng.",
+          "Khi nghi ngờ lừa đảo, dừng thao tác và liên hệ kênh hỗ trợ chính thức của đơn vị cung cấp."
+        ]
+      },
+      {
+        "heading": "Nhận diện rủi ro trong những tình huống quen thuộc",
+        "paragraphs": [
+          "Một người tự xưng là nhân viên hỗ trợ yêu cầu bạn đọc OTP để hoàn tiền học phí. Việc họ biết tên, trường học hay số điện thoại không chứng minh họ có thẩm quyền. Mã xác thực có thể cho phép một thao tác trên tài khoản, không phải thông tin để chứng minh bạn là khách hàng.",
+          "Ở một tình huống khác, bạn thấy một giao dịch trực tuyến không nhớ đã thực hiện. Trước khi bấm nút hoàn tiền trong tin nhắn, mở ứng dụng chính thức và kiểm tra chi tiết giao dịch; nếu nghi ngờ, yêu cầu tổ chức phát hành hỗ trợ."
+        ],
+        "table": {
+          "caption": "Tình huống và cách phản ứng",
+          "headers": [
+            "Tình huống",
+            "Không nên",
+            "Cách xử lý"
+          ],
+          "rows": [
+            [
+              "Người lạ xin OTP",
+              "Đọc hoặc chuyển mã",
+              "Dừng cuộc gọi; tự xác minh"
+            ],
+            [
+              "Ứng dụng yêu cầu cài từ link lạ",
+              "Tải tệp bên ngoài",
+              "Dùng kho ứng dụng chính thức"
+            ],
+            [
+              "Giao dịch không nhận ra",
+              "Bấm link hoàn tiền",
+              "Kiểm tra và báo ngân hàng"
+            ],
+            [
+              "Mất thiết bị",
+              "Chờ đến khi có giao dịch lạ",
+              "Liên hệ để bảo vệ tài khoản"
+            ]
+          ],
+          "note": "Tình huống giả định, không phải thông báo về một vụ việc cụ thể."
+        }
+      },
+      {
+        "heading": "Tự thiết lập một thói quen bảo mật",
+        "paragraphs": [
+          "Dùng mật khẩu khác nhau cho các tài khoản quan trọng; bật phương thức xác thực bổ sung khi dịch vụ hỗ trợ. Bật thông báo giao dịch, kiểm tra sao kê theo định kỳ, cập nhật hệ điều hành và tránh gửi ảnh thẻ hoặc màn hình có mã xác thực.",
+          "Khi phát hiện dấu hiệu bất thường, lưu thông tin cần thiết nhưng không chia sẻ công khai dữ liệu cá nhân. Liên hệ ngân hàng qua số hoặc ứng dụng chính thức, báo rõ thời điểm và hành động đã thực hiện. Nếu thông tin đăng nhập bị lộ, đổi mật khẩu từ thiết bị đáng tin cậy theo hướng dẫn của nhà cung cấp."
+        ],
+        "callout": "Tốc độ phản ứng quan trọng hơn việc cố tự tìm hiểu người gửi tin nhắn là ai."
+      },
+      {
+        "heading": "Vì sao không nên gửi thông tin thật trên website mô phỏng?",
+        "paragraphs": [
+          "Một ứng dụng học tập có thể chỉ lưu dữ liệu trong trình duyệt hoặc chưa có cơ chế bảo vệ như một dịch vụ tài chính chuyên nghiệp. UNIFIN vì vậy được thiết kế để thực hành với dữ liệu giả định, không thu nhận thông tin thẻ hay giao dịch thật."
+        ]
+      }
+    ],
+    "image": "assets/images/editorial/an-toan-so.webp",
+    "imageAlt": "Điện thoại và thẻ thanh toán trên bàn làm việc",
+    "readMinutes": 4,
+    "photoSource": "https://www.pexels.com/photo/7534796/",
+    "takeaways": [
+      "Không cung cấp mật khẩu, OTP, PIN hay mã bảo mật thẻ qua tin nhắn hoặc cuộc gọi bất ngờ.",
+      "Xác minh yêu cầu qua ứng dụng hoặc kênh chính thức mà bạn tự tìm.",
+      "Khi có giao dịch lạ, liên hệ đơn vị cung cấp dịch vụ để khóa hoặc bảo vệ tài khoản."
+    ],
+    "faq": [
+      {
+        "question": "Có nên gửi ảnh thẻ cho bạn bè để nhờ thanh toán?",
+        "answer": "Không chia sẻ thông tin thẻ và mã bảo mật. Sử dụng phương thức chuyển tiền hoặc thanh toán phù hợp."
+      },
+      {
+        "question": "Tin nhắn có tên thương hiệu có luôn đáng tin không?",
+        "answer": "Không. Hãy kiểm tra lại trong ứng dụng chính thức, nhất là khi có yêu cầu nhập thông tin."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Vietcombank – Cảnh báo ấn phẩm lãi suất giả mạo",
+        "url": "https://www.vietcombank.com.vn/vi-VN/Trang-thong-tin-dien-tu/Articles/2026/03/31/20260330_CBRR-gia-mao-chuong-trinh-lai-suat-cua-VCB"
+      },
+      {
+        "label": "FTC – Nhận diện tin nhắn và email giả mạo",
+        "url": "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams"
+      }
+    ],
+    "cta": {
+      "label": "Luyện nhận biết tình huống",
+      "href": "activities.html#financeQuiz"
+    },
+    "author": "Ban biên tập UNIFIN",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "quy-du-phong-dau-tien",
+    "category": "Tiết kiệm",
+    "icon": "🎯",
+    "title": "Bắt đầu quỹ dự phòng tài chính khi còn là sinh viên",
+    "summary": "Làm thế nào để tạo một khoản dự phòng nhỏ và duy trì thói quen tích lũy, ngay cả khi nguồn tiền không đều?",
+    "intro": "Quỹ dự phòng là khoản tiền để dành cho các tình huống bất ngờ. Với sinh viên, điều quan trọng nhất thường là bắt đầu từ mức nhỏ, dễ duy trì thay vì đặt mục tiêu quá cao.",
+    "sections": [
+      {
+        "heading": "Vì sao nên có quỹ dự phòng?",
+        "paragraphs": [
+          "Một khoản chi phát sinh như sửa thiết bị học tập, đi lại đột xuất hay mua tài liệu có thể làm xáo trộn ngân sách. Quỹ dự phòng giúp bạn có lựa chọn chủ động hơn khi gặp tình huống không nằm trong kế hoạch."
+        ]
+      },
+      {
+        "heading": "Bắt đầu như thế nào?",
+        "bullets": [
+          "Xác định số tiền có thể dành ra mà không ảnh hưởng nhu cầu thiết yếu.",
+          "Đặt mục tiêu đầu tiên nhỏ và đo được, chẳng hạn một khoản tiết kiệm theo tuần.",
+          "Tách khoản dự phòng khỏi tiền chi tiêu hằng ngày, theo cách bạn kiểm soát được.",
+          "Theo dõi tiến độ và điều chỉnh nếu thu nhập hoặc chi phí thay đổi."
+        ]
+      },
+      {
+        "heading": "Chọn mốc đầu tiên dựa trên ngân sách",
+        "paragraphs": [
+          "Giả sử chi phí thiết yếu của bạn gồm 1.200.000 đồng tiền ở, 1.500.000 đồng tiền ăn và 300.000 đồng đi lại, tổng 3.000.000 đồng/tháng. Bạn có thể thử mục tiêu nhỏ trước, rồi tăng theo thời gian khi nguồn thu ổn định hơn. Mốc 1 tháng chi phí chỉ là một tình huống để tính thử, không phải quy định chung.",
+          "Nếu hiện chưa có quỹ, mức góp 250.000 đồng mỗi tháng cần 12 tháng để đạt 3 triệu. Nếu đã có 1 triệu, cần thêm 2 triệu, tương đương 8 tháng. Tính theo mức góp thực tế, không tính khoản lãi chưa chắc chắn."
+        ],
+        "table": {
+          "caption": "Thời gian xây quỹ 3 triệu đồng",
+          "headers": [
+            "Tiền đang có",
+            "Góp/tháng",
+            "Cần thêm",
+            "Số tháng"
+          ],
+          "rows": [
+            [
+              "0 đ",
+              "250.000 đ",
+              "3.000.000 đ",
+              "12"
+            ],
+            [
+              "1.000.000 đ",
+              "250.000 đ",
+              "2.000.000 đ",
+              "8"
+            ],
+            [
+              "1.000.000 đ",
+              "400.000 đ",
+              "2.000.000 đ",
+              "5"
+            ]
+          ],
+          "note": "Số liệu giả định do UNIFIN xây dựng để minh họa."
+        }
+      },
+      {
+        "heading": "Khi nào sử dụng và cách bổ sung lại",
+        "paragraphs": [
+          "Một khoản sửa xe để tiếp tục đến trường có thể là tình huống cần quỹ, còn chuyến du lịch đã dự định thường nên nằm ở mục tiêu riêng. Trước khi rút, kiểm tra khoản chi có khẩn thiết, bất ngờ và chưa có ngân sách riêng hay không.",
+          "Nếu dùng 600.000 đồng từ quỹ 3 triệu, số dư còn 2,4 triệu. Góp thêm 200.000 đồng trong ba tháng sẽ đưa quỹ về mốc cũ. Có thể cập nhật số tiền đang có trong Planner để tính phần còn thiếu. Việc bổ sung quỹ phải đi cùng khả năng đáp ứng sinh hoạt và các nghĩa vụ hiện tại."
+        ],
+        "bullets": [
+          "Đặt tên mục tiêu rõ ràng: Quỹ dự phòng.",
+          "Tách quỹ khỏi tiền chi hằng ngày trong sổ theo dõi hoặc tài khoản phù hợp.",
+          "Khi rút quỹ, ghi lý do, số tiền và lịch góp bù."
+        ]
+      },
+      {
+        "heading": "Duy trì tốt hơn là cố gắng quá sức",
+        "paragraphs": [
+          "Nếu tháng này phát sinh chi phí học tập, bạn có thể giảm mức tiết kiệm thay vì bỏ hẳn thói quen. Đích đến không phải con số giống nhau cho mọi người mà là khả năng ứng phó tốt hơn với bất ngờ."
+        ]
+      }
+    ],
+    "image": "assets/images/editorial/tiet-kiem.webp",
+    "imageAlt": "Người ghi chép bên heo đất và tiền xu",
+    "readMinutes": 4,
+    "photoSource": "https://www.pexels.com/photo/7063771/",
+    "takeaways": [
+      "Quỹ dự phòng dành cho chi phí bất ngờ thiết yếu, khác tiền mua sắm theo kế hoạch.",
+      "Đặt một mốc nhỏ dựa trên chi phí thiết yếu; sau đó tăng dần khi có khả năng.",
+      "Giữ tiền dễ tiếp cận và không dựa vào mức sinh lời giả định."
+    ],
+    "faq": [
+      {
+        "question": "Quỹ dự phòng và tiền tiết kiệm mua đồ có giống nhau không?",
+        "answer": "Không về mục đích. Quỹ dự phòng phục vụ sự cố bất ngờ; tiền mua đồ dành cho khoản chi đã dự kiến."
+      },
+      {
+        "question": "Có cần đủ một số tiền cố định mới bắt đầu không?",
+        "answer": "Không. Mốc ban đầu nên tùy điều kiện và chi phí thiết yếu của mỗi người."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CFPB – Bộ công cụ quản lý dòng tiền và mục tiêu",
+        "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/"
+      }
+    ],
+    "cta": {
+      "label": "Lập quỹ dự phòng của bạn",
+      "href": "planner.html?goal=new"
+    },
+    "author": "Ban biên tập UNIFIN",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "lap-ke-hoach-tra-no",
+    "category": "Khoản vay",
+    "icon": "📝",
+    "title": "Lập kế hoạch trả nợ: 5 bước để không bị áp lực tài chính",
+    "summary": "Biết mình phải trả bao nhiêu, vào ngày nào và chuẩn bị ngân sách phù hợp trước khi vay.",
+    "intro": "Với bất kỳ khoản vay nào, điều quan trọng không chỉ là số tiền được nhận mà còn là khả năng hoàn trả đúng hạn. Một kế hoạch đơn giản có thể giúp bạn nhìn rõ nghĩa vụ từng kỳ và tránh chủ quan.",
+    "image": "assets/images/editorial/ke-hoach-tra-no.webp",
+    "imageAlt": "Bàn tay cầm bút cạnh máy tính cầm tay",
+    "readMinutes": 5,
+    "sections": [
+      {
+        "heading": "Bước 1: Ghi rõ số tiền và kỳ hạn",
+        "paragraphs": [
+          "Trước tiên, hãy ghi lại số tiền vay, lãi suất tham khảo, thời hạn và lịch thanh toán. Nếu có phí, điều khoản thay đổi lãi suất hoặc phạt trả chậm, cần tính đến các khoản này thay vì chỉ nhìn số tiền gốc."
+        ]
+      },
+      {
+        "heading": "Bước 2: Ước tính tiền phải trả theo kỳ",
+        "paragraphs": [
+          "Sử dụng công cụ Calculator của UNIFIN để xem ví dụ tính theo phương pháp trả gốc cố định và lãi trên dư nợ giảm dần. Công cụ này chỉ mô phỏng một phương án, không thay cho thông tin hợp đồng thực tế."
+        ]
+      },
+      {
+        "heading": "Bước 3: So sánh với ngân sách thực tế",
+        "paragraphs": [
+          "Thử lập bảng thu – chi hằng tháng, tách nhu cầu thiết yếu và khoản chi linh hoạt. Số tiền trả nợ dự kiến cần nằm trong giới hạn mà bạn vẫn có thể chi trả sinh hoạt cơ bản."
+        ]
+      },
+      {
+        "heading": "Bước 4: Tạo lời nhắc và khoản dự phòng",
+        "bullets": [
+          "Đặt lịch nhắc trước ngày đến hạn thanh toán.",
+          "Theo dõi số dư nợ còn lại sau mỗi lần trả.",
+          "Chừa một khoản dự phòng nhỏ cho chi phí bất ngờ.",
+          "Khi gặp khó khăn, liên hệ đơn vị cho vay qua kênh chính thức thay vì bỏ qua nghĩa vụ."
+        ]
+      },
+      {
+        "heading": "Tình huống: ngân sách có đủ trả hai khoản cùng lúc?",
+        "paragraphs": [
+          "Một người nhận 5 triệu đồng mỗi tháng, chi phí thiết yếu 3,2 triệu và chi linh hoạt 500.000 đồng. Họ đang trả một khoản 600.000 đồng và dự định thêm khoản 900.000 đồng. Tổng hai nghĩa vụ là 1,5 triệu trong khi phần còn lại trước nợ chỉ 1,3 triệu; kế hoạch thiếu 200.000 đồng ngay cả khi chưa phát sinh chi phí bất ngờ.",
+          "Bảng giúp nhìn rõ vấn đề trước khi cam kết thêm khoản vay. Không nên coi khoản hỗ trợ chưa chắc nhận được là tiền có sẵn; nếu thu nhập giảm 500.000 đồng, thiếu hụt sẽ thành 700.000 đồng."
+        ],
+        "table": {
+          "caption": "Kiểm tra dòng tiền hàng tháng",
+          "headers": [
+            "Khoản",
+            "Hiện tại",
+            "Nếu thêm khoản nợ"
+          ],
+          "rows": [
+            [
+              "Thu nhập",
+              "5.000.000 đ",
+              "5.000.000 đ"
+            ],
+            [
+              "Thiết yếu + linh hoạt",
+              "3.700.000 đ",
+              "3.700.000 đ"
+            ],
+            [
+              "Nghĩa vụ nợ",
+              "600.000 đ",
+              "1.500.000 đ"
+            ],
+            [
+              "Số còn lại",
+              "700.000 đ",
+              "−200.000 đ"
+            ]
+          ],
+          "note": "Số liệu giả định do UNIFIN xây dựng để minh họa."
+        }
+      },
+      {
+        "heading": "Lập lịch thanh toán thực tế",
+        "paragraphs": [
+          "Ghi ngày nhận tiền và ngày từng khoản đến hạn trên lịch. Nếu tiền làm thêm về ngày 20 còn khoản nợ đến hạn ngày 5, bạn cần có sẵn tiền từ tháng trước. Đặt nhắc trước hạn và kiểm tra thời gian hạch toán của phương thức thanh toán.",
+          "Nếu có nhiều khoản nợ, việc ưu tiên trả thêm vào khoản lãi cao có thể giảm chi phí trong những điều kiện nhất định, nhưng vẫn cần bảo đảm nghĩa vụ đến hạn, xem phí trả trước và duy trì sinh hoạt cơ bản. Khi có nguy cơ không trả đúng hạn, chủ động trao đổi với bên cho vay; không vay mới chỉ để che thiếu hụt mà chưa tính tổng chi phí."
+        ],
+        "bullets": [
+          "Ghi khoản gốc, số phải trả, ngày đến hạn và phí cho từng khoản.",
+          "So sánh số còn lại ở tháng thu nhập thấp, không chỉ tháng tốt nhất.",
+          "Rà soát và sửa kế hoạch sau mỗi biến động thu chi."
+        ]
+      },
+      {
+        "heading": "Bước 5: Rà soát định kỳ",
+        "paragraphs": [
+          "Kế hoạch tốt là kế hoạch có thể điều chỉnh. Khi thu nhập hoặc chi phí thay đổi, hãy xem lại ngân sách và xác định những việc cần ưu tiên để tránh mất cân đối."
+        ]
+      }
+    ],
+    "photoSource": "https://www.pexels.com/photo/8276209/",
+    "takeaways": [
+      "Lập danh sách tất cả khoản nợ, ngày đến hạn, số phải trả và chi phí.",
+      "So khoản trả lớn nhất với dòng tiền sau chi phí thiết yếu, không chỉ nhìn tiền trả trung bình.",
+      "Nếu dự kiến thiếu hụt, liên hệ bên cho vay sớm để tìm hiểu phương án phù hợp."
+    ],
+    "faq": [
+      {
+        "question": "Có thể lấy tổng khoản vay chia số tháng để lập ngân sách không?",
+        "answer": "Chưa đủ, vì còn lãi, phí và lịch thanh toán khác nhau."
+      },
+      {
+        "question": "Nếu dự kiến không đủ trả kỳ tới thì làm gì?",
+        "answer": "Kiểm tra dòng tiền, tránh thêm khoản nợ chưa cần thiết và liên hệ bên cho vay qua kênh chính thức trước hạn."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CFPB – Bộ công cụ lập kế hoạch trả nợ",
+        "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/"
+      },
+      {
+        "label": "CFPB – Phí khoản vay",
+        "url": "https://www.consumerfinance.gov/ask-cfpb/do-personal-installment-loans-have-fees-en-2120/"
+      }
+    ],
+    "cta": {
+      "label": "Tính khoản trả dự kiến",
+      "href": "calculator.html"
+    },
+    "author": "Ban biên tập UNIFIN",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "hieu-the-tin-dung",
+    "category": "Thẻ & ngân hàng",
+    "icon": "💳",
+    "title": "Thẻ tín dụng hoạt động thế nào? 6 khái niệm cần biết",
+    "summary": "Hiểu hạn mức, sao kê, thời hạn thanh toán và cách sử dụng thẻ cẩn trọng trước khi quyết định đăng ký.",
+    "intro": "Thẻ tín dụng cho phép chủ thẻ chi tiêu trong một hạn mức được cấp và có nghĩa vụ hoàn trả. Để tránh hiểu lầm, nên phân biệt rõ tiền trong tài khoản với hạn mức tín dụng, cùng các mốc thời gian thanh toán.",
+    "image": "assets/images/editorial/the-tin-dung.webp",
+    "imageAlt": "Thanh toán bằng thẻ khi sử dụng máy tính xách tay",
+    "readMinutes": 5,
+    "sections": [
+      {
+        "heading": "Hạn mức tín dụng là gì?",
+        "paragraphs": [
+          "Hạn mức tín dụng là giới hạn chi tiêu được tổ chức phát hành cấp theo điều kiện của sản phẩm. Đây không phải số tiền thuộc sở hữu của người dùng. Khoản đã chi tiêu có thể làm giảm phần hạn mức còn sử dụng được."
+        ]
+      },
+      {
+        "heading": "Kỳ sao kê và ngày đến hạn",
+        "paragraphs": [
+          "Sao kê tổng hợp các giao dịch trong một chu kỳ. Ngày đến hạn là mốc thanh toán theo thông báo của tổ chức phát hành. Cần đọc đúng thông tin của từng sản phẩm vì quy tắc có thể khác nhau."
+        ]
+      },
+      {
+        "heading": "Những khái niệm nên hiểu trước",
+        "bullets": [
+          "Dư nợ sao kê: số tiền phải trả được thể hiện trong kỳ sao kê.",
+          "Thanh toán tối thiểu: mức thanh toán thấp nhất theo quy định của sản phẩm, không có nghĩa là hết nghĩa vụ trả nợ.",
+          "Lãi và phí: phụ thuộc điều khoản sử dụng và tình trạng thanh toán.",
+          "Giao dịch bất thường: cần khóa thẻ hoặc liên hệ nhà phát hành qua kênh chính thức."
+        ]
+      },
+      {
+        "heading": "Đọc một sao kê giả định từ đầu đến cuối",
+        "paragraphs": [
+          "Bạn có thẻ hạn mức 10 triệu, đã mua sách 800.000 đồng và vé đi lại 1.200.000 đồng; giả sử chưa có nợ cũ, phí hay giao dịch tạm giữ. Sau khi giao dịch được ghi nhận, dư nợ là 2 triệu, hạn mức khả dụng có thể còn khoảng 8 triệu. Vào ngày chốt sao kê, hai giao dịch được tổng hợp nếu đã hạch toán trong kỳ.",
+          "Nếu sao kê ghi số phải thanh toán 2 triệu và mức tối thiểu giả định 100.000 đồng, đây là hai giá trị có ý nghĩa khác nhau. Thanh toán tối thiểu không xóa phần nợ 1,9 triệu. Số lãi thực tế tùy cách tính và điều kiện miễn lãi; không thể suy ra chỉ bằng cách lấy 1,9 triệu nhân một tỷ lệ bất kỳ."
+        ],
+        "table": {
+          "caption": "6 thuật ngữ trên thẻ và sao kê",
+          "headers": [
+            "Thuật ngữ",
+            "Ví dụ",
+            "Điều cần hiểu"
+          ],
+          "rows": [
+            [
+              "Hạn mức",
+              "10.000.000 đ",
+              "Giới hạn tín dụng"
+            ],
+            [
+              "Dư nợ",
+              "2.000.000 đ",
+              "Số tiền đang nợ"
+            ],
+            [
+              "Hạn mức khả dụng",
+              "8.000.000 đ",
+              "Có thể khác do giữ chỗ/phí"
+            ],
+            [
+              "Sao kê",
+              "2.000.000 đ",
+              "Số liệu chốt theo kỳ"
+            ],
+            [
+              "Tối thiểu",
+              "100.000 đ",
+              "Không phải trả hết nợ"
+            ],
+            [
+              "Ngày đến hạn",
+              "25/12 (ví dụ)",
+              "Mốc phải thanh toán"
+            ]
+          ],
+          "note": "Số liệu giả định do UNIFIN xây dựng để minh họa."
+        }
+      },
+      {
+        "heading": "Tạo quy trình kiểm tra trước khi sử dụng",
+        "paragraphs": [
+          "Khi xem một sản phẩm, ghi riêng phí thường niên, phí giao dịch ngoại tệ, rút tiền mặt, chậm thanh toán và lãi suất. Kiểm tra điều kiện miễn lãi cho giao dịch mua hàng; không mặc định mọi loại giao dịch đều hưởng ưu đãi như nhau.",
+          "Nếu mục tiêu là mua một món đồ có sẵn tiền, hãy so chi phí thanh toán trực tiếp và bằng thẻ, kể cả điều kiện nhận ưu đãi. Sau mỗi lần mua, trừ số tiền đó khỏi ngân sách dự kiến để không tiêu lại cùng một khoản. Đọc sao kê và phản hồi ngay nếu có giao dịch không nhận ra."
+        ],
+        "callout": "Mức hạn mức cao không làm tăng khả năng chi trả thực tế của bạn."
+      },
+      {
+        "heading": "Sử dụng thẻ có trách nhiệm",
+        "paragraphs": [
+          "Chỉ chi tiêu trong khả năng hoàn trả, thường xuyên kiểm tra sao kê, bảo vệ thông tin thẻ và tránh chia sẻ mã OTP. Nội dung này nhằm giải thích khái niệm, không phải đề xuất mở thẻ tín dụng."
+        ]
+      }
+    ],
+    "photoSource": "https://www.pexels.com/photo/10330116/",
+    "takeaways": [
+      "Hạn mức là số tín dụng có thể sử dụng, không phải thu nhập.",
+      "Phân biệt tổng dư nợ, dư nợ sao kê, thanh toán tối thiểu và ngày đến hạn.",
+      "Miễn lãi, phí và cách tính lãi phụ thuộc điều khoản thẻ."
+    ],
+    "faq": [
+      {
+        "question": "Thanh toán tối thiểu có duy trì miễn lãi không?",
+        "answer": "Không mặc định. Cần đáp ứng điều kiện của sản phẩm, thường liên quan thanh toán đầy đủ dư nợ đủ điều kiện đúng hạn."
+      },
+      {
+        "question": "Ngày đến hạn có giống ngày sao kê không?",
+        "answer": "Không. Ngày sao kê chốt dữ liệu; ngày đến hạn là hạn thanh toán."
+      }
+    ],
+    "sources": [
+      {
+        "label": "MSB – Phân biệt thẻ ghi nợ và thẻ tín dụng",
+        "url": "https://www.msb.com.vn/ve-chung-toi/tin-tuc-va-su-kien/kien-thuc-xu-huong/the-tin-dung-va-the-ghi-no-khac-nhau-nhu-the-nao-msb/"
+      },
+      {
+        "label": "CFPB – Thuật ngữ về thẻ tín dụng",
+        "url": "https://www.consumerfinance.gov/consumer-tools/credit-cards/answers/key-terms/"
+      }
+    ],
+    "cta": {
+      "label": "Ôn tập qua tình huống",
+      "href": "activities.html#financeQuiz"
+    },
+    "author": "Ban biên tập UNIFIN",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "unifin-thuc-hanh-tai-chinh-7-ngay",
+    "title": "Thử thách 7 ngày thực hành tài chính trên UNIFIN",
+    "category": "Tin dự án",
+    "summary": "Một tuần thực hành từ ghi chép khoản chi đến đặt mục tiêu tiết kiệm.",
+    "intro": "Góc thực hành của UNIFIN có một thử thách 7 ngày để bạn thử những việc nhỏ như ghi lại chi tiêu, phân loại khoản chi và đặt mục tiêu tiết kiệm.",
+    "readMinutes": 3,
+    "image": "assets/images/editorial/tin-hoat-dong.webp",
+    "sections": [
+      {
+        "heading": "Mỗi ngày một việc có thể làm ngay",
+        "paragraphs": [
+          "Bạn có thể mở thử thách từ mục Hỗ trợ → Góc thực hành và đánh dấu sau khi hoàn thành từng nhiệm vụ. Tiến độ được lưu trên trình duyệt đang sử dụng."
+        ]
+      },
+      {
+        "heading": "Lộ trình thực hành trong một tuần",
+        "paragraphs": [
+          "Dùng một cuốn sổ hoặc bảng tính đơn giản. Mỗi ngày dành khoảng 10 phút để thực hiện một nhiệm vụ; bảng bên dưới là cách tổ chức gợi ý, bạn có thể điều chỉnh theo checklist thực tế trên website. Không cần công khai dữ liệu tài khoản hoặc thông tin cá nhân."
+        ],
+        "table": {
+          "caption": "Gợi ý bảy việc thực hành",
+          "headers": [
+            "Ngày",
+            "Nhiệm vụ",
+            "Kết quả cần có"
+          ],
+          "rows": [
+            [
+              "1",
+              "Ghi nguồn tiền",
+              "Tổng tiền có thể dùng"
+            ],
+            [
+              "2",
+              "Theo dõi chi",
+              "Danh sách khoản chi"
+            ],
+            [
+              "3",
+              "Phân loại chi",
+              "Nhóm thiết yếu và linh hoạt"
+            ],
+            [
+              "4",
+              "Đặt mục tiêu",
+              "Số tiền và thời hạn"
+            ],
+            [
+              "5",
+              "Thử Calculator",
+              "Hai kỳ hạn để đối chiếu"
+            ],
+            [
+              "6",
+              "Ôn bảo mật",
+              "Nhận ra tín hiệu đáng ngờ"
+            ],
+            [
+              "7",
+              "Tổng kết",
+              "Một thay đổi cụ thể"
+            ]
+          ],
+          "note": "Lịch gợi ý học tập, không phải chứng chỉ hay chương trình bắt buộc."
+        }
+      },
+      {
+        "heading": "Biến kết quả thành thói quen",
+        "paragraphs": [
+          "Nếu ngày thứ hai nhận ra đã chi nhiều cho những khoản nhỏ, đừng chỉ ghi rằng cần tiết kiệm. Chọn một khoản cụ thể và đặt giới hạn trong tuần sau. Nếu ngày thứ năm thấy tổng lãi tăng khi kéo dài kỳ hạn, ghi lại lý do bằng lời của mình.",
+          "Sau bảy ngày, xem lại tiến độ, đọc lời giải các câu hỏi đã làm và làm lại phần chưa hiểu. Một mục tiêu thực tế hơn việc đạt điểm tối đa là có thể giải thích được một quyết định thu chi hoặc khoản vay bằng dữ liệu của chính mình."
+        ],
+        "bullets": [
+          "Chọn ít nhất một bài đọc liên quan đến vấn đề chưa hiểu.",
+          "Dùng công cụ tương ứng để thử thay đổi một biến.",
+          "Quay lại thử thách để đánh dấu công việc thực sự hoàn thành."
+        ]
+      },
+      {
+        "heading": "Ôn lại kiến thức bằng 5 câu trắc nghiệm",
+        "paragraphs": [
+          "Cùng trang có bộ câu hỏi về ngân sách, khoản vay và an toàn tài chính số. Sau khi chấm, bạn có thể đọc lời giải cho từng câu."
+        ]
+      }
+    ],
+    "imageAlt": "Hai sinh viên trao đổi bài tập ngoài trời",
+    "photoSource": "https://www.pexels.com/photo/5965518/",
+    "takeaways": [
+      "Thực hành từ số liệu của bản thân hoặc số liệu giả định.",
+      "Góc thực hành có checklist 7 ngày và câu hỏi ôn tập.",
+      "Tiến độ trên thiết bị không thay thế việc tự ghi chép các khoản thu chi."
+    ],
+    "faq": [
+      {
+        "question": "Có cần đăng nhập để tham gia không?",
+        "answer": "Không. Đây là hoạt động mô phỏng trên trình duyệt."
+      },
+      {
+        "question": "Nếu bỏ lỡ một ngày thì sao?",
+        "answer": "Có thể tiếp tục vào ngày khác. Giá trị nằm ở việc thực hành và hiểu kết quả."
+      }
+    ],
+    "sources": [],
+    "cta": {
+      "label": "Thử thách và trắc nghiệm",
+      "href": "activities.html"
+    },
+    "author": "Ban biên tập UNIFIN",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "ngan-sach-theo-tuan",
+    "category": "Quản lý chi tiêu",
+    "title": "Chia ngân sách theo tuần: Cách tránh hết tiền trước cuối tháng",
+    "summary": "Biến số tiền sinh hoạt một tháng thành giới hạn chi tiêu thực tế cho từng tuần.",
+    "intro": "Một ngân sách tháng có thể nhìn rất hợp lý, nhưng nếu chi mạnh vào tuần đầu, những tuần cuối sẽ khó xoay xở. Chia ngân sách theo thời gian giúp thấy rõ lúc nào tiền đi vào và lúc nào tiền đi ra.",
+    "sections": [
+      {
+        "heading": "Bắt đầu từ các khoản phải trả",
+        "paragraphs": [
+          "Đầu tháng, ghi ra tiền nhà, điện nước, học phí đến hạn và khoản dự phòng. Trừ các khoản này khỏi tiền có thể sử dụng; phần còn lại mới là ngân sách cho ăn uống, đi lại và nhu cầu linh hoạt."
+        ]
+      },
+      {
+        "heading": "Ví dụ với 4 triệu đồng",
+        "paragraphs": [
+          "Giả sử có 4.000.000 đồng, dành 1.400.000 đồng cho nhà ở, 400.000 đồng cho dự phòng và 200.000 đồng cho chi phí cố định khác. Còn 2.000.000 đồng. Chia thành bốn tuần, mỗi tuần 500.000 đồng; nếu tháng còn vài ngày, cần dành thêm một phần cho những ngày đó."
+        ]
+      },
+      {
+        "heading": "Đừng chỉ nhìn số dư tài khoản",
+        "paragraphs": [
+          "Số dư vẫn có thể cao trong khi tiền nhà chưa đến hạn. Hãy đánh dấu ngày thanh toán và đối chiếu khoản đã cam kết. Nếu tuần này vượt 80.000 đồng, xem tuần sau có thể giảm khoản linh hoạt nào, không cắt nhu cầu thiết yếu."
+        ]
+      },
+      {
+        "heading": "Cách chia một tháng có 31 ngày",
+        "paragraphs": [
+          "Từ 4 triệu đồng sau khi giữ 1,4 triệu tiền nhà, 400.000 đồng dự phòng và 200.000 đồng chi cố định, còn 2 triệu. Thay vì chi 500.000 đồng trong mỗi tuần rồi không còn tiền cho ba ngày cuối, chia theo 31 ngày: khoảng 64.516 đồng/ngày. Một tuần có 7 ngày tương ứng khoảng 451.613 đồng.",
+          "Giả sử bạn dự định dành đều theo thời gian, có thể làm tròn xuống 450.000 đồng/tuần và giữ 200.000 đồng cho ba ngày cuối. Không cần ép mỗi ngày chi giống nhau, chỉ cần kiểm tra tổng tuần."
+        ],
+        "table": {
+          "caption": "Ngân sách 2 triệu cho 31 ngày",
+          "headers": [
+            "Giai đoạn",
+            "Số ngày",
+            "Hạn mức minh họa"
+          ],
+          "rows": [
+            [
+              "Tuần 1",
+              "7",
+              "450.000 đ"
+            ],
+            [
+              "Tuần 2",
+              "7",
+              "450.000 đ"
+            ],
+            [
+              "Tuần 3",
+              "7",
+              "450.000 đ"
+            ],
+            [
+              "Tuần 4",
+              "7",
+              "450.000 đ"
+            ],
+            [
+              "Cuối tháng",
+              "3",
+              "200.000 đ"
+            ],
+            [
+              "Tổng",
+              "31",
+              "2.000.000 đ"
+            ]
+          ],
+          "note": "Số liệu giả định do UNIFIN xây dựng để minh họa."
+        }
+      },
+      {
+        "heading": "Xử lý khi chi vượt một tuần",
+        "paragraphs": [
+          "Nếu tuần đầu đã chi 520.000 đồng, còn 1.480.000 đồng cho 24 ngày. Hãy xem nguyên nhân: khoản đi lại bắt buộc tăng khác với mua đồ ngoài kế hoạch. Nếu nhu cầu thiết yếu tăng, điều chỉnh tổng ngân sách hoặc nguồn tiền hợp pháp, không cố cắt ăn uống.",
+          "Tạo thói quen ghi giao dịch ngay hoặc rà soát vào một ngày cố định. Bảng ngân sách UNIFIN giúp thấy khoản còn lại trong tháng, sau đó bạn có thể tự chia theo số ngày. Để giảm sai lệch, thêm khoản tiền mặt đã chi và các giao dịch chưa hạch toán."
+        ],
+        "bullets": [
+          "Đầu tuần ghi số tiền còn lại và số ngày còn lại.",
+          "Tách khoản chi bắt buộc sắp đến hạn.",
+          "Cuối tuần tính lại hạn mức thay vì cố giữ số ban đầu."
+        ]
+      },
+      {
+        "heading": "Thử thực hành",
+        "bullets": [
+          "Ghi các khoản thu chi trong bảy ngày.",
+          "Đặt giới hạn riêng cho ăn uống, đi lại và giải trí.",
+          "Cuối tuần đối chiếu số thực tế, điều chỉnh thay vì bỏ cuộc."
+        ]
+      }
+    ],
+    "image": "assets/images/articles/ngan-sach-theo-tuan.svg",
+    "imageAlt": "Minh họa UNIFIN: Chia ngân sách theo tuần: Cách tránh hết tiền trước cuối tháng",
+    "readMinutes": 4,
+    "sources": [
+      {
+        "label": "CFPB – Bộ công cụ quản lý dòng tiền và mục tiêu",
+        "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/"
+      }
+    ],
+    "cta": {
+      "label": "Tính ngân sách tháng",
+      "href": "products.html#ngan-sach"
+    },
+    "illustration": "UNIFIN — minh họa biên soạn riêng",
+    "takeaways": [
+      "Trừ tiền đã cam kết trước khi chia ngân sách linh hoạt.",
+      "Chia theo số ngày thực tế còn lại, không mặc định tháng nào cũng có 4 tuần.",
+      "Theo dõi chi thiết yếu và linh hoạt riêng để không cắt nhầm khoản cần thiết."
+    ],
+    "faq": [
+      {
+        "question": "Chia ngân sách mỗi tuần có cần mở nhiều tài khoản không?",
+        "answer": "Không. Có thể ghi sổ hoặc dùng công cụ theo dõi phù hợp."
+      },
+      {
+        "question": "Có thể chuyển phần còn dư của tuần này sang tuần sau không?",
+        "answer": "Có, nhưng trước hết kiểm tra nghĩa vụ chưa đến hạn và mục tiêu đã đặt."
+      }
+    ],
+    "author": "Ban biên tập UNIFIN",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "hoc-phi-hoc-ky-toi",
+    "category": "Tiết kiệm",
+    "title": "Chuẩn bị học phí kỳ tới mà không dồn áp lực vào cuối kỳ",
+    "summary": "Tính ngược từ ngày đóng học phí để biết cần chuẩn bị mỗi tháng bao nhiêu.",
+    "intro": "Học phí là khoản chi có hạn thanh toán tương đối rõ, nhưng thường không phát sinh hằng tháng. Nếu gộp chung với tiền sinh hoạt, bạn dễ đánh giá quá cao số tiền có thể tiêu.",
+    "sections": [
+      {
+        "heading": "Xác định tổng chi phí học tập",
+        "paragraphs": [
+          "Ngoài học phí theo thông báo của trường, ghi riêng giáo trình, học liệu và chi phí đi lại phát sinh. Chỉ đưa các khoản thực sự cần vào mục tiêu và cập nhật khi có thông tin mới."
+        ]
+      },
+      {
+        "heading": "Tính từ thời hạn đóng tiền",
+        "paragraphs": [
+          "Nếu cần 9.000.000 đồng sau sáu tháng, đã có 3.000.000 đồng thì còn thiếu 6.000.000 đồng. Chia đều sáu tháng là 1.000.000 đồng mỗi tháng, chưa tính lãi. Nếu có tháng không thể góp, tính lại số tiền còn thiếu trên số tháng còn lại."
+        ]
+      },
+      {
+        "heading": "Tách tiền theo mục đích",
+        "paragraphs": [
+          "Dùng một khoản riêng trong bảng theo dõi hoặc tài khoản phù hợp. Ghi số tiền đã dành ra để không vô tình dùng vào mua sắm. Nếu thu nhập biến động, đặt ngày rà soát sau mỗi lần nhận tiền."
+        ]
+      },
+      {
+        "heading": "Lập bảng chi phí và ba kịch bản góp",
+        "paragraphs": [
+          "Giả sử học phí dự kiến 8 triệu, giáo trình 600.000 đồng, chi phí học tập khác 400.000 đồng. Tổng là 9 triệu; bạn có 3 triệu dành riêng nên cần tích lũy 6 triệu. Nếu còn 6 tháng, mức góp là 1 triệu mỗi tháng. Nếu thực tế chỉ còn 4 tháng, mức góp tăng lên 1,5 triệu.",
+          "Thời hạn nên tính đến ngày phải có tiền, không chỉ ngày bắt đầu học kỳ. Nếu chưa có thông báo chính thức, dùng một mức ước tính có ghi rõ và cập nhật sau khi trường công bố."
+        ],
+        "table": {
+          "caption": "Ảnh hưởng của thời gian đến mức góp",
+          "headers": [
+            "Thời gian",
+            "Còn thiếu",
+            "Góp mỗi tháng"
+          ],
+          "rows": [
+            [
+              "6 tháng",
+              "6.000.000 đ",
+              "1.000.000 đ"
+            ],
+            [
+              "5 tháng",
+              "6.000.000 đ",
+              "1.200.000 đ"
+            ],
+            [
+              "4 tháng",
+              "6.000.000 đ",
+              "1.500.000 đ"
+            ]
+          ],
+          "note": "Chưa tính lãi tiền gửi, phí hay thay đổi học phí."
+        }
+      },
+      {
+        "heading": "Kiểm tra khi kế hoạch bị chậm",
+        "paragraphs": [
+          "Sau hai tháng dự kiến góp được 2 triệu nhưng thực tế mới góp 1,4 triệu, tổng tiền đã dành là 4,4 triệu. Còn 4,6 triệu cho 4 tháng, tương đương 1,15 triệu mỗi tháng. Nếu chỉ còn dư 900.000 đồng/tháng, kế hoạch đang thiếu 1 triệu trong bốn tháng.",
+          "Hãy hỏi trường về lịch đóng, chính sách hỗ trợ hoặc phương án thanh toán nếu có; xác định nguồn hỗ trợ chắc chắn, điều chỉnh chi phí linh hoạt và tránh coi thu nhập chưa xác nhận là tiền có sẵn. Trong Planner, nhập số tiền đã có ở thời điểm hiện tại và số tháng còn lại để nhận kết quả mới."
+        ],
+        "callout": "Không đưa khoản học phí cần dùng sớm vào lựa chọn có rủi ro biến động lớn hoặc khó rút tiền."
+      },
+      {
+        "heading": "Khi kế hoạch chưa cân đối",
+        "bullets": [
+          "Kiểm tra lại thời hạn và mức phí thực tế.",
+          "Trao đổi sớm với gia đình hoặc bộ phận hỗ trợ của trường về phương án phù hợp.",
+          "Không coi khoản vay là lựa chọn mặc định khi ngân sách còn thiếu."
+        ]
+      }
+    ],
+    "image": "assets/images/articles/hoc-phi-hoc-ky-toi.svg",
+    "imageAlt": "Minh họa UNIFIN: Chuẩn bị học phí kỳ tới mà không dồn áp lực vào cuối kỳ",
+    "readMinutes": 4,
+    "sources": [
+      {
+        "label": "CFPB – Bộ công cụ quản lý dòng tiền và mục tiêu",
+        "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/"
+      }
+    ],
+    "cta": {
+      "label": "Tạo kế hoạch học phí",
+      "href": "tuition.html"
+    },
+    "illustration": "UNIFIN — minh họa biên soạn riêng",
+    "takeaways": [
+      "Xác định số tiền và ngày cần thanh toán theo thông báo của trường.",
+      "Tách phần đã có, phần còn thiếu và số tháng thực sự còn lại.",
+      "Nếu mức góp vượt ngân sách, tìm giải pháp sớm thay vì chờ sát hạn."
+    ],
+    "faq": [
+      {
+        "question": "Học phí chưa công bố thì nhập số nào?",
+        "answer": "Nhập ước tính có căn cứ, ghi lại giả định và cập nhật sau khi có thông báo."
+      },
+      {
+        "question": "Công cụ có tự thu tiền học phí không?",
+        "answer": "Không. Chỉ tính phần còn thiếu và mức góp mỗi tháng."
+      }
+    ],
+    "author": "Ban biên tập UNIFIN",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "thu-nhap-khong-deu",
+    "category": "Quản lý chi tiêu",
+    "title": "Làm thêm thu nhập không đều: Lập ngân sách thế nào?",
+    "summary": "Dùng mức thu nhập thận trọng và lịch dòng tiền để giảm áp lực khi ít ca làm.",
+    "intro": "Một tháng có nhiều ca làm thêm không đồng nghĩa tháng sau cũng có mức thu tương tự. Sinh viên có nguồn thu biến động cần quan tâm đến cả số tiền và ngày thực sự nhận được tiền.",
+    "sections": [
+      {
+        "heading": "Lập mức thu cơ sở",
+        "paragraphs": [
+          "Xem ba đến sáu tháng gần nhất, tách khoản hỗ trợ tương đối ổn định và thu nhập làm thêm. Lập ngân sách thiết yếu bằng một mức thu thận trọng, không mặc định tháng tốt nhất sẽ lặp lại."
+        ]
+      },
+      {
+        "heading": "Ví dụ về dòng tiền",
+        "paragraphs": [
+          "Nếu tháng cao điểm có 4.500.000 đồng nhưng tháng thấp điểm chỉ 3.000.000 đồng, thử lập kế hoạch chi thường xuyên trên mức 3.000.000 đồng. Phần thu vượt kế hoạch dùng cho khoản sắp đến hạn hoặc dự phòng, tùy tình trạng thực tế."
+        ]
+      },
+      {
+        "heading": "Cân đối theo ngày nhận tiền",
+        "paragraphs": [
+          "Một khoản lương về ngày 20 không giúp thanh toán tiền nhà ngày 5 nếu bạn chưa có tiền dự trữ. Ghi ngày nhận thu nhập và ngày đến hạn hóa đơn; giữ đủ tiền cho các khoản ưu tiên trong khoảng trống này."
+        ]
+      },
+      {
+        "heading": "Thử lập ngân sách cho ba tháng khác nhau",
+        "paragraphs": [
+          "Bạn nhận hỗ trợ 2 triệu đồng mỗi tháng và có tiền làm thêm thay đổi từ 1 đến 2,5 triệu. Chi phí thiết yếu và nghĩa vụ đã cam kết là 2,7 triệu/tháng, chi linh hoạt dự kiến 300.000 đồng. Nếu lập kế hoạch dựa trên tháng cao nhất, một khoản mua trả góp có thể khiến tháng thấp bị thiếu tiền.",
+          "Bảng minh họa mức còn lại khi giữ tổng chi 3 triệu. Tháng cao nên được xem như cơ hội bù khoản sắp đến hạn hoặc quỹ dự phòng, không mặc định mức chi mới sẽ duy trì được."
+        ],
+        "table": {
+          "caption": "So sánh ba kịch bản thu nhập",
+          "headers": [
+            "Tháng",
+            "Thu nhập",
+            "Tổng chi",
+            "Còn lại"
+          ],
+          "rows": [
+            [
+              "Thấp",
+              "3.000.000 đ",
+              "3.000.000 đ",
+              "0 đ"
+            ],
+            [
+              "Trung bình",
+              "3.800.000 đ",
+              "3.000.000 đ",
+              "800.000 đ"
+            ],
+            [
+              "Cao",
+              "4.500.000 đ",
+              "3.000.000 đ",
+              "1.500.000 đ"
+            ]
+          ],
+          "note": "Số liệu giả định do UNIFIN xây dựng để minh họa."
+        }
+      },
+      {
+        "heading": "Quản lý khoảng trống giữa hai lần nhận tiền",
+        "paragraphs": [
+          "Nếu tiền nhà 1,2 triệu đến hạn ngày 5 nhưng thu nhập làm thêm về ngày 20, hãy giữ tiền nhà từ khoản hỗ trợ đầu tháng hoặc tháng trước. Tránh tính tiền lương chưa về vào số tiền khả dụng hôm nay.",
+          "Lập một lịch thu chi theo ngày, ghi các khoản chắc chắn và dự kiến bằng hai nhóm khác nhau. Cuối mỗi tuần cập nhật số thực nhận; nếu tháng thấp, ưu tiên khoản thiết yếu và điều chỉnh mục tiêu. Khi có tháng dư, cân nhắc dành một phần cho hóa đơn đầu tháng sau. Đây là cách giữ kế hoạch ổn định mà không cần đoán chính xác thu nhập."
+        ],
+        "bullets": [
+          "Xem lại vài tháng đã qua, xác định mức thu có thể dựa vào.",
+          "Dành riêng tiền cho nghĩa vụ đến hạn trước khi mua sắm.",
+          "Ghi rõ khi nào cần giảm chi hoặc tìm hỗ trợ để tránh thiếu tiền."
+        ]
+      },
+      {
+        "heading": "Điều chỉnh khi thiếu hụt",
+        "bullets": [
+          "Xem các khoản có thể hoãn hoặc giảm mà không ảnh hưởng việc học và sức khỏe.",
+          "Giữ một khoản đệm cho tháng ít thu nhập.",
+          "Rà soát kế hoạch mỗi tuần thay vì chỉ cuối tháng."
+        ]
+      }
+    ],
+    "image": "assets/images/articles/thu-nhap-khong-deu.svg",
+    "imageAlt": "Minh họa UNIFIN: Làm thêm thu nhập không đều: Lập ngân sách thế nào?",
+    "readMinutes": 4,
+    "sources": [
+      {
+        "label": "CFPB – Bộ công cụ quản lý dòng tiền và mục tiêu",
+        "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/"
+      }
+    ],
+    "cta": {
+      "label": "Kiểm tra ngân sách tháng",
+      "href": "products.html#ngan-sach"
+    },
+    "illustration": "UNIFIN — minh họa biên soạn riêng",
+    "takeaways": [
+      "Dùng mức thu thận trọng để tính khoản chi thường xuyên.",
+      "Quan tâm ngày nhận tiền và ngày đến hạn, không chỉ tổng thu cả tháng.",
+      "Dành khoản đệm từ tháng tốt để xử lý tháng thu nhập thấp."
+    ],
+    "faq": [
+      {
+        "question": "Có dùng thu nhập trung bình để lập ngân sách không?",
+        "answer": "Có thể tham khảo, nhưng tháng thấp và ngày nhận tiền mới quyết định khả năng thanh toán ngắn hạn."
+      },
+      {
+        "question": "Tháng thu nhập cao có nên tăng ngay chi thường xuyên?",
+        "answer": "Cần xem liệu mức thu đó có lặp lại và các nghĩa vụ tương lai đã được chuẩn bị chưa."
+      }
+    ],
+    "author": "Ban biên tập UNIFIN",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "chi-phi-dang-ky-tu-dong",
+    "category": "Quản lý chi tiêu",
+    "title": "Các khoản đăng ký tự động: Chi phí nhỏ dễ bị bỏ quên",
+    "summary": "Kiểm tra phí ứng dụng, gói xem phim và dịch vụ gia hạn để hiểu chi tiêu định kỳ.",
+    "intro": "Nhiều khoản phí nhỏ được trừ tự động nên không xuất hiện trong trí nhớ khi tổng kết chi tiêu. Việc rà soát định kỳ giúp bạn biết đang trả tiền cho dịch vụ nào, thay vì cắt giảm theo cảm tính.",
+    "sections": [
+      {
+        "heading": "Đọc lịch sử thanh toán",
+        "paragraphs": [
+          "Lọc giao dịch một đến ba tháng và ghi tên dịch vụ, số tiền, chu kỳ gia hạn. Nhận diện khoản phí hằng năm dễ bị bỏ qua nếu chỉ nhìn tháng hiện tại."
+        ]
+      },
+      {
+        "heading": "Cộng chi phí theo năm",
+        "paragraphs": [
+          "Ba dịch vụ giả định giá 39.000, 69.000 và 99.000 đồng mỗi tháng có tổng chi 207.000 đồng, tương đương 2.484.000 đồng trong 12 tháng nếu giá không đổi. So sánh với mức sử dụng thực tế để đánh giá."
+        ]
+      },
+      {
+        "heading": "Lưu ý với gói dùng thử",
+        "paragraphs": [
+          "Kiểm tra thời điểm bắt đầu thu tiền, giá sau ưu đãi và điều kiện hủy. Đặt nhắc lịch trước ngày gia hạn. Gói miễn phí ban đầu không nhất thiết miễn phí mãi."
+        ]
+      },
+      {
+        "heading": "Tính chi phí năm thay vì chỉ nhìn giá tháng",
+        "paragraphs": [
+          "Một gói 69.000 đồng/tháng có vẻ nhỏ nhưng trong 12 tháng là 828.000 đồng nếu giá không đổi. Hãy cộng cả các ứng dụng học tập, lưu trữ và giải trí dùng chung; đừng hủy dịch vụ cần thiết chỉ vì thấy con số tổng lớn. Tìm khoản không sử dụng hoặc trùng chức năng trước."
+        ],
+        "table": {
+          "caption": "Ví dụ rà soát ba dịch vụ",
+          "headers": [
+            "Dịch vụ giả định",
+            "Giá/tháng",
+            "Chi phí 12 tháng",
+            "Tần suất dùng"
+          ],
+          "rows": [
+            [
+              "Học tập",
+              "39.000 đ",
+              "468.000 đ",
+              "4 lần/tuần"
+            ],
+            [
+              "Giải trí",
+              "69.000 đ",
+              "828.000 đ",
+              "1 lần/tháng"
+            ],
+            [
+              "Lưu trữ",
+              "99.000 đ",
+              "1.188.000 đ",
+              "Hằng ngày"
+            ],
+            [
+              "Tổng",
+              "207.000 đ",
+              "2.484.000 đ",
+              "—"
+            ]
+          ],
+          "note": "Số liệu giả định do UNIFIN xây dựng để minh họa."
+        }
+      },
+      {
+        "heading": "Cách quyết định giữ, đổi gói hoặc hủy",
+        "paragraphs": [
+          "Đối với từng dịch vụ, kiểm tra số lần sử dụng, tính năng thực sự cần, dữ liệu sẽ mất nếu hủy và lựa chọn khác. Nếu dịch vụ giải trí ít dùng được hủy trước kỳ sau và không có phí hủy, bạn có thể giảm chi phí 69.000 đồng mỗi tháng; không tính phần đã trả như khoản có thể lấy lại nếu điều khoản không cho hoàn.",
+          "Khi đăng ký dùng thử, đặt lịch nhắc trước hạn gia hạn. Hủy thông qua tài khoản hoặc kênh chính thức và lưu thông báo xác nhận. Nếu vẫn bị trừ tiền, xem lại điều khoản, liên hệ nhà cung cấp hoặc đơn vị thanh toán phù hợp; không cung cấp OTP cho người tự xưng hỗ trợ hoàn tiền."
+        ],
+        "bullets": [
+          "Liệt kê các khoản lặp lại từ sao kê và giao dịch ví.",
+          "Chọn khoản ít dùng để đánh giá trước.",
+          "Tính lại ngân sách sau khi phí thực sự không còn phát sinh."
+        ]
+      },
+      {
+        "heading": "Sau khi hủy dịch vụ",
+        "bullets": [
+          "Giữ thông báo xác nhận hủy.",
+          "Kiểm tra sao kê sau ngày gia hạn dự kiến.",
+          "Nếu phát sinh khoản không nhận diện, liên hệ nhà cung cấp hoặc ngân hàng qua kênh chính thức."
+        ]
+      }
+    ],
+    "image": "assets/images/articles/chi-phi-dang-ky-tu-dong.svg",
+    "imageAlt": "Minh họa UNIFIN: Các khoản đăng ký tự động: Chi phí nhỏ dễ bị bỏ quên",
+    "readMinutes": 4,
+    "sources": [
+      {
+        "label": "FTC – Gói dùng thử và tự động gia hạn",
+        "url": "https://consumer.ftc.gov/articles/getting-and-out-free-trials-auto-renewals-and-negative-option-subscriptions"
+      }
+    ],
+    "cta": {
+      "label": "Rà soát chi phí tháng",
+      "href": "products.html#ngan-sach"
+    },
+    "illustration": "UNIFIN — minh họa biên soạn riêng",
+    "takeaways": [
+      "Kiểm tra dịch vụ định kỳ theo tháng và theo năm.",
+      "Gói dùng thử có thể chuyển thành gói trả phí; xem ngày gia hạn và cách hủy.",
+      "Lưu xác nhận hủy và theo dõi giao dịch sau đó."
+    ],
+    "faq": [
+      {
+        "question": "Xóa ứng dụng có tự hủy đăng ký không?",
+        "answer": "Không nhất thiết. Kiểm tra trạng thái đăng ký ở tài khoản hoặc nền tảng thanh toán."
+      },
+      {
+        "question": "Gói trả theo năm có luôn rẻ hơn không?",
+        "answer": "Không. So giá tổng, thời gian sử dụng thực tế và điều kiện hủy/hoàn tiền."
+      }
+    ],
+    "author": "Ban biên tập UNIFIN",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "muc-tieu-smart",
+    "category": "Tiết kiệm",
+    "title": "Tiết kiệm theo mục tiêu SMART: Biến mong muốn thành kế hoạch",
+    "summary": "Đặt mục tiêu cụ thể, có số tiền và thời hạn, rồi theo dõi tiến độ hằng tháng.",
+    "intro": "Mong muốn như đi du lịch, học thêm ngoại ngữ hoặc mua thiết bị học tập sẽ dễ thực hiện hơn nếu chuyển thành một kế hoạch có thể đo lường. Mỗi người có nhu cầu khác nhau, vì vậy mục tiêu cần do chính bạn xác định.",
+    "sections": [
+      {
+        "heading": "SMART có nghĩa gì?",
+        "paragraphs": [
+          "Một mục tiêu hữu ích nên cụ thể, đo được, có khả năng đạt, phù hợp với nhu cầu và có thời hạn. Thay vì chỉ nói muốn tiết kiệm, hãy ghi số tiền mong muốn, ngày cần tiền và mức góp dự kiến."
+        ]
+      },
+      {
+        "heading": "Tính phần còn thiếu",
+        "paragraphs": [
+          "Ví dụ, một mục tiêu 6.000.000 đồng trong tám tháng, đã có 1.200.000 đồng. Phần còn lại là 4.800.000 đồng, tương đương 600.000 đồng/tháng nếu góp đều. Đây là mô phỏng không tính lãi."
+        ]
+      },
+      {
+        "heading": "Kiểm tra tính khả thi",
+        "paragraphs": [
+          "Nếu ngân sách chỉ còn dư 400.000 đồng mỗi tháng, không nhất thiết ép bản thân góp 600.000 đồng. Bạn có thể kéo dài thời gian hoặc điều chỉnh quy mô mục tiêu. Giữ nhu cầu thiết yếu và quỹ khẩn cấp tách biệt."
+        ]
+      },
+      {
+        "heading": "Chuyển một mong muốn thành mục tiêu đo được",
+        "paragraphs": [
+          "Ví dụ bạn muốn dành tiền học ngoại ngữ, đi du lịch hoặc mua thiết bị. Thay vì đặt tên chung chung là Tiết kiệm nhiều hơn, hãy ghi rõ số tiền cần đạt, ngày cần sử dụng và số tiền đã dành riêng. Một mục tiêu 6 triệu trong tám tháng, đã có 1,2 triệu, cần góp 600.000 đồng/tháng.",
+          "Bảng dưới cho thấy những thay đổi khi mức góp 600.000 đồng chưa phù hợp. Nếu ngân sách chỉ cho phép 400.000 đồng, thời gian để đạt 6 triệu sẽ là 12 tháng trong giả định không có lãi."
+        ],
+        "table": {
+          "caption": "Ba kịch bản cho mục tiêu cá nhân",
+          "headers": [
+            "Mục tiêu",
+            "Đã có",
+            "Thời gian",
+            "Góp/tháng"
+          ],
+          "rows": [
+            [
+              "6.000.000 đ",
+              "1.200.000 đ",
+              "8 tháng",
+              "600.000 đ"
+            ],
+            [
+              "6.000.000 đ",
+              "1.200.000 đ",
+              "12 tháng",
+              "400.000 đ"
+            ],
+            [
+              "4.400.000 đ",
+              "1.200.000 đ",
+              "8 tháng",
+              "400.000 đ"
+            ]
+          ],
+          "note": "Số liệu giả định do UNIFIN xây dựng để minh họa."
+        }
+      },
+      {
+        "heading": "Theo dõi tiến độ theo số tiền thực đã góp",
+        "paragraphs": [
+          "Nếu sau ba tháng bạn đã có 2,7 triệu thay vì 3 triệu như kế hoạch, phần còn thiếu là 3,3 triệu. Với năm tháng còn lại, cần 660.000 đồng/tháng. Đây là phép tính để đánh giá kế hoạch, không phải yêu cầu phải tăng mức góp nếu không đủ tiền.",
+          "Mở Planner, đặt tên mục tiêu tùy ý, nhập số tiền đã dành và thời hạn. Lưu kế hoạch trên trình duyệt nếu muốn xem lại. Mỗi lần cập nhật, dùng số dư thực tế của khoản dành riêng, không cộng những khoản hứa hỗ trợ chưa nhận được."
+        ],
+        "visual": {
+          "title": "Tiến độ mục tiêu 6 triệu",
+          "items": [
+            {
+              "label": "Đã có",
+              "value": 2700000,
+              "display": "2.700.000 đ · 45%"
+            },
+            {
+              "label": "Còn thiếu",
+              "value": 3300000,
+              "display": "3.300.000 đ · 55%"
+            }
+          ],
+          "unit": "đ",
+          "note": "Tổng hai phần là 6 triệu đồng; giá trị minh họa."
+        },
+        "callout": "Tính khả thi của mục tiêu quan trọng hơn việc cố giữ nguyên thời hạn ban đầu."
+      },
+      {
+        "heading": "Theo dõi trên UNIFIN",
+        "bullets": [
+          "Nhập tên mục tiêu của riêng bạn.",
+          "Điền số tiền cần có, số tiền hiện có và số tháng còn lại.",
+          "Cập nhật sau mỗi lần góp để thấy tiến độ mới."
+        ]
+      }
+    ],
+    "image": "assets/images/articles/muc-tieu-smart.svg",
+    "imageAlt": "Minh họa UNIFIN: Tiết kiệm theo mục tiêu SMART: Biến mong muốn thành kế hoạch",
+    "readMinutes": 4,
+    "sources": [
+      {
+        "label": "CFPB – Bộ công cụ quản lý dòng tiền và mục tiêu",
+        "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/"
+      }
+    ],
+    "cta": {
+      "label": "Tạo mục tiêu tiết kiệm",
+      "href": "planner.html?goal=new"
+    },
+    "illustration": "UNIFIN — minh họa biên soạn riêng",
+    "takeaways": [
+      "Viết mục tiêu cụ thể, có số tiền và thời hạn.",
+      "Mức góp = phần còn thiếu chia số tháng còn lại, chưa tính lãi.",
+      "Nếu mức góp cao hơn phần dư thực tế, điều chỉnh thời hạn hoặc quy mô."
+    ],
+    "faq": [
+      {
+        "question": "Có bắt buộc đặt mục tiêu mua một món đồ cụ thể không?",
+        "answer": "Không. Có thể là học phí, dự phòng hoặc bất kỳ mục tiêu tự chọn nào."
+      },
+      {
+        "question": "Công cụ có tính lãi tiết kiệm không?",
+        "answer": "Không; mức góp được tính từ phần còn thiếu và thời gian."
+      }
+    ],
+    "author": "Ban biên tập UNIFIN",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "lai-kep-va-thoi-gian",
+    "category": "Tiết kiệm",
+    "title": "Lãi kép là gì? Vì sao thời gian có thể tạo khác biệt?",
+    "summary": "So sánh lãi đơn và lãi kép bằng một ví dụ số tiền nhỏ, dễ kiểm tra.",
+    "intro": "Khi phần lãi được nhập vào gốc để tiếp tục sinh lãi, số dư có thể tăng theo cơ chế lãi kép. Hiểu nguyên tắc này giúp phân biệt giá trị hiện tại và giá trị tương lai của một khoản tiền.",
+    "sections": [
+      {
+        "heading": "Lãi đơn và lãi kép",
+        "paragraphs": [
+          "Lãi đơn tính trên số vốn ban đầu. Nếu lãi được nhập gốc cuối mỗi năm, giá trị sau n năm với lãi suất năm r cố định là P × (1 + r)^n. Trong đó r viết dưới dạng thập phân; 5% tương ứng 0,05."
+        ]
+      },
+      {
+        "heading": "Ví dụ với 5 triệu đồng",
+        "paragraphs": [
+          "Giả sử gửi 5.000.000 đồng, lãi suất 5%/năm, trong ba năm, không góp thêm và không có phí. Lãi đơn cho tổng 5.750.000 đồng. Nếu nhập lãi vào gốc mỗi năm, tổng là 5.788.125 đồng. Chênh lệch 38.125 đồng xuất phát từ phần lãi tiếp tục sinh lãi."
+        ]
+      },
+      {
+        "heading": "Điều kiện của ví dụ",
+        "paragraphs": [
+          "Ví dụ giả định lãi suất không đổi. Khi tái tục thực tế, lãi suất có thể thay đổi; rút tiền sớm hoặc chọn nhận lãi định kỳ cũng làm kết quả khác. Không dùng mức 5% ở đây như một báo giá hiện hành."
+        ]
+      },
+      {
+        "heading": "Đọc bảng tăng trưởng qua từng năm",
+        "paragraphs": [
+          "Với 5 triệu đồng, 5%/năm, giả định nhập lãi mỗi cuối năm và không góp thêm, năm đầu lãi là 250.000 đồng. Năm thứ hai tính trên 5,25 triệu nên lãi là 262.500 đồng, cao hơn 12.500 đồng so với lãi đơn. Nếu lãi được rút ra thay vì nhập gốc thì phép tính khác đi.",
+          "Để tách ảnh hưởng thời gian khỏi các yếu tố khác, bảng giữ nguyên vốn và lãi suất ở mọi năm. Mỗi dòng là giá trị tại cuối năm, không phải lợi nhuận được cam kết."
+        ],
+        "table": {
+          "caption": "Lãi đơn và lãi kép (5 triệu, 5%/năm)",
+          "headers": [
+            "Năm",
+            "Lãi đơn: tổng",
+            "Lãi kép: tổng",
+            "Chênh lệch"
+          ],
+          "rows": [
+            [
+              "1",
+              "5.250.000",
+              "5.250.000",
+              "0"
+            ],
+            [
+              "2",
+              "5.500.000",
+              "5.512.500",
+              "12.500"
+            ],
+            [
+              "3",
+              "5.750.000",
+              "5.788.125",
+              "38.125"
+            ],
+            [
+              "5",
+              "6.250.000",
+              "6.381.408",
+              "131.408"
+            ],
+            [
+              "10",
+              "7.500.000",
+              "8.144.473",
+              "644.473"
+            ]
+          ],
+          "note": "Đơn vị: đồng; vốn 5 triệu, lãi suất giả định không đổi, làm tròn đến đồng."
+        },
+        "visual": {
+          "title": "Giá trị tích lũy theo lãi kép",
+          "items": [
+            {
+              "label": "Năm 1",
+              "value": 5250000,
+              "display": "5.250.000 đ"
+            },
+            {
+              "label": "Năm 3",
+              "value": 5788125,
+              "display": "5.788.125 đ"
+            },
+            {
+              "label": "Năm 5",
+              "value": 6381408,
+              "display": "6.381.408 đ"
+            },
+            {
+              "label": "Năm 10",
+              "value": 8144473,
+              "display": "8.144.473 đ"
+            }
+          ],
+          "unit": "đ",
+          "note": "Giá trị cuối kỳ, bao gồm cả vốn ban đầu."
+        }
+      },
+      {
+        "heading": "Điều gì làm kết quả thực tế khác mô hình?",
+        "paragraphs": [
+          "Nếu nhận lãi hàng tháng và sử dụng ngay, lãi không tiếp tục sinh lãi trong cùng khoản gửi. Nếu tái tục, mức lãi suất kỳ mới có thể thay đổi. Tần suất nhập lãi cũng ảnh hưởng phép tính, vì cần xác định lãi suất áp dụng theo kỳ tương ứng.",
+          "Với mục tiêu cần tiền đúng hạn, thử lập kế hoạch bằng khoản góp chưa tính lãi trước. Ví dụ cần 10 triệu sau 10 tháng và hiện có 2 triệu: mức góp cơ sở là 800.000 đồng/tháng. Sau đó đọc điều kiện sản phẩm thực tế để xem phần lãi có thể thay đổi kế hoạch thế nào."
+        ],
+        "callout": "Ví dụ chỉ dùng để hiểu toán tài chính; không bảo đảm mức sinh lời thực tế."
+      },
+      {
+        "heading": "Áp dụng vào mục tiêu",
+        "paragraphs": [
+          "Nếu lập kế hoạch cho khoản tiền phải có đúng hạn, hãy tính mức góp cần thiết ngay cả khi không tính lãi. Lãi phát sinh có thể xem là phần bổ sung, không phải khoản chắc chắn trước khi kiểm tra điều khoản."
+        ]
+      }
+    ],
+    "image": "assets/images/articles/lai-kep-va-thoi-gian.svg",
+    "imageAlt": "Minh họa UNIFIN: Lãi kép là gì? Vì sao thời gian có thể tạo khác biệt?",
+    "readMinutes": 4,
+    "sources": [
+      {
+        "label": "Investor.gov – Giải thích lãi kép",
+        "url": "https://www.investor.gov/additional-resources/information/youth/teachers-classroom-resources/what-compound-interest"
+      }
+    ],
+    "cta": {
+      "label": "Lập mục tiêu không phụ thuộc lãi",
+      "href": "planner.html?goal=new"
+    },
+    "illustration": "UNIFIN — minh họa biên soạn riêng",
+    "takeaways": [
+      "Lãi kép xảy ra khi phần lãi được nhập vào gốc và tiếp tục sinh lãi.",
+      "Kết quả phụ thuộc lãi suất, thời gian, tần suất nhập lãi và các điều kiện.",
+      "Không dùng kết quả giả định như cam kết lãi suất ngân hàng."
+    ],
+    "faq": [
+      {
+        "question": "Lãi kép có chỉ áp dụng cho đầu tư không?",
+        "answer": "Không. Có thể áp dụng cho khoản gửi hoặc khoản nợ có cơ chế nhập lãi, tùy điều khoản."
+      },
+      {
+        "question": "Có thể so hai mức lãi suất bằng cùng một bảng không?",
+        "answer": "Chỉ khi làm rõ tần suất nhập lãi, thời hạn, phí và giả định; không chỉ so con số quảng cáo."
+      }
+    ],
+    "author": "Ban biên tập UNIFIN",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "tiet-kiem-co-ky-han",
+    "category": "Tiết kiệm",
+    "title": "Gửi tiết kiệm có kỳ hạn hay không kỳ hạn?",
+    "summary": "Hiểu sự khác nhau giữa khả năng rút tiền và mức lãi trước khi chọn nơi giữ tiền.",
+    "intro": "Không phải mọi khoản tiền nhàn rỗi đều có cùng thời hạn sử dụng. Tiền dành cho sinh hoạt tuần sau khác với khoản dự kiến cần vào học kỳ tiếp theo.",
+    "sections": [
+      {
+        "heading": "Hai cách giữ tiền",
+        "paragraphs": [
+          "Tiền gửi không kỳ hạn thường có tính linh hoạt cao. Tiền gửi có kỳ hạn gắn với thời gian gửi xác định và điều kiện lãi suất tương ứng. Cần đọc quy định rút gốc, tái tục và phương thức trả lãi của từng sản phẩm."
+        ]
+      },
+      {
+        "heading": "Phân chia theo thời điểm cần tiền",
+        "paragraphs": [
+          "Ví dụ có 8.000.000 đồng, trong đó 2.000.000 đồng cần dùng trong tháng và 6.000.000 đồng dành cho học kỳ sau. Nếu đưa toàn bộ vào khoản có kỳ hạn dài, bạn có thể phải rút trước hạn chỉ vì chi phí thường ngày."
+        ]
+      },
+      {
+        "heading": "Rút trước hạn có thể thay đổi tiền lãi",
+        "paragraphs": [
+          "Một số sản phẩm áp dụng lãi không kỳ hạn cho phần tiền rút sớm. Khả năng rút một phần và cách tính lãi phần còn lại tùy điều khoản. Không suy luận rằng mọi ngân hàng đều có cùng quy tắc."
+        ]
+      },
+      {
+        "heading": "Tách 8 triệu đồng theo thời điểm cần dùng",
+        "paragraphs": [
+          "Giả sử bạn có 8 triệu đồng; cần 2 triệu trong một tháng tới và 6 triệu sau sáu tháng. Nếu toàn bộ được gửi cùng kỳ hạn dài, một khoản chi sớm có thể khiến bạn phải phá vỡ kế hoạch. Một cách lập bảng là tách dòng tiền trước rồi đối chiếu với kỳ hạn sản phẩm.",
+          "Giả định 6 triệu được gửi đủ 6 tháng với lãi suất đơn 4%/năm: tiền lãi minh họa 120.000 đồng. Con số không phải lãi suất hiện hành, và nếu cách tính theo số ngày thực tế, ngày gửi hay rút trước hạn khác thì số tiền có thể khác."
+        ],
+        "table": {
+          "caption": "So sánh theo nhu cầu sử dụng",
+          "headers": [
+            "Tiêu chí",
+            "Không kỳ hạn",
+            "Có kỳ hạn"
+          ],
+          "rows": [
+            [
+              "Thời điểm sử dụng",
+              "Linh hoạt hơn",
+              "Theo thời hạn/thỏa thuận"
+            ],
+            [
+              "Lãi",
+              "Theo sản phẩm",
+              "Theo kỳ hạn và điều khoản"
+            ],
+            [
+              "Chi phí rút sớm",
+              "Xem biểu phí",
+              "Có thể thay đổi mức lãi"
+            ],
+            [
+              "Mục đích tham khảo",
+              "Tiền cần sớm",
+              "Tiền chưa cần trong kỳ"
+            ]
+          ],
+          "note": "Bảng khái niệm, không thay thế biểu phí hay điều khoản ngân hàng."
+        }
+      },
+      {
+        "heading": "Đọc điều khoản trước khi khóa tiền",
+        "paragraphs": [
+          "Ghi ngày cần sử dụng, ngày đáo hạn, cách nhận lãi, cách tái tục và quy định rút một phần hoặc toàn bộ. Không chỉ nhìn lãi suất của kỳ hạn dài nhất; nếu thời gian nhận tiền không phù hợp, bạn có thể không đạt mục tiêu đúng hạn.",
+          "Khi tiền dùng cho học phí hoặc tiền nhà, giữ một phần đủ linh hoạt theo dòng tiền. Trước khi gửi thực tế, kiểm tra thông tin cập nhật từ tổ chức nhận tiền gửi. Dùng Planner để biết mục tiêu còn thiếu bao nhiêu, không để mức lãi giả định quyết định thay khả năng chi trả."
+        ],
+        "bullets": [
+          "Ghi từng mốc cần tiền, không gộp tất cả thành một ngày.",
+          "Đọc lãi suất, cách tính và điều kiện rút sớm từ nguồn chính thức.",
+          "Kiểm tra chính sách đáo hạn trước khi xác nhận."
+        ]
+      },
+      {
+        "heading": "Trước khi lựa chọn",
+        "bullets": [
+          "Xác định ngày cần dùng tiền.",
+          "Đọc lãi suất, cách trả lãi và điều kiện rút trước hạn.",
+          "Giữ phần tiền có thể cần ngay ở nơi phù hợp với nhu cầu thanh khoản."
+        ]
+      }
+    ],
+    "image": "assets/images/articles/tiet-kiem-co-ky-han.svg",
+    "imageAlt": "Minh họa UNIFIN: Gửi tiết kiệm có kỳ hạn hay không kỳ hạn?",
+    "readMinutes": 4,
+    "sources": [
+      {
+        "label": "CFPB – Tìm nơi giữ tiền tiết kiệm và lựa chọn dịch vụ tài chính",
+        "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/"
+      }
+    ],
+    "cta": {
+      "label": "Tính mục tiêu cần đạt",
+      "href": "planner.html?goal=new"
+    },
+    "illustration": "UNIFIN — minh họa biên soạn riêng",
+    "takeaways": [
+      "Tiền cần dùng sớm phải được cân nhắc về khả năng rút.",
+      "So sánh thời gian gửi, phương thức trả lãi, rút trước hạn và tái tục.",
+      "Không mặc định mọi sản phẩm có cùng lãi suất và điều khoản."
+    ],
+    "faq": [
+      {
+        "question": "Rút trước hạn có luôn mất toàn bộ lãi không?",
+        "answer": "Không thể kết luận chung; kiểm tra hợp đồng và quy định của sản phẩm."
+      },
+      {
+        "question": "Kỳ hạn dài hơn có luôn tốt hơn không?",
+        "answer": "Không. Cần xét thời điểm cần tiền, lãi và khả năng rút."
+      }
+    ],
+    "author": "Ban biên tập UNIFIN",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "the-ghi-no-va-tin-dung",
+    "category": "Thẻ & ngân hàng",
+    "title": "Thẻ ghi nợ và thẻ tín dụng: Khác nhau ở nguồn tiền nào?",
+    "summary": "Phân biệt nguồn tiền, nghĩa vụ thanh toán và các khoản phí của hai loại thẻ.",
+    "intro": "Cả hai loại thẻ có thể được sử dụng để mua hàng không dùng tiền mặt, nhưng cách hình thành số tiền thanh toán lại khác nhau. Hiểu sự khác biệt giúp tránh nhầm số dư có thể chi với khoản nợ phải hoàn trả.",
+    "sections": [
+      {
+        "heading": "Thẻ ghi nợ",
+        "paragraphs": [
+          "Thông thường, giao dịch trừ vào số tiền trong tài khoản thanh toán. Nếu được cấp thấu chi, có thể phát sinh khoản vay và chi phí riêng. Vì vậy vẫn cần xem số dư khả dụng và điều khoản tài khoản."
+        ]
+      },
+      {
+        "heading": "Thẻ tín dụng",
+        "paragraphs": [
+          "Giao dịch sử dụng hạn mức tín dụng do tổ chức phát hành cấp. Chủ thẻ có nghĩa vụ thanh toán theo sao kê; phí và lãi có thể phát sinh nếu không đáp ứng điều kiện. Hạn mức không phải thu nhập cá nhân."
+        ]
+      },
+      {
+        "heading": "Một ví dụ đơn giản",
+        "paragraphs": [
+          "Nếu mua sách giá 450.000 đồng bằng thẻ ghi nợ, số tiền thường được trừ ngay khỏi tài khoản. Với thẻ tín dụng, khoản 450.000 đồng trở thành một phần nghĩa vụ cần trả. Bạn vẫn cần dành số tiền đó trong ngân sách."
+        ]
+      },
+      {
+        "heading": "Cùng mua một món hàng, dòng tiền khác nhau thế nào?",
+        "paragraphs": [
+          "Giả sử bạn có 2 triệu đồng trong tài khoản và mua sách 450.000 đồng. Với thẻ ghi nợ thông thường, sau khi giao dịch được hạch toán, số dư còn 1.550.000 đồng. Với thẻ tín dụng, tài khoản tiền gửi chưa bị trừ ngay nhưng phát sinh nghĩa vụ 450.000 đồng cần thanh toán theo sao kê. Về ngân sách, cả hai cách đều tiêu dùng 450.000 đồng.",
+          "Nếu bạn lại chi toàn bộ 2 triệu tiền mặt chỉ vì tài khoản chưa bị trừ, đến hạn sẽ thiếu tiền trả thẻ. Cần ghi khoản mua bằng thẻ tín dụng vào sổ chi tiêu ngay ngày phát sinh."
+        ],
+        "table": {
+          "caption": "Phân biệt theo chức năng",
+          "headers": [
+            "Tiêu chí",
+            "Thẻ ghi nợ",
+            "Thẻ tín dụng"
+          ],
+          "rows": [
+            [
+              "Nguồn tiền",
+              "Số dư; có thể có thấu chi",
+              "Hạn mức được cấp"
+            ],
+            [
+              "Thời điểm giảm tiền",
+              "Khi giao dịch xử lý",
+              "Khi thanh toán dư nợ"
+            ],
+            [
+              "Nghĩa vụ",
+              "Thường không tạo nợ tín dụng",
+              "Hoàn trả theo sao kê"
+            ],
+            [
+              "Chi phí",
+              "Theo biểu phí",
+              "Có thể thêm lãi và phí"
+            ],
+            [
+              "Điều kiện sử dụng",
+              "Số dư/hạn mức khả dụng",
+              "Hạn mức và khả năng trả"
+            ]
+          ],
+          "note": "Bảng khái quát; thấu chi và điều kiện từng sản phẩm cần kiểm tra riêng."
+        }
+      },
+      {
+        "heading": "Đọc thông tin sản phẩm theo nhu cầu",
+        "paragraphs": [
+          "Nếu mục đích là thanh toán hằng ngày trong số tiền đang có, xem các phí giao dịch, số dư tối thiểu nếu có và giới hạn thanh toán. Nếu cần tìm hiểu thẻ tín dụng, đọc thêm cách tính lãi, ngày đến hạn, điều kiện miễn lãi, phí rút tiền mặt và ưu đãi.",
+          "Trước mỗi giao dịch, kiểm tra khoản chi có nằm trong ngân sách hay không; sau giao dịch, giữ số tiền dự kiến thanh toán thẻ. Đặt thông báo giao dịch và kiểm tra trên ứng dụng chính thức. Khi nghi ngờ bị lộ thông tin, liên hệ tổ chức phát hành để bảo vệ thẻ."
+        ],
+        "bullets": [
+          "Xác nhận loại thẻ trong ứng dụng hoặc hợp đồng, không chỉ nhìn logo.",
+          "So sánh toàn bộ biểu phí, không chỉ ưu đãi quảng cáo.",
+          "Theo dõi số dư và dư nợ riêng biệt."
+        ]
+      },
+      {
+        "heading": "Những thông tin cần kiểm tra",
+        "bullets": [
+          "Biểu phí thường niên, rút tiền và giao dịch ngoại tệ.",
+          "Ngày sao kê, hạn thanh toán và điều kiện miễn lãi đối với thẻ tín dụng.",
+          "Cách khóa thẻ và báo giao dịch bất thường."
+        ]
+      }
+    ],
+    "image": "assets/images/articles/the-ghi-no-va-tin-dung.svg",
+    "imageAlt": "Minh họa UNIFIN: Thẻ ghi nợ và thẻ tín dụng: Khác nhau ở nguồn tiền nào?",
+    "readMinutes": 4,
+    "sources": [
+      {
+        "label": "MSB – Phân biệt thẻ ghi nợ và thẻ tín dụng",
+        "url": "https://www.msb.com.vn/ve-chung-toi/tin-tuc-va-su-kien/kien-thuc-xu-huong/the-tin-dung-va-the-ghi-no-khac-nhau-nhu-the-nao-msb/"
+      },
+      {
+        "label": "CFPB – Thuật ngữ về thẻ tín dụng",
+        "url": "https://www.consumerfinance.gov/consumer-tools/credit-cards/answers/key-terms/"
+      }
+    ],
+    "cta": {
+      "label": "Ôn tập kiến thức về thẻ",
+      "href": "activities.html#financeQuiz"
+    },
+    "illustration": "UNIFIN — minh họa biên soạn riêng",
+    "takeaways": [
+      "Thẻ ghi nợ thường dùng số dư tài khoản, thẻ tín dụng dùng hạn mức phải hoàn trả.",
+      "Ưu đãi, phí, hạn mức và điều kiện phát hành tùy từng sản phẩm.",
+      "Không coi tiền được cấp tín dụng là tiền thu nhập."
+    ],
+    "faq": [
+      {
+        "question": "Visa có phải luôn là thẻ tín dụng không?",
+        "answer": "Không. Tên mạng thanh toán không xác định nguồn tiền; có cả sản phẩm ghi nợ và tín dụng."
+      },
+      {
+        "question": "Thẻ ghi nợ có thể phát sinh nợ không?",
+        "answer": "Nếu có thấu chi hay khoản tín dụng kèm theo, phần đó có thể tạo nghĩa vụ riêng."
+      }
+    ],
+    "author": "Ban biên tập UNIFIN",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "ngay-sao-ke-han-thanh-toan",
+    "category": "Thẻ & ngân hàng",
+    "title": "Ngày sao kê, hạn thanh toán và miễn lãi khác nhau thế nào?",
+    "summary": "Đọc đúng ba mốc thời gian quan trọng trước khi sử dụng thẻ tín dụng.",
+    "intro": "Một trong những nhầm lẫn phổ biến là coi ngày mua hàng, ngày lập sao kê và ngày đến hạn thanh toán là một. Thực tế, đây là các mốc phục vụ những mục đích khác nhau.",
+    "sections": [
+      {
+        "heading": "Hiểu từng mốc",
+        "paragraphs": [
+          "Ngày giao dịch ghi nhận khoản mua; ngày sao kê tổng hợp các giao dịch trong chu kỳ; hạn thanh toán là mốc phải trả theo quy định của tổ chức phát hành. Ngày hạch toán và ngày giao dịch có thể không trùng nhau."
+        ]
+      },
+      {
+        "heading": "Ví dụ minh họa",
+        "paragraphs": [
+          "Giả sử sao kê lập ngày 10 và hạn trả là ngày 25. Một khoản mua được ghi nhận trước ngày chốt có thể nằm trên sao kê này. Giao dịch sau ngày chốt thường thuộc chu kỳ sau. Các ngày ở đây chỉ là ví dụ, không phải quy tắc cho mọi thẻ."
+        ]
+      },
+      {
+        "heading": "Miễn lãi có điều kiện",
+        "paragraphs": [
+          "Khi sản phẩm có thời gian miễn lãi cho mua hàng, việc trả toàn bộ dư nợ sao kê đúng hạn và đáp ứng các điều kiện khác có thể giúp tránh lãi. Rút tiền mặt hoặc khoản nợ còn tồn đọng có thể có cách tính khác."
+        ]
+      },
+      {
+        "heading": "Ví dụ một chu kỳ sao kê",
+        "paragraphs": [
+          "Giả sử ngân hàng chốt sao kê ngày 10 hằng tháng, ngày đến hạn là 25 cùng tháng. Bạn mua sách ngày 3 và giao dịch được hạch toán ngày 4, nên có thể vào sao kê ngày 10. Khoản mua ngày 12, hạch toán ngày 13, giả sử sẽ vào sao kê kỳ kế tiếp. Khoảng thời gian từ ngày mua đến hạn không bằng nhau.",
+          "Ví dụ chỉ minh họa cách đọc chu kỳ, không khẳng định ngày sao kê nào áp dụng cho thẻ thật. Nếu giao dịch gần ngày chốt, cần kiểm tra giao dịch đã hạch toán ở kỳ nào."
+        ],
+        "table": {
+          "caption": "Lịch minh họa, không áp dụng chung cho mọi thẻ",
+          "headers": [
+            "Mốc",
+            "Khoản A",
+            "Khoản B"
+          ],
+          "rows": [
+            [
+              "Ngày mua",
+              "03/10",
+              "12/10"
+            ],
+            [
+              "Ngày hạch toán",
+              "04/10",
+              "13/10"
+            ],
+            [
+              "Ngày sao kê giả định",
+              "10/10",
+              "10/11"
+            ],
+            [
+              "Hạn thanh toán giả định",
+              "25/10",
+              "25/11"
+            ],
+            [
+              "Thời gian từ mua đến hạn",
+              "22 ngày",
+              "44 ngày"
+            ]
+          ],
+          "note": "Số liệu giả định do UNIFIN xây dựng để minh họa."
+        }
+      },
+      {
+        "heading": "Cách đọc sao kê và tránh hiểu nhầm về miễn lãi",
+        "paragraphs": [
+          "Nếu thẻ có cơ chế miễn lãi cho giao dịch mua hàng đủ điều kiện, cần đọc số tiền phải thanh toán đầy đủ và thời điểm ghi nhận. Dư nợ chuyển từ kỳ trước, giao dịch rút tiền mặt, phí hoặc khoản trả góp có thể áp dụng quy định khác. Không suy luận rằng trả tối thiểu là đủ để miễn lãi.",
+          "Tạo nhắc lịch vài ngày trước hạn phù hợp với thời gian hạch toán của kênh thanh toán. Sau khi trả, kiểm tra giao dịch đã được ghi nhận và giữ thông tin xác nhận. Nếu số dư hoặc giao dịch bất thường, liên hệ tổ chức phát hành qua kênh chính thức."
+        ],
+        "callout": "Cụm “miễn lãi tối đa” không có nghĩa mọi giao dịch đều được miễn lãi đúng số ngày quảng cáo."
+      },
+      {
+        "heading": "Thói quen đọc sao kê",
+        "bullets": [
+          "Kiểm tra số tiền đến hạn, không chỉ số tiền thanh toán tối thiểu.",
+          "Đặt nhắc lịch trước hạn và kiểm tra giao dịch đã được ghi nhận.",
+          "Liên hệ ngân hàng nếu có giao dịch không nhận diện."
+        ]
+      }
+    ],
+    "image": "assets/images/articles/ngay-sao-ke-han-thanh-toan.svg",
+    "imageAlt": "Minh họa UNIFIN: Ngày sao kê, hạn thanh toán và miễn lãi khác nhau thế nào?",
+    "readMinutes": 4,
+    "sources": [
+      {
+        "label": "MSB – Cơ chế sao kê và miễn lãi",
+        "url": "https://www.msb.com.vn/ve-chung-toi/tin-tuc-va-su-kien/kien-thuc-xu-huong/the-tin-dung-va-the-ghi-no-khac-nhau-nhu-the-nao-msb/"
+      },
+      {
+        "label": "CFPB – Khái niệm thời gian miễn lãi",
+        "url": "https://www.consumerfinance.gov/ask-cfpb/how-is-credit-card-interest-calculated-en-47/"
+      }
+    ],
+    "cta": {
+      "label": "Thực hành tình huống thẻ",
+      "href": "activities.html#financeQuiz"
+    },
+    "illustration": "UNIFIN — minh họa biên soạn riêng",
+    "takeaways": [
+      "Ngày giao dịch, ngày hạch toán, ngày sao kê và ngày đến hạn là các mốc khác nhau.",
+      "Miễn lãi phụ thuộc loại giao dịch và điều kiện thanh toán.",
+      "Đừng chờ sát hạn; kiểm tra trạng thái thanh toán đã được ghi nhận."
+    ],
+    "faq": [
+      {
+        "question": "Mua ngay sau ngày sao kê có luôn được miễn lãi dài nhất không?",
+        "answer": "Không thể bảo đảm; còn phụ thuộc ngày hạch toán, loại giao dịch và điều kiện sản phẩm."
+      },
+      {
+        "question": "Nếu thanh toán qua ứng dụng khác vào ngày đến hạn thì sao?",
+        "answer": "Cần xem thời gian ghi nhận và xác nhận thanh toán; có thể không hạch toán ngay."
+      }
+    ],
+    "author": "Ban biên tập UNIFIN",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "tra-toi-thieu-the-tin-dung",
+    "category": "Thẻ & ngân hàng",
+    "title": "Trả tối thiểu thẻ tín dụng có nghĩa là đã hết nợ?",
+    "summary": "Phân biệt số tiền tối thiểu đến hạn với dư nợ phải hoàn trả.",
+    "intro": "Khi nhìn sao kê, số tiền thanh toán tối thiểu có thể thấp hơn nhiều so với tổng dư nợ. Khoảng chênh lệch đó không tự biến mất sau khi bạn thanh toán.",
+    "sections": [
+      {
+        "heading": "Khoản tối thiểu là gì?",
+        "paragraphs": [
+          "Đây là số tiền tối thiểu cần trả theo sao kê và điều khoản thẻ. Trả đúng mức tối thiểu có thể giúp tránh một số hậu quả của chậm trả, nhưng phần nợ còn lại vẫn tồn tại và có thể chịu lãi."
+        ]
+      },
+      {
+        "heading": "Ví dụ giả định",
+        "paragraphs": [
+          "Sao kê ghi nợ 3.000.000 đồng và yêu cầu tối thiểu 150.000 đồng. Nếu trả 150.000 đồng, còn 2.850.000 đồng trước các khoản lãi, phí hoặc giao dịch mới. Không thể kết luận tiền lãi chỉ từ hai số này vì còn tùy hợp đồng."
+        ]
+      },
+      {
+        "heading": "Vì sao nợ kéo dài?",
+        "paragraphs": [
+          "Khi mỗi tháng chỉ trả một phần nhỏ, tiền lãi và các giao dịch phát sinh có thể làm tốc độ giảm nợ chậm đi. Theo dõi tổng dư nợ thay vì chỉ hỏi mình đã trả đủ tối thiểu hay chưa."
+        ]
+      },
+      {
+        "heading": "Ba cách thanh toán trên cùng một sao kê",
+        "paragraphs": [
+          "Giả sử sao kê là 3 triệu và mức tối thiểu là 150.000 đồng. Bảng so sánh chỉ trừ tiền đã trả khỏi số dư ban đầu, chưa thêm lãi, phí hay giao dịch mới. Mục đích là nhìn rõ lượng nợ còn tồn tại sau mỗi phương án, không dự đoán lãi thực tế của thẻ.",
+          "Nếu trả 1 triệu, phần còn lại trước lãi phí là 2 triệu; nếu chỉ trả 150.000 đồng thì là 2,85 triệu. Sự khác biệt 850.000 đồng ảnh hưởng số tiền còn nợ sang kỳ sau."
+        ],
+        "table": {
+          "caption": "Dư nợ còn lại ngay sau thanh toán (giả định)",
+          "headers": [
+            "Phương án",
+            "Đã trả",
+            "Còn nợ trước lãi/phí"
+          ],
+          "rows": [
+            [
+              "Tối thiểu",
+              "150.000 đ",
+              "2.850.000 đ"
+            ],
+            [
+              "Trả một phần",
+              "1.000.000 đ",
+              "2.000.000 đ"
+            ],
+            [
+              "Trả hết sao kê",
+              "3.000.000 đ",
+              "0 đ"
+            ]
+          ],
+          "note": "Số liệu giả định do UNIFIN xây dựng để minh họa."
+        },
+        "visual": {
+          "title": "Dư nợ còn lại trước lãi và phí",
+          "items": [
+            {
+              "label": "Trả tối thiểu",
+              "value": 2850000,
+              "display": "2.850.000 đ"
+            },
+            {
+              "label": "Trả 1 triệu",
+              "value": 2000000,
+              "display": "2.000.000 đ"
+            },
+            {
+              "label": "Trả hết sao kê",
+              "value": 0,
+              "display": "0 đ"
+            }
+          ],
+          "unit": "đ",
+          "note": ""
+        }
+      },
+      {
+        "heading": "Tại sao không nên chỉ theo dõi khoản tối thiểu?",
+        "paragraphs": [
+          "Nếu số tiền trả thấp hơn tổng lãi, phí và chi tiêu mới, dư nợ có thể không giảm dù bạn thanh toán hằng tháng. Ngay cả khi dư nợ giảm, thời gian trả hết có thể kéo dài. Cần đọc sao kê để biết khoản thanh toán đã được phân bổ ra sao, không giả định phần còn lại được miễn lãi.",
+          "Nếu dự kiến khó trả, ghi tổng số nợ và ngày đến hạn, lập ngân sách dựa trên số tiền thực nhận, hạn chế giao dịch mới chưa cần thiết và liên hệ tổ chức phát hành sớm. Hỏi rõ lãi, phí, điều kiện phương án trả nợ và tác động đến nghĩa vụ hiện tại."
+        ],
+        "callout": "Không áp dụng công thức Calculator gốc cố định trực tiếp cho dư nợ thẻ tín dụng: cơ chế tính lãi và thanh toán có thể khác."
+      },
+      {
+        "heading": "Khi gặp khó khăn",
+        "paragraphs": [
+          "Lập bảng thu chi, kiểm tra số tiền thực sự có thể trả và liên hệ tổ chức phát hành sớm để hỏi phương án phù hợp. Không dựa vào quảng cáo hứa xóa nợ nhanh."
+        ]
+      }
+    ],
+    "image": "assets/images/articles/tra-toi-thieu-the-tin-dung.svg",
+    "imageAlt": "Minh họa UNIFIN: Trả tối thiểu thẻ tín dụng có nghĩa là đã hết nợ?",
+    "readMinutes": 4,
+    "sources": [
+      {
+        "label": "CFPB – Đọc điều khoản thanh toán tối thiểu",
+        "url": "https://www.consumerfinance.gov/data-research/credit-card-data/know-you-owe-credit-cards/"
+      },
+      {
+        "label": "MSB – Lưu ý lãi và phí thẻ",
+        "url": "https://www.msb.com.vn/ve-chung-toi/tin-tuc-va-su-kien/kien-thuc-xu-huong/the-tin-dung-va-the-ghi-no-khac-nhau-nhu-the-nao-msb/"
+      }
+    ],
+    "cta": {
+      "label": "Kiểm tra dòng tiền để trả nợ",
+      "href": "products.html#ngan-sach"
+    },
+    "illustration": "UNIFIN — minh họa biên soạn riêng",
+    "takeaways": [
+      "Thanh toán tối thiểu không đồng nghĩa với trả hết dư nợ.",
+      "Lãi và phí có thể tiếp tục phát sinh tùy điều khoản.",
+      "Để đánh giá kế hoạch, theo dõi số nợ còn lại và khả năng trả thực tế."
+    ],
+    "faq": [
+      {
+        "question": "Trả tối thiểu đúng hạn có nghĩa không mất lãi không?",
+        "answer": "Không. Đây là nghĩa vụ tối thiểu; điều kiện miễn lãi là vấn đề riêng."
+      },
+      {
+        "question": "Có thể lấy dư nợ còn lại nhân lãi suất năm chia 12 để biết lãi thẻ không?",
+        "answer": "Không chắc. Lãi có thể tính theo ngày, loại giao dịch và quy tắc hợp đồng."
+      }
+    ],
+    "author": "Ban biên tập UNIFIN",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "mua-truoc-tra-sau",
+    "category": "Khoản vay",
+    "title": "Mua trước trả sau: 0% lãi có đồng nghĩa với không mất phí?",
+    "summary": "Hiểu nghĩa vụ trả góp và cộng tổng các khoản phải thanh toán trước khi mua.",
+    "intro": "Hình thức mua trước trả sau có thể chia một giao dịch thành nhiều lần thanh toán. Mức thanh toán ban đầu nhỏ khiến giá sản phẩm có vẻ dễ tiếp cận, nhưng nghĩa vụ trả tiền vẫn tồn tại.",
+    "sections": [
+      {
+        "heading": "Đọc toàn bộ lịch thanh toán",
+        "paragraphs": [
+          "Kiểm tra giá mua, khoản trả trước, số kỳ, ngày đến hạn và mọi khoản phí. Nếu quảng cáo không tính lãi, vẫn cần đọc điều kiện chậm trả, hủy giao dịch và hoàn tiền."
+        ]
+      },
+      {
+        "heading": "Một giỏ hàng không chỉ có một khoản góp",
+        "paragraphs": [
+          "Giả sử món đồ giá 1.600.000 đồng được chia bốn lần 400.000 đồng, chưa tính phí. Nếu đồng thời có một khoản trả góp khác 300.000 đồng cùng kỳ, tổng nghĩa vụ kỳ đó là 700.000 đồng. Hãy xem ngân sách có đủ cho cả hai hay không."
+        ]
+      },
+      {
+        "heading": "Rủi ro khi có nhiều khoản cùng lúc",
+        "paragraphs": [
+          "Các khoản trả nhỏ ở nhiều ứng dụng có thể khiến bạn mất dấu tổng số nợ. Ghi lại từng hợp đồng và ngày thanh toán. Nếu giá trả góp khác giá trả ngay, so sánh toàn bộ chi phí thay vì chỉ nhìn tỷ lệ lãi quảng cáo."
+        ]
+      },
+      {
+        "heading": "Ví dụ hai phương án mua cùng một món đồ",
+        "paragraphs": [
+          "Giá thanh toán ngay là 2 triệu đồng. Phương án chia bốn kỳ quảng cáo 0% lãi nhưng giả sử có phí dịch vụ 80.000 đồng. Nếu phí thu riêng, tổng phải trả là 2,08 triệu đồng. Nếu giá mua ngay được giảm còn 1,9 triệu đồng mà trả góp không được áp dụng giảm giá, chênh lệch thực tế giữa hai lựa chọn là 180.000 đồng.",
+          "Bảng sau chỉ minh họa cách so sánh tổng chi phí; không đại diện cho bất kỳ dịch vụ nào."
+        ],
+        "table": {
+          "caption": "Chi phí cần đặt cạnh nhau",
+          "headers": [
+            "Hạng mục",
+            "Trả ngay",
+            "Chia 4 kỳ"
+          ],
+          "rows": [
+            [
+              "Giá sau ưu đãi",
+              "1.900.000 đ",
+              "2.000.000 đ"
+            ],
+            [
+              "Lãi",
+              "0 đ",
+              "0 đ"
+            ],
+            [
+              "Phí giả định",
+              "0 đ",
+              "80.000 đ"
+            ],
+            [
+              "Tổng trả",
+              "1.900.000 đ",
+              "2.080.000 đ"
+            ],
+            [
+              "Chênh lệch",
+              "—",
+              "180.000 đ"
+            ]
+          ],
+          "note": "Số liệu giả định do UNIFIN xây dựng để minh họa."
+        }
+      },
+      {
+        "heading": "Ghi lịch trả góp trước khi xác nhận",
+        "paragraphs": [
+          "Nếu đang có khoản trả góp 300.000 đồng cùng kỳ, một khoản mới 500.000 đồng làm tổng nghĩa vụ kỳ đó thành 800.000 đồng, chưa kể phí nếu có. Đừng chỉ xem từng khoản riêng lẻ; ghi ngày đến hạn, số kỳ còn lại và tổng nghĩa vụ trên một bảng.",
+          "Đọc cách xử lý nếu trả hàng, hủy mua hoặc trễ hạn. Nếu dùng trích tiền tự động, kiểm tra tài khoản nguồn đủ tiền trước ngày thanh toán. Khi so sánh, sử dụng tổng chi phí và số tiền lớn nhất cần trả trong từng kỳ, không lấy mức 0% làm lý do duy nhất."
+        ],
+        "bullets": [
+          "So giá trả ngay với giá trả góp cùng thời điểm.",
+          "Ghi tất cả phí và thời điểm thu phí.",
+          "Kiểm tra khoản góp với ngân sách tháng."
+        ]
+      },
+      {
+        "heading": "Câu hỏi trước khi mua",
+        "bullets": [
+          "Đây có phải món đồ cần thiết ngay?",
+          "Tôi có đủ tiền cho từng kỳ sau khi chi các khoản thiết yếu?",
+          "Điều khoản trả chậm, hoàn hàng và phí được giải thích rõ chưa?"
+        ]
+      }
+    ],
+    "image": "assets/images/articles/mua-truoc-tra-sau.svg",
+    "imageAlt": "Minh họa UNIFIN: Mua trước trả sau: 0% lãi có đồng nghĩa với không mất phí?",
+    "readMinutes": 4,
+    "sources": [
+      {
+        "label": "CFPB – Phí của dịch vụ mua trước trả sau",
+        "url": "https://www.consumerfinance.gov/ask-cfpb/do-buy-now-pay-later-bnpl-loans-have-fees-en-2118/"
+      },
+      {
+        "label": "CFPB – Phí khoản vay",
+        "url": "https://www.consumerfinance.gov/ask-cfpb/do-personal-installment-loans-have-fees-en-2120/"
+      }
+    ],
+    "cta": {
+      "label": "Kiểm tra ngân sách trước khi mua",
+      "href": "products.html#ngan-sach"
+    },
+    "illustration": "UNIFIN — minh họa biên soạn riêng",
+    "takeaways": [
+      "0% lãi không tự động đồng nghĩa không có phí hoặc chênh lệch giá.",
+      "Gộp mọi khoản góp đến hạn để biết nghĩa vụ theo thời gian.",
+      "Kiểm tra hoàn tiền, hủy giao dịch và hậu quả khi thanh toán trễ."
+    ],
+    "faq": [
+      {
+        "question": "Có thể mua nhiều món cùng lúc nếu mỗi kỳ trả ít không?",
+        "answer": "Cần cộng tất cả nghĩa vụ đến hạn và xem khả năng trả, không chỉ từng khoản."
+      },
+      {
+        "question": "Calculator của UNIFIN tính phí trả sau không?",
+        "answer": "Không. Bổ sung phí và lịch thực tế theo điều khoản nếu dùng công cụ để so sánh."
+      }
+    ],
+    "author": "Ban biên tập UNIFIN",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "so-sanh-phi-khoan-vay",
+    "category": "Khoản vay",
+    "title": "So sánh khoản vay: Đừng chỉ nhìn vào lãi suất quảng cáo",
+    "summary": "Tính cả tiền lãi, phí và số tiền thực nhận để đọc đúng chi phí vay.",
+    "intro": "Hai khoản vay có cùng lãi suất không nhất thiết có cùng chi phí. Phương pháp tính lãi, thời hạn, phí và điều kiện hợp đồng có thể làm kết quả khác nhau.",
+    "sections": [
+      {
+        "heading": "Những số liệu cần đặt cạnh nhau",
+        "paragraphs": [
+          "So sánh cùng số tiền, kỳ hạn, phương thức trả gốc, lãi suất và các khoản bắt buộc. Ghi rõ phí thu ban đầu, phí định kỳ và phí phát sinh có điều kiện. Phân biệt số tiền trên hợp đồng với số tiền thực nhận."
+        ]
+      },
+      {
+        "heading": "Ví dụ hai phương án giả định",
+        "paragraphs": [
+          "Khoản A có tổng lãi 780.000 đồng và không phí; khoản B có tổng lãi 700.000 đồng nhưng phí bắt buộc 200.000 đồng. Tổng chi phí A là 780.000 đồng, B là 900.000 đồng. Lãi thấp hơn không có nghĩa tổng chi phí thấp hơn."
+        ]
+      },
+      {
+        "heading": "Cần kiểm tra thêm điều gì?",
+        "paragraphs": [
+          "Xem lãi cố định hay thay đổi, điều kiện tất toán sớm, chậm trả và dịch vụ đi kèm. Ví dụ chỉ so sánh số tiền chi phí trong cùng thời hạn và cùng số tiền vay, không phải đánh giá đầy đủ mọi hợp đồng."
+        ]
+      },
+      {
+        "heading": "Lập bảng đối chiếu khi phí được trừ ngay",
+        "paragraphs": [
+          "Giả sử hai phương án đều ghi gốc 12 triệu đồng trong cùng thời hạn. A tính lãi 780.000 đồng, không phí. B tính lãi 700.000 đồng và phí bắt buộc 200.000 đồng. Nếu phí của B được khấu trừ lúc giải ngân, số tiền thực nhận chỉ còn 11,8 triệu, mặc dù hợp đồng ghi gốc 12 triệu.",
+          "Tổng các kỳ của B là 12,7 triệu, nhưng chi phí so với số tiền thực nhận vẫn là 900.000 đồng. So với A, B nhận ít hơn 200.000 đồng và chịu chi phí cao hơn 120.000 đồng. Cần tránh tính khoản phí hai lần nếu nó đã được trừ từ tiền giải ngân."
+        ],
+        "table": {
+          "caption": "Ví dụ phí khấu trừ lúc giải ngân",
+          "headers": [
+            "Chỉ tiêu",
+            "Khoản A",
+            "Khoản B"
+          ],
+          "rows": [
+            [
+              "Gốc trên hợp đồng",
+              "12.000.000 đ",
+              "12.000.000 đ"
+            ],
+            [
+              "Thực nhận",
+              "12.000.000 đ",
+              "11.800.000 đ"
+            ],
+            [
+              "Lãi",
+              "780.000 đ",
+              "700.000 đ"
+            ],
+            [
+              "Tổng tiền trả theo kỳ",
+              "12.780.000 đ",
+              "12.700.000 đ"
+            ],
+            [
+              "Chi phí so với thực nhận",
+              "780.000 đ",
+              "900.000 đ"
+            ]
+          ],
+          "note": "Số liệu giả định do UNIFIN xây dựng để minh họa."
+        }
+      },
+      {
+        "heading": "Những câu cần hỏi khi nhận bảng điều khoản",
+        "paragraphs": [
+          "Yêu cầu làm rõ khoản phí bắt buộc hay tự chọn, thu ở thời điểm nào, có cộng vào vốn vay không. Hỏi lãi cố định trong toàn thời gian hay có thể đổi, ngày bắt đầu tính lãi và công thức trả nợ. Nếu định tất toán sớm, xem cách tính phí và số tiền cần trả thực tế.",
+          "So sánh hai phương án bằng bảng dòng tiền. Nếu ngày nhận và trả khác nhau đáng kể, chỉ so tổng tiền chưa phản ánh toàn bộ chi phí theo thời gian; cần đọc thêm chỉ tiêu lãi suất hiệu dụng hoặc thông tin chi phí công bố phù hợp. UNIFIN chỉ mô phỏng gốc và lãi, không định giá mọi hợp đồng."
+        ],
+        "callout": "Đừng dựa vào một con số lãi suất hoặc thông tin truyền miệng để xác nhận điều khoản vay."
+      },
+      {
+        "heading": "Thử trên UNIFIN",
+        "paragraphs": [
+          "Công cụ Calculator mô phỏng gốc và lãi theo thông số nhập. Hãy dùng kết quả làm một phần của bảng so sánh, sau đó bổ sung các khoản phí theo tài liệu chính thức."
+        ]
+      }
+    ],
+    "image": "assets/images/articles/so-sanh-phi-khoan-vay.svg",
+    "imageAlt": "Minh họa UNIFIN: So sánh khoản vay: Đừng chỉ nhìn vào lãi suất quảng cáo",
+    "readMinutes": 4,
+    "sources": [
+      {
+        "label": "Timo – Ví dụ tính trả góp và phân biệt cách tính lãi",
+        "url": "https://timo.vn/blogs/vay-20-trieu-tra-gop/"
+      },
+      {
+        "label": "CFPB – Các loại phí khoản vay",
+        "url": "https://www.consumerfinance.gov/ask-cfpb/do-personal-installment-loans-have-fees-en-2120/"
+      }
+    ],
+    "cta": {
+      "label": "Tính riêng phần gốc và lãi",
+      "href": "calculator.html"
+    },
+    "illustration": "UNIFIN — minh họa biên soạn riêng",
+    "takeaways": [
+      "Đặt cùng số tiền thực nhận và thời hạn khi so sánh các phương án.",
+      "Tổng chi phí gồm lãi và phí thực tế, không chỉ mức lãi danh nghĩa.",
+      "Kiểm tra cả lịch thanh toán, phí có điều kiện và khả năng chi trả."
+    ],
+    "faq": [
+      {
+        "question": "Nếu có phí bảo hiểm thì có luôn bắt buộc không?",
+        "answer": "Không thể kết luận chung. Hỏi đơn vị cho vay và đọc rõ điều kiện, giá và sự tự nguyện của dịch vụ."
+      },
+      {
+        "question": "Nếu trả sớm có chắc tiết kiệm được toàn bộ lãi còn lại không?",
+        "answer": "Không. Kiểm tra phí trả trước, cách tính lãi đến ngày thanh toán và điều khoản của khoản vay."
+      }
+    ],
+    "author": "Ban biên tập UNIFIN",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "ky-han-vay-tong-lai",
+    "category": "Khoản vay",
+    "title": "Vay dài hạn hơn: Tiền trả mỗi tháng giảm nhưng tổng lãi ra sao?",
+    "summary": "Đối chiếu hai kỳ hạn bằng thuật toán gốc cố định, lãi tính trên dư nợ còn lại.",
+    "intro": "Khi kéo dài kỳ hạn, phần gốc phải trả mỗi tháng thường thấp hơn. Tuy nhiên, dư nợ tồn tại trong thời gian dài hơn cũng làm tổng lãi có thể tăng nếu các điều kiện khác không đổi.",
+    "sections": [
+      {
+        "heading": "Giữ cùng giả định",
+        "paragraphs": [
+          "Vay 12.000.000 đồng với lãi suất cố định 12%/năm, trả gốc đều hàng tháng và tính lãi trên dư nợ đầu kỳ. Lãi suất tháng là 1%. Không tính phí, ngày lẻ hay phạt."
+        ]
+      },
+      {
+        "heading": "So sánh 12 và 24 tháng",
+        "paragraphs": [
+          "Với 12 tháng: gốc tháng 1.000.000 đồng; kỳ đầu 1.120.000 đồng; tổng lãi 780.000 đồng. Với 24 tháng: gốc tháng 500.000 đồng; kỳ đầu 620.000 đồng; tổng lãi 1.500.000 đồng. Kỳ hạn dài hơn giảm áp lực kỳ đầu nhưng tăng tổng lãi 720.000 đồng."
+        ]
+      },
+      {
+        "heading": "Vì sao có chênh lệch?",
+        "paragraphs": [
+          "Trong phương án gốc cố định, tổng lãi bằng số tiền vay nhân lãi suất tháng nhân (n + 1)/2, với n là số tháng. Mỗi lần trả gốc làm dư nợ giảm. Kỳ hạn càng dài thì tốc độ giảm dư nợ mỗi tháng càng chậm."
+        ]
+      },
+      {
+        "heading": "So sánh bốn kỳ hạn ở cùng mức lãi suất",
+        "paragraphs": [
+          "Với 12 triệu đồng và 12%/năm, lãi kỳ đầu luôn là 120.000 đồng vì dư nợ đầu tiên chưa thay đổi. Khi chọn 6, 12, 24 hoặc 36 tháng, phần gốc chia đều khác nhau. Bảng hiển thị khoản lớn nhất (kỳ đầu) và tổng chi phí theo mô hình UNIFIN.",
+          "Công thức tổng lãi P × r × (n + 1)/2 giả định trả gốc đều, lãi suất không đổi và mỗi kỳ một tháng. Không dùng công thức này để kết luận về khoản vay trả đều cả gốc lẫn lãi hoặc tính lãi theo ngày."
+        ],
+        "table": {
+          "caption": "12 triệu đồng, 12%/năm, chưa gồm phí",
+          "headers": [
+            "Kỳ hạn",
+            "Kỳ đầu",
+            "Kỳ cuối",
+            "Tổng lãi",
+            "Tổng trả"
+          ],
+          "rows": [
+            [
+              "6 tháng",
+              "2.120.000 đ",
+              "2.020.000 đ",
+              "420.000 đ",
+              "12.420.000 đ"
+            ],
+            [
+              "12 tháng",
+              "1.120.000 đ",
+              "1.010.000 đ",
+              "780.000 đ",
+              "12.780.000 đ"
+            ],
+            [
+              "24 tháng",
+              "620.000 đ",
+              "505.000 đ",
+              "1.500.000 đ",
+              "13.500.000 đ"
+            ],
+            [
+              "36 tháng",
+              "453.333 đ",
+              "336.667 đ",
+              "2.220.000 đ",
+              "14.220.000 đ"
+            ]
+          ],
+          "note": "Số liệu giả định do UNIFIN xây dựng để minh họa."
+        },
+        "visual": {
+          "title": "Tổng lãi theo thời gian",
+          "items": [
+            {
+              "label": "6 tháng",
+              "value": 420000,
+              "display": "420.000 đ"
+            },
+            {
+              "label": "12 tháng",
+              "value": 780000,
+              "display": "780.000 đ"
+            },
+            {
+              "label": "24 tháng",
+              "value": 1500000,
+              "display": "1.500.000 đ"
+            },
+            {
+              "label": "36 tháng",
+              "value": 2220000,
+              "display": "2.220.000 đ"
+            }
+          ],
+          "unit": "đ",
+          "note": ""
+        }
+      },
+      {
+        "heading": "Kiểm tra khả năng trả nợ bằng kịch bản thu nhập thấp",
+        "paragraphs": [
+          "Nếu phần còn lại sau chi thiết yếu là 1 triệu/tháng, kỳ đầu 12 tháng là 1,12 triệu, cao hơn số dư dự kiến; phương án 24 tháng kỳ đầu 620.000 đồng còn lại 380.000 đồng trước các khoản khác. Nếu thu nhập giảm 400.000 đồng, ngay cả phương án 24 tháng cũng thiếu 20.000 đồng.",
+          "Đây là ví dụ về kiểm tra sức chịu đựng của ngân sách, không phải lựa chọn kỳ hạn thay người dùng. Có thể cân nhắc giảm số tiền vay hoặc hoãn khoản mua chưa cần thiết, xem lại nghĩa vụ và điều khoản. Trên Calculator, thay một thông số mỗi lần để hiểu tác động của từng biến."
+        ],
+        "bullets": [
+          "Giữ vốn và lãi suất khi so kỳ hạn. Calculator hiện hỗ trợ 6, 12, 18, 24 tháng; 36 tháng trong bảng là ví dụ mở rộng.",
+          "Đọc khoản trả cao nhất và tổng lãi.",
+          "Thử một tháng thu nhập thấp trước khi kết luận kế hoạch phù hợp."
+        ]
+      },
+      {
+        "heading": "Kiểm tra khả năng trả nợ",
+        "paragraphs": [
+          "Đối chiếu kỳ trả cao nhất với ngân sách thực tế, không chỉ nhìn số tiền trả thấp nhất. Công cụ mô phỏng hỗ trợ thay đổi kỳ hạn nhưng không thay thế bảng tính lãi và phí của bên cho vay."
+        ]
+      }
+    ],
+    "image": "assets/images/articles/ky-han-vay-tong-lai.svg",
+    "imageAlt": "Minh họa UNIFIN: Vay dài hạn hơn: Tiền trả mỗi tháng giảm nhưng tổng lãi ra sao?",
+    "readMinutes": 4,
+    "sources": [
+      {
+        "label": "Timo – Ví dụ tính trả góp và phân biệt cách tính lãi",
+        "url": "https://timo.vn/blogs/vay-20-trieu-tra-gop/"
+      },
+      {
+        "label": "CFPB – Các loại phí khoản vay",
+        "url": "https://www.consumerfinance.gov/ask-cfpb/do-personal-installment-loans-have-fees-en-2120/"
+      }
+    ],
+    "cta": {
+      "label": "So sánh kỳ hạn trên Calculator",
+      "href": "calculator.html"
+    },
+    "illustration": "UNIFIN — minh họa biên soạn riêng",
+    "takeaways": [
+      "Trong mô hình gốc cố định, kỳ hạn dài giảm khoản gốc phải trả mỗi tháng.",
+      "Ở cùng vốn và lãi suất, kỳ hạn dài làm tăng tổng lãi.",
+      "Cân đối cả chi phí toàn kỳ, khoản trả kỳ đầu và số tiền dự phòng."
+    ],
+    "faq": [
+      {
+        "question": "Kỳ hạn 36 tháng có luôn đắt hơn 12 tháng không?",
+        "answer": "Trong mô hình này nếu vốn và lãi suất dương không đổi, có. Hợp đồng thật có thể có mức lãi và phí khác."
+      },
+      {
+        "question": "Có thể chỉ dựa vào khoản trả bình quân tháng để chọn không?",
+        "answer": "Không nên bỏ qua lịch đến hạn thực tế, nhất là kỳ đầu và khoản phí phát sinh."
+      }
+    ],
+    "author": "Ban biên tập UNIFIN",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "canh-bao-qr-gia-mao",
+    "category": "An toàn số",
+    "title": "Cẩn thận với mã QR trên poster ưu đãi tài chính",
+    "summary": "Nhận biết ấn phẩm giả mạo và xác minh thông tin trước khi cung cấp dữ liệu.",
+    "intro": "Hình ảnh có logo ngân hàng và ưu đãi hấp dẫn không tự chứng minh được tính xác thực. Trong cảnh báo ngày 31/03/2026, Vietcombank nêu tình huống kẻ xấu dùng poster giả và mã QR để dẫn người dùng đến kênh liên hệ không chính thức.",
+    "sections": [
+      {
+        "heading": "Vì sao mã QR cần được kiểm tra?",
+        "paragraphs": [
+          "Mã QR có thể dẫn đến một địa chỉ web hoặc thông tin liên hệ bất kỳ. Việc quét mã không xác thực được chủ sở hữu trang đích; logo, màu sắc và thiết kế quen thuộc cũng có thể bị sao chép."
+        ]
+      },
+      {
+        "heading": "Tình huống minh họa",
+        "paragraphs": [
+          "Bạn thấy bài đăng về chương trình lãi suất cao trong nhóm chat và mã QR yêu cầu nhập thông tin đăng nhập. Trước khi thao tác, hãy mở ứng dụng ngân hàng theo cách thường dùng hoặc vào địa chỉ chính thức đã biết để xác minh chương trình."
+        ]
+      },
+      {
+        "heading": "Những dấu hiệu cần cảnh giác",
+        "bullets": [
+          "Bị thúc ép chuyển tiền hoặc cung cấp mã xác thực.",
+          "Địa chỉ trang đích lạ, tên miền gần giống thương hiệu.",
+          "Người tự nhận là nhân viên yêu cầu mật khẩu hoặc OTP."
+        ]
+      },
+      {
+        "heading": "Phân tích một poster giả định từng bước",
+        "paragraphs": [
+          "Trong nhóm sinh viên xuất hiện ảnh quảng cáo lãi suất ưu đãi, có logo giống một ngân hàng quen thuộc. Mã QR dẫn đến trang yêu cầu đăng nhập để xem điều kiện. Bạn không cần quét mã để kiểm tra có ưu đãi thật hay không; hãy mở ứng dụng ngân hàng hoặc tự truy cập trang chính thức và tìm tên chương trình.",
+          "Vietcombank đã công bố cảnh báo ngày 31/03/2026 về ấn phẩm lãi suất bị giả mạo và mã QR dẫn tới thông tin liên hệ hoặc trang không chính thức. Điều này minh họa vì sao thiết kế đẹp và logo quen thuộc không đủ để xác thực một chương trình. Không suy luận rằng tất cả mã QR đều nguy hiểm."
+        ],
+        "table": {
+          "caption": "Kiểm tra một lời mời tài chính",
+          "headers": [
+            "Dấu hiệu",
+            "Câu hỏi kiểm tra",
+            "Hành động"
+          ],
+          "rows": [
+            [
+              "Ưu đãi bất thường",
+              "Có thông báo chính thức không?",
+              "Tìm trên kênh chính thức"
+            ],
+            [
+              "Mã QR lạ",
+              "Đích đến có đáng tin không?",
+              "Không cung cấp dữ liệu"
+            ],
+            [
+              "Yêu cầu OTP",
+              "Vì sao cần xác thực?",
+              "Dừng tương tác"
+            ],
+            [
+              "Thúc giục chuyển tiền",
+              "Đã xác minh tổ chức chưa?",
+              "Không chuyển khi chưa rõ"
+            ]
+          ],
+          "note": "Tình huống minh họa nhận diện rủi ro; không phải danh sách đầy đủ mọi thủ đoạn."
+        }
+      },
+      {
+        "heading": "Nếu đã quét hoặc lỡ cung cấp thông tin",
+        "paragraphs": [
+          "Chỉ mở trang không đồng nghĩa tài khoản đã mất tiền, nhưng nếu trang yêu cầu tải ứng dụng hoặc nhập dữ liệu, hãy thoát và không tiếp tục. Nếu đã đưa mật khẩu, OTP, thông tin thẻ hoặc chuyển tiền, dùng thiết bị đáng tin cậy để liên hệ ngay ngân hàng, khóa/bảo vệ tài khoản theo hướng dẫn và kiểm tra giao dịch.",
+          "Lưu đường dẫn, thời điểm, ảnh chụp thông báo và thông tin giao dịch cần thiết để báo cáo. Không chia sẻ mã bảo mật hoặc dữ liệu thẻ khi nhờ người khác kiểm tra. Nếu có dấu hiệu bị lừa, có thể báo cơ quan có thẩm quyền và phối hợp với ngân hàng."
+        ],
+        "callout": "Không làm theo lời hứa hoàn tiền yêu cầu chuyển thêm phí hoặc cung cấp OTP."
+      },
+      {
+        "heading": "Nếu đã nhập thông tin",
+        "paragraphs": [
+          "Ngừng tương tác với trang nghi vấn. Liên hệ ngân hàng qua kênh chính thức để khóa hoặc bảo vệ tài khoản, kiểm tra giao dịch và làm theo hướng dẫn. Giữ lại thông tin sự việc để hỗ trợ báo cáo."
+        ]
+      }
+    ],
+    "image": "assets/images/articles/canh-bao-qr-gia-mao.svg",
+    "imageAlt": "Minh họa UNIFIN: Cẩn thận với mã QR trên poster ưu đãi tài chính",
+    "readMinutes": 4,
+    "sources": [
+      {
+        "label": "Vietcombank – Cảnh báo ấn phẩm giả mạo ngày 31/03/2026",
+        "url": "https://www.vietcombank.com.vn/vi-VN/Trang-thong-tin-dien-tu/Articles/2026/03/31/20260330_CBRR-gia-mao-chuong-trinh-lai-suat-cua-VCB"
+      },
+      {
+        "label": "FTC – Rủi ro đường dẫn ẩn trong QR",
+        "url": "https://consumer.ftc.gov/consumer-alerts/2023/12/scammers-hide-harmful-links-qr-codes-steal-your-information"
+      }
+    ],
+    "cta": {
+      "label": "Thử nhận diện tình huống",
+      "href": "activities.html#financeQuiz"
+    },
+    "illustration": "UNIFIN — minh họa biên soạn riêng",
+    "takeaways": [
+      "Mã QR có thể dẫn tới một địa chỉ khác với thương hiệu xuất hiện trên poster.",
+      "Không nhập mật khẩu, OTP hay thông tin thẻ khi chưa xác minh độc lập.",
+      "Nếu đã nhập dữ liệu hoặc chuyển tiền, báo tổ chức tài chính ngay qua kênh chính thức."
+    ],
+    "faq": [
+      {
+        "question": "Có cần hoảng nếu chỉ mới quét mã không?",
+        "answer": "Không. Dừng tương tác, xem bạn đã cung cấp gì và thực hiện biện pháp bảo vệ phù hợp."
+      },
+      {
+        "question": "Có thể tin mã QR vì poster do bạn bè gửi không?",
+        "answer": "Không nhất thiết. Bạn bè có thể chuyển tiếp nội dung chưa xác minh."
+      }
+    ],
+    "author": "Ban biên tập UNIFIN",
+    "reviewed": "2026-12-02"
+  },
+  {
+    "id": "xu-ly-tin-nhan-lua-dao",
+    "category": "An toàn số",
+    "title": "Nhận tin nhắn lạ về tài khoản: Nên xử lý như thế nào?",
+    "summary": "Một quy trình kiểm tra đơn giản giúp giảm rủi ro trước đường dẫn giả mạo.",
+    "intro": "Tin nhắn thông báo tài khoản bị khóa, khoản thanh toán bất thường hoặc quà tặng có thể khiến người nhận phản ứng vội. Kẻ gian thường tận dụng cảm giác khẩn cấp để dụ người dùng cung cấp dữ liệu.",
+    "sections": [
+      {
+        "heading": "Dừng trước khi bấm",
+        "paragraphs": [
+          "Không mở đường dẫn hoặc tệp đính kèm không mong đợi. Đừng lấy số điện thoại trong tin nhắn làm căn cứ duy nhất. Nếu thật sự có vấn đề tài khoản, hãy kiểm tra bằng ứng dụng hoặc kênh chính thức độc lập."
+        ]
+      },
+      {
+        "heading": "Xác minh bằng kênh quen thuộc",
+        "paragraphs": [
+          "So sánh thông báo với lịch sử giao dịch trong ứng dụng. Nếu chưa rõ, gọi số hỗ trợ chính thức mà bạn đã xác minh. Không gửi mật khẩu, mã xác thực hoặc ảnh thông tin thẻ cho người liên hệ bất ngờ."
+        ]
+      },
+      {
+        "heading": "Khi thông tin có thể đã bị lộ",
+        "paragraphs": [
+          "Đổi thông tin đăng nhập qua thiết bị và kênh tin cậy, kiểm tra phiên đăng nhập và liên hệ ngân hàng để được hỗ trợ bảo vệ tài khoản. Nếu đã tải tệp đáng ngờ, cập nhật phần mềm bảo mật và quét thiết bị."
+        ]
+      },
+      {
+        "heading": "Tình huống: thông báo tài khoản sắp bị khóa",
+        "paragraphs": [
+          "Bạn nhận một tin nhắn nói tài khoản sẽ bị khóa trong 30 phút và yêu cầu cập nhật thông tin ở một đường dẫn. Kẻ gửi có thể biết một số thông tin cá nhân hoặc dùng tên gần giống thương hiệu thật. Những chi tiết này không thay thế việc xác minh.",
+          "Cách kiểm tra là không bấm link và tự mở ứng dụng đã cài đặt từ nguồn chính thức. Nếu ứng dụng không hiện cảnh báo hoặc bạn vẫn chưa rõ, tự tìm số hỗ trợ trên website chính thức hoặc thông tin hợp đồng; không gọi số do tin nhắn cung cấp."
+        ],
+        "table": {
+          "caption": "Quy trình xử lý theo mức độ",
+          "headers": [
+            "Bạn đã làm gì?",
+            "Việc nên thực hiện ngay"
+          ],
+          "rows": [
+            [
+              "Chưa mở tin nhắn",
+              "Không truy cập link; kiểm tra nguồn chính thức"
+            ],
+            [
+              "Đã mở link, chưa nhập",
+              "Thoát trang; không tải tệp"
+            ],
+            [
+              "Đã nhập mật khẩu/OTP",
+              "Báo ngân hàng và bảo vệ tài khoản ngay"
+            ],
+            [
+              "Đã chuyển tiền",
+              "Liên hệ ngân hàng; lưu chứng cứ và báo cơ quan phù hợp"
+            ],
+            [
+              "Đã cài ứng dụng lạ",
+              "Dừng dùng thiết bị đó cho giao dịch; tìm hỗ trợ bảo mật"
+            ]
+          ],
+          "note": "Hướng dẫn chung, không thay thế chỉ dẫn ứng phó cụ thể của ngân hàng."
+        }
+      },
+      {
+        "heading": "Tạo thói quen để giảm nguy cơ lặp lại",
+        "paragraphs": [
+          "Không sử dụng lại mật khẩu cho email và tài khoản tài chính. Bật xác thực bổ sung nếu có, kiểm tra phiên đăng nhập và thông báo giao dịch. Khi có tệp đính kèm không mong đợi, xác minh người gửi qua một kênh khác trước khi mở.",
+          "Nếu một lần lỡ cung cấp thông tin, ưu tiên ngăn thiệt hại tiếp theo: liên hệ dịch vụ từ thiết bị đáng tin cậy, thay thông tin xác thực và theo dõi tài khoản theo hướng dẫn. Không tự liên lạc với người hứa thu hồi tiền qua mạng xã hội hoặc trả phí để được nhận lại tiền."
+        ],
+        "callout": "Bảo vệ tài khoản và báo sớm quan trọng hơn việc tranh cãi với người gửi tin nhắn."
+      },
+      {
+        "heading": "Tập thói quen bảo mật",
+        "bullets": [
+          "Bật xác thực nhiều yếu tố khi được hỗ trợ.",
+          "Cập nhật ứng dụng và hệ điều hành.",
+          "Theo dõi thông báo giao dịch; báo cáo sự việc qua kênh chính thức."
+        ]
+      }
+    ],
+    "image": "assets/images/articles/xu-ly-tin-nhan-lua-dao.svg",
+    "imageAlt": "Minh họa UNIFIN: Nhận tin nhắn lạ về tài khoản: Nên xử lý như thế nào?",
+    "readMinutes": 4,
+    "sources": [
+      {
+        "label": "Vietcombank – Cảnh báo ấn phẩm lãi suất giả mạo",
+        "url": "https://www.vietcombank.com.vn/vi-VN/Trang-thong-tin-dien-tu/Articles/2026/03/31/20260330_CBRR-gia-mao-chuong-trinh-lai-suat-cua-VCB"
+      },
+      {
+        "label": "FTC – Nhận diện tin nhắn và email giả mạo",
+        "url": "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams"
+      }
+    ],
+    "cta": {
+      "label": "Ôn lại an toàn tài chính số",
+      "href": "activities.html#financeQuiz"
+    },
+    "illustration": "UNIFIN — minh họa biên soạn riêng",
+    "takeaways": [
+      "Tin nhắn tạo áp lực thời gian không chứng minh yêu cầu là thật.",
+      "Kiểm tra thông báo qua ứng dụng và số hỗ trợ chính thức tự tìm.",
+      "Nếu đã cung cấp dữ liệu, liên hệ ngân hàng ngay và giữ chứng cứ."
+    ],
+    "faq": [
+      {
+        "question": "Ngân hàng có thể biết OTP của tôi không?",
+        "answer": "Không chia sẻ OTP với người gọi hoặc nhắn tin; chỉ sử dụng trong luồng xác thực chính thức mà bạn chủ động thực hiện."
+      },
+      {
+        "question": "Tin nhắn báo giao dịch lạ nhưng app không hiện thì sao?",
+        "answer": "Dùng kênh chính thức độc lập để xác minh, không làm theo yêu cầu trong tin nhắn."
+      }
+    ],
+    "author": "Ban biên tập UNIFIN",
+    "reviewed": "2026-12-02"
+  }
+]
