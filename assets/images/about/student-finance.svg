@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="680" viewBox="0 0 700 680" role="img" aria-labelledby="title desc">
+  <title id="title">Góc học tập và hành trình quản lý chi tiêu</title>
+  <desc id="desc">Một bàn làm việc có máy tính xách tay, cuốn sổ ghi ngân sách, bút và cốc nước.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E1F0FC"/><stop offset="1" stop-color="#F7FAFD"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17477F"/><stop offset="1" stop-color="#0C2E63"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="17" stdDeviation="16" flood-color="#255784" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="700" height="680" rx="25" fill="url(#bg)"/>
+  <circle cx="584" cy="129" r="120" fill="#D0E7FA" opacity=".8"/>
+  <circle cx="100" cy="595" r="130" fill="#D9EAF8" opacity=".7"/>
+  <path d="M46 500C190 463 464 492 660 456" fill="none" stroke="#B9D9F3" stroke-width="3" stroke-dasharray="5 12"/>
+  <!-- Desktop surface -->
+  <rect x="54" y="420" width="588" height="155" rx="27" fill="#C6A282" opacity=".18"/>
+  <rect x="44" y="440" width="614" height="135" rx="19" fill="#E6C6A5"/>
+  <path d="M44 498h614v58a19 19 0 0 1-19 19H63a19 19 0 0 1-19-19z" fill="#DDB895"/>
+  <!-- laptop -->
+  <g filter="url(#shadow)">
+    <rect x="80" y="130" width="360" height="274" rx="20" fill="#315F8B"/>
+    <rect x="95" y="145" width="330" height="244" rx="11" fill="url(#screen)"/>
+    <circle cx="260" cy="137" r="3" fill="#A9C7E7"/>
+    <text x="124" y="184" font-size="15" font-family="Arial,sans-serif" fill="#D4E8FC" font-weight="700">Chi tiêu tháng này</text>
+    <rect x="123" y="207" width="118" height="70" rx="10" fill="#275D97"/>
+    <text x="138" y="229" font-size="11" font-family="Arial,sans-serif" fill="#A8C9EB">Còn lại</text>
+    <text x="138" y="256" font-size="21" font-family="Arial,sans-serif" fill="#FFF" font-weight="700">2.4 triệu</text>
+    <rect x="256" y="207" width="137" height="70" rx="10" fill="#275D97"/>
+    <text x="271" y="229" font-size="11" font-family="Arial,sans-serif" fill="#A8C9EB">Mục tiêu</text>
+    <rect x="271" y="242" width="104" height="11" rx="5" fill="#4077AE"/>
+    <rect x="271" y="242" width="69" height="11" rx="5" fill="#F0A941"/>
+    <path d="M126 341l49-22 48 13 52-27 42 6 61-36" fill="none" stroke="#69B5EF" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect x="49" y="404" width="421" height="21" rx="6" fill="#9EBDD7"/>
+    <path d="M49 415h421l-45 19H91z" fill="#7C9DBB"/>
+  </g>
+  <!-- Paper notebook -->
+  <g transform="rotate(10 480 446)" filter="url(#shadow)">
+    <rect x="407" y="337" width="192" height="222" rx="12" fill="#fff"/>
+    <rect x="429" y="356" width="148" height="180" rx="5" fill="#FCFBF5"/>
+    <text x="438" y="383" fill="#335D7A" font-size="17" font-family="Arial,sans-serif" font-weight="700">Kế hoạch</text>
+    <text x="438" y="401" fill="#6E8BA2" font-size="11" font-family="Arial,sans-serif">Của mình, từ hôm nay</text>
+    <line x1="437" y1="427" x2="564" y2="427" stroke="#D7E5F0"/>
+    <line x1="437" y1="459" x2="564" y2="459" stroke="#D7E5F0"/>
+    <line x1="437" y1="491" x2="564" y2="491" stroke="#D7E5F0"/>
+    <path d="m440 414 6 6 11-13m-17 34 6 6 11-13" fill="none" stroke="#29A67C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="467" y="413" width="75" height="7" rx="3.5" fill="#BBD0E2"/>
+    <rect x="467" y="445" width="90" height="7" rx="3.5" fill="#BBD0E2"/>
+    <rect x="437" y="473" width="97" height="7" rx="3.5" fill="#D0DFEB"/>
+    <rect x="437" y="506" width="110" height="7" rx="3.5" fill="#D0DFEB"/>
+    <rect x="407" y="337" width="15" height="222" rx="7" fill="#F0C589"/>
+  </g>
+  <!-- Cup -->
+  <g filter="url(#shadow)">
+    <ellipse cx="596" cy="268" rx="62" ry="17" fill="#AD6A3E" opacity=".15"/>
+    <path d="M547 184h91l-14 81a17 17 0 0 1-17 15h-29a17 17 0 0 1-17-15z" fill="#fff" stroke="#DCE8F3" stroke-width="3"/>
+    <path d="M632 205c24-8 40 12 24 28-6 6-16 7-24 4" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round"/>
+    <ellipse cx="593" cy="184" rx="45" ry="11" fill="#F8FBFF"/>
+    <ellipse cx="593" cy="186" rx="32" ry="6" fill="#B47B51"/>
+    <path d="M574 140c-12-14 15-23 3-37m30 36c-10-14 12-22 4-36" fill="none" stroke="#8FB6D6" stroke-width="4" opacity=".6" stroke-linecap="round"/>
+  </g>
+  <!-- Pencil -->
+  <g transform="rotate(-24 340 512)">
+    <rect x="326" y="451" width="16" height="119" rx="6" fill="#E3A34B"/>
+    <path d="M326 558h16l-8 25z" fill="#E6C29B"/>
+    <path d="m330 572 4 11 4-11" fill="#475262"/>
+    <rect x="326" y="451" width="16" height="16" rx="4" fill="#567FA5"/>
+  </g>
+  <!-- decorative plant -->
+  <path d="M60 353c-12-36 6-73 20-77 17 29 15 48-20 77m12 18c0-53 23-81 40-81 13 36-3 64-40 81" fill="#8DC9AB" opacity=".85"/>
+</svg>
