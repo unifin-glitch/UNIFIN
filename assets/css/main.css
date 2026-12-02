@@ -334,22 +334,12 @@ img, svg, canvas {
 [data-theme="dark"] .breadcrumb-item + .breadcrumb-item::before {
   color: var(--text-muted);
 }
-/* =========================================================
-   TỐI ƯU RESPONSIVE & NÚT BẤM CẢM ỨNG (MỐC M3)
-   ========================================================= */
-
-@media (max-width: 575.98px) {
-  .card {
-    padding: 1rem !important;
-  }
-
-  .hero-section {
-    padding: 40px 15px !important;
-  }
-}
-
-@media (max-width: 991.98px) {
-  .btn, .form-control, .custom-select {
-    min-height: 44px;
-  }
-}
+/* 10. Góc kiến thức và hoạt động - phạm vi riêng, không thay đổi style cũ */
+.unifin-article-card { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+.unifin-article-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md) !important; }
+.unifin-topic-symbol { font-size: 2.7rem; line-height: 1.3; margin-bottom: .5rem; }
+.unifin-article-body { line-height: 1.75; }
+.unifin-article-body p, .unifin-article-body li { color: var(--text-main); }
+.unifin-activity-card { color: var(--text-main); transition: transform .2s ease; }
+.unifin-activity-card:hover { transform: translateY(-3px); color: var(--text-main); }
+[data-theme="dark"] .unifin-activity-card { color: var(--text-main); }
