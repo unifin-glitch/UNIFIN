@@ -1,0 +1,125 @@
+/* Chuyen dong dung chung - nap sau tat ca CSS cua trang. */
+
+/* Cập nhật dữ liệu: giữ thông báo đọc được ngay, chỉ hiện vòng xoay khi tải chậm. */
+.unifin-loading::before {
+  content: "";
+  display: inline-block;
+  box-sizing: border-box;
+  width: .85em;
+  height: .85em;
+  margin-inline-end: .5em;
+  vertical-align: -.05em;
+  border: 2px solid var(--border-color);
+  border-top-color: var(--primary-color);
+  border-radius: 50%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  ::view-transition-old(root),
+  ::view-transition-new(root) { animation-duration: 180ms; }
+
+  .unifin-loading::before {
+    opacity: 0;
+    animation: unifin-loading-spin 800ms linear 180ms infinite;
+  }
+  @keyframes unifin-loading-spin {
+    from { opacity: 1; transform: rotate(0deg); }
+    to { opacity: 1; transform: rotate(360deg); }
+  }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .student-plan-card {
+    transition: border-color .18s ease, box-shadow .18s ease;
+  }
+  .student-plan-card:is(:hover, :focus-within) {
+    border-color: var(--primary-color);
+    box-shadow: var(--shadow-md);
+  }
+
+  .home-editorial .blog-story-image,
+  .about-news .blog-story-image {
+    transition: transform .22s ease;
+  }
+  .home-editorial .blog-story-card:is(:hover, :focus-within) .blog-story-image,
+  .about-news .blog-story-card:is(:hover, :focus-within) .blog-story-image {
+    transform: scale(1.025);
+  }
+}
+
+/* Parallax nhẹ trên ảnh banner trang chủ, dùng timeline cuộn của trình duyệt. */
+@media (min-width: 1024px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: scroll(root block)) and (animation-range: 0px 520px) {
+    .home-wide-banner .home-banner-image {
+      animation: unifin-hero-parallax auto linear both;
+      animation-timeline: scroll(root block);
+      animation-range: 0px 520px;
+    }
+    @keyframes unifin-hero-parallax {
+      from { transform: translateY(0); }
+      to { transform: translateY(22px); }
+    }
+  }
+}
+
+:root {
+  --unifin-header-offset: 75px;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--unifin-header-offset) + 12px);
+}
+/* Khoang cach da duoc tinh tai html, khong cong hai lan. */
+main [id] { scroll-margin-top: 0; }
+@media (min-width: 1024px) {
+  .blog-reading-aside { top: calc(var(--unifin-header-offset) + 12px); }
+}
+@media (max-width: 1023px) {
+  :root { --unifin-header-offset: 65px; }
+}
+/* Ton trong cai dat giam chuyen dong cua he dieu hanh. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+}
+
+/* Nút cuộn về đầu trang */
+.unifin-back-top {
+  position: fixed;
+  right: 20px;
+  right: max(20px, env(safe-area-inset-right));
+  bottom: 20px;
+  bottom: max(20px, env(safe-area-inset-bottom));
+  z-index: 45;
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 50px;
+  background: #172440;
+  color: #fff;
+  box-shadow: 0 0 0 4px #c52a6b36;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: width .3s ease, background-color .3s ease;
+}
+.unifin-back-top svg, .unifin-back-top span {
+  grid-area: 1 / 1;
+  transition: transform .3s ease, opacity .3s ease;
+}
+.unifin-back-top svg { width: 12px; fill: currentColor; }
+.unifin-back-top span { white-space: nowrap; opacity: 0; transform: translateY(170%); }
+.unifin-back-top:focus-visible,
+.unifin-back-top.is-hovered {
+  width: 140px;
+  background: #a91d57;
+}
+.unifin-back-top:focus-visible svg, .unifin-back-top.is-hovered svg { transform: translateY(-200%); }
+.unifin-back-top:focus-visible span, .unifin-back-top.is-hovered span { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .unifin-back-top, .unifin-back-top svg, .unifin-back-top span { transition: none; }
+}
