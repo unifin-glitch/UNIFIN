@@ -1,158 +1,358 @@
 [
-    {
-        "id": "ST01",
-        "name": "Tiết Kiệm Tích Lũy Sinh Viên",
-        "category": "saving",
-        "interestRate": 6.2,
-        "minAmount": 500000,
-        "term": 12,
-        "badge": "Phổ biến",
-        "shortDesc": "Gửi góp linh hoạt hàng tháng từ 500.000 VNĐ, nhận lãi suất ưu đãi.",
-        "fullDesc": "Sản phẩm thiết kế chuyên biệt cho sinh viên tích lũy từ tiền làm thêm hoặc phí sinh hoạt, không phạt rút trước hạn phần gốc vượt mức.",
-        "features": ["Gửi thêm bất kỳ lúc nào", "Quản lý 100% trên app", "Lãi nhập gốc định kỳ"],
-        "eligibility": "Công dân từ 18 tuổi trở lên, có thẻ sinh viên hợp lệ"
-    },
-    {
-        "id": "ST02",
-        "name": "Tiền Gửi Kỳ Hạn Linh Hoạt",
-        "category": "saving",
-        "interestRate": 5.5,
-        "minAmount": 2000000,
-        "term": 6,
-        "badge": "Linh hoạt",
-        "shortDesc": "Kỳ hạn ngắn trong 6 tháng giúp tối ưu dòng tiền nhàn rỗi ngắn hạn.",
-        "fullDesc": "Phù hợp cho các kế hoạch tài chính ngắn ngày như học phí kỳ sau hoặc mua sắm thiết bị học tập.",
-        "features": ["Bảo toàn vốn tối đa", "Tất toán online 24/7", "Chuyển nhượng sổ tiết kiệm"],
-        "eligibility": "Mọi công dân Việt Nam đủ 18 tuổi"
-    },
-    {
-        "id": "ST03",
-        "name": "Tiết Kiệm Mục Tiêu UniGoal",
-        "category": "saving",
-        "interestRate": 6.8,
-        "minAmount": 10000000,
-        "term": 24,
-        "badge": "Lãi suất cao",
-        "shortDesc": "Khóa tài chính trong 24 tháng hướng đến mục tiêu tốt nghiệp, khởi nghiệp.",
-        "fullDesc": "Cam kết lãi suất cố định suốt kỳ hạn 2 năm, hỗ trợ lập mục tiêu tài chính độc lập.",
-        "features": ["Cố định lãi suất thị trường", "Tặng gói bảo hiểm học tập", "Báo cáo tiến độ mục tiêu"],
-        "eligibility": "Độ tuổi từ 18 đến 25"
-    },
-    {
-        "id": "LN01",
-        "name": "Vay Thấu Chi Học Phí 0% 30 ngày",
-        "category": "loan",
-        "interestRate": 7.5,
-        "minAmount": 3000000,
-        "term": 12,
-        "badge": "Ưu đãi sinh viên",
-        "shortDesc": "Cấp hạn mức chi tiêu học tập khẩn cấp không tính lãi 30 ngày đầu.",
-        "fullDesc": "Giải pháp giải ngân nhanh vào tài khoản số khi đến đợt nộp học phí tín chỉ, trả nợ linh hoạt.",
-        "features": ["Giải ngân nhanh 15 phút", "Không cần tài sản thế chấp", "Miễn phí duy trì hạn mức"],
-        "eligibility": "Sinh viên đại học/cao đẳng chính quy từ năm thứ 2"
-    },
-    {
-        "id": "LN02",
-        "name": "Tín Dụng Mua Sắm Laptop/Thiết Bị",
-        "category": "loan",
-        "interestRate": 8.9,
-        "minAmount": 10000000,
-        "term": 18,
-        "badge": "Thiết bị học",
-        "shortDesc": "Hỗ trợ mua laptop, máy tính bảng phục vụ học tập công nghệ.",
-        "fullDesc": "Liên kết trực tiếp với các chuỗi bán lẻ công nghệ, trả góp giảm dần theo tháng.",
-        "features": ["Hạn mức lên tới 30 triệu", "Thủ tục CCCD + Thẻ sinh viên", "Không phí tất toán"],
-        "eligibility": "Sinh viên hoặc người mới đi làm dưới 1 năm kinh nghiệm"
-    },
-    {
-        "id": "LN03",
-        "name": "Khoản Vay Đồ Án/ Khởi Nghiệp Trẻ",
-        "category": "loan",
-        "interestRate": 8.0,
-        "minAmount": 20000000,
-        "term": 24,
-        "badge": "Hỗ trợ ý tưởng",
-        "shortDesc": "Nguồn vốn tài trợ hạt giống cho các nhóm sinh viên làm đề tài nghiên cứu.",
-        "fullDesc": "Hỗ trợ chi phí nghiên cứu phát triển phần mềm, sản phẩm khởi nghiệp có đề cương thẩm định.",
-        "features": ["Ân hạn nợ gốc 6 tháng đầu", "Cố vấn kế hoạch tài chính đi kèm", "Xét duyệt theo dự án"],
-        "eligibility": "Nhóm sinh viên có xác nhận của khoa/giảng viên hướng dẫn"
-    },
-    {
-        "id": "CD01",
-        "name": "Thẻ Sinh Viên Tích Hợp GenZ Card",
-        "category": "card",
-        "interestRate": 0.0,
-        "minAmount": 0,
-        "term": 0,
-        "badge": "Miễn phí trọn đời",
-        "shortDesc": "Thẻ thanh toán quốc tế 2 trong 1 tích hợp thẻ sinh viên thông minh.",
-        "fullDesc": "Tích hợp công nghệ chip không tiếp xúc (Contactless), dùng mượn sách thư viện và thanh toán.",
-        "features": ["Hoàn tiền 5% khi mua sách/vé xe buýt", "Miễn phí chuyển khoản", "Rút tiền bằng mã QR"],
-        "eligibility": "Sinh viên đang theo học tại các trường đại học liên kết"
-    },
-    {
-        "id": "CD02",
-        "name": "Thẻ Tín Dụng Step-Up Bắt Đầu",
-        "category": "card",
-        "interestRate": 15.0,
-        "minAmount": 5000000,
-        "term": 0,
-        "badge": "Xây điểm tín dụng",
-        "shortDesc": "Thẻ tín dụng hạn mức vừa phải giúp tạo lập lịch sử tín dụng sạch.",
-        "fullDesc": "Dành riêng cho người trẻ xây dựng điểm số tín dụng cá nhân phục vụ các mục tiêu vay mua xe sau này.",
-        "features": ["45 ngày miễn lãi", "Cảnh báo chi tiêu thông minh", "Tự động trích nợ tối thiểu"],
-        "eligibility": "Thu nhập làm thêm từ 3.000.000 VNĐ/tháng hoặc sổ tiết kiệm bảo chứng"
-    },
-    {
-        "id": "CD03",
-        "name": "Thẻ Du Học/Trao Đổi Sinh Viên",
-        "category": "card",
-        "interestRate": 0.0,
-        "minAmount": 0,
-        "term": 0,
-        "badge": "Đa ngoại tệ",
-        "shortDesc": "Thanh toán quốc tế phí chuyển đổi ngoại tệ chỉ 1%, không phí ẩn.",
-        "fullDesc": "Phù hợp cho các bạn sinh viên chuẩn bị đi trao đổi sinh viên hoặc thi các chứng chỉ quốc tế.",
-        "features": ["Miễn phí thường niên năm đầu", "Tỷ giá ưu đãi sinh viên", "Khóa/mở thẻ tức thì trên app"],
-        "eligibility": "Công dân từ 18 tuổi trở lên có nhu cầu thanh toán quốc tế"
-    },
-    {
-        "id": "DG01",
-        "name": "Tài Khoản Số UniFin Pay",
-        "category": "digital",
-        "interestRate": 0.5,
-        "minAmount": 0,
-        "term": 0,
-        "badge": "Mở online 100%",
-        "shortDesc": "Tài khoản thanh toán định danh điện tử eKYC trong 3 phút.",
-        "fullDesc": "Chọn tài khoản số đẹp theo ngày sinh, số điện thoại hoàn toàn miễn phí.",
-        "features": ["Tự động phân loại chi tiêu", "Chuyển tiền nhanh Napas247", "Bảo mật sinh trắc học FIDO2"],
-        "eligibility": "Công dân có CCCD gắn chip"
-    },
-    {
-        "id": "DG02",
-        "name": "Ví Quỹ Nhóm UniShare",
-        "category": "digital",
-        "interestRate": 1.0,
-        "minAmount": 0,
-        "term": 0,
-        "badge": "Quản lý nhóm",
-        "shortDesc": "Tài khoản chung cho lớp học, nhóm đồ án minh bạch thu chi.",
-        "fullDesc": "Tính năng công khai hóa đơn, biểu quyết rút tiền đa chữ ký số điện tử.",
-        "features": ["Sao kê tự động gửi qua mail", "Chia hóa đơn thông minh", "Nhiều người đồng quản lý"],
-        "eligibility": "Chủ tài khoản UniFin Pay tạo và mời thành viên"
-    },
-    {
-        "id": "DG03",
-        "name": "Chứng Chỉ Quỹ Đầu Tư Micro-Fin",
-        "category": "digital",
-        "interestRate": 9.5,
-        "minAmount": 50000,
-        "term": 12,
-        "badge": "Đầu tư nhỏ",
-        "shortDesc": "Tập đầu tư chứng chỉ quỹ an toàn chỉ từ 50.000 VNĐ.",
-        "fullDesc": "Mô phỏng mô hình Robo-Advisor giúp sinh viên làm quen với danh mục đầu tư tài chính.",
-        "features": ["Quản lý bởi quỹ đầu tư uy tín", "Mua bán trực tuyến", "Thống kê danh mục trực quan"],
-        "eligibility": "Người dùng đã xác thực tài khoản UniFin"
+  {
+    "id": "quy-du-phong",
+    "name": "Quỹ dự phòng",
+    "category": "tiet-kiem",
+    "categoryLabel": "Tiết kiệm",
+    "months": 3,
+    "fee": 0,
+    "amount": 200000,
+    "summary": "Tách một khoản nhỏ mỗi tháng để dành cho chi phí bất ngờ.",
+    "benefit": "Biết mỗi tháng cần dành bao nhiêu và theo dõi tiến độ bằng một mục tiêu cụ thể.",
+    "conditions": "Chuẩn bị số tiền mục tiêu, số tiền đã có và thời gian còn lại.",
+    "image": "assets/images/editorial/tiet-kiem.webp",
+    "featured": true,
+    "faq": [
+      {
+        "question": "Nếu đổi thời hạn thì sao?",
+        "answer": "Rút ngắn thời hạn sẽ làm số tiền cần góp mỗi tháng tăng nếu mục tiêu và số tiền đã có giữ nguyên."
+      },
+      {
+        "question": "Có cần dùng thông tin tài chính thật không?",
+        "answer": "Bạn chỉ cần nhập dữ liệu giả định khi thực hành hoặc dùng biểu mẫu tư vấn mô phỏng."
+      }
+    ],
+    "scenario": "Bạn đi học bằng xe máy và muốn có khoản riêng để sửa xe hoặc xử lý một chi phí bất ngờ.",
+    "example": {
+      "amount": 1200000,
+      "other": 300000,
+      "months": 3
     }
+  },
+  {
+    "id": "hoc-phi",
+    "name": "Tiết kiệm học phí",
+    "category": "tiet-kiem",
+    "categoryLabel": "Tiết kiệm",
+    "months": 6,
+    "fee": 0,
+    "amount": 500000,
+    "summary": "Chia số tiền học phí còn thiếu thành các khoản góp đều.",
+    "benefit": "Biết mỗi tháng cần dành bao nhiêu và theo dõi tiến độ bằng một mục tiêu cụ thể.",
+    "conditions": "Chuẩn bị số tiền mục tiêu, số tiền đã có và thời gian còn lại.",
+    "image": "assets/images/editorial/tin-tuc-hero.webp",
+    "featured": false,
+    "faq": [
+      {
+        "question": "Nếu đổi thời hạn thì sao?",
+        "answer": "Rút ngắn thời hạn sẽ làm số tiền cần góp mỗi tháng tăng nếu mục tiêu và số tiền đã có giữ nguyên."
+      },
+      {
+        "question": "Có cần dùng thông tin tài chính thật không?",
+        "answer": "Bạn chỉ cần nhập dữ liệu giả định khi thực hành hoặc dùng biểu mẫu tư vấn mô phỏng."
+      }
+    ],
+    "scenario": "Học kỳ tới bạn dự kiến đóng 6 triệu đồng. Bạn đã để dành 1,5 triệu đồng và còn 6 tháng để chuẩn bị.",
+    "example": {
+      "amount": 6000000,
+      "other": 1500000,
+      "months": 6
+    }
+  },
+  {
+    "id": "mua-laptop",
+    "name": "Tiết kiệm mua laptop",
+    "category": "tiet-kiem",
+    "categoryLabel": "Tiết kiệm",
+    "months": 12,
+    "fee": 0,
+    "amount": 300000,
+    "summary": "Ước tính số tiền cần để dành để mua thiết bị học tập.",
+    "benefit": "Biết mỗi tháng cần dành bao nhiêu và theo dõi tiến độ bằng một mục tiêu cụ thể.",
+    "conditions": "Chuẩn bị số tiền mục tiêu, số tiền đã có và thời gian còn lại.",
+    "image": "assets/images/editorial/tin-cong-cu.webp",
+    "featured": false,
+    "faq": [
+      {
+        "question": "Nếu đổi thời hạn thì sao?",
+        "answer": "Rút ngắn thời hạn sẽ làm số tiền cần góp mỗi tháng tăng nếu mục tiêu và số tiền đã có giữ nguyên."
+      },
+      {
+        "question": "Có cần dùng thông tin tài chính thật không?",
+        "answer": "Bạn chỉ cần nhập dữ liệu giả định khi thực hành hoặc dùng biểu mẫu tư vấn mô phỏng."
+      }
+    ],
+    "scenario": "Máy hiện tại vẫn dùng được đến cuối năm. Bạn muốn chuẩn bị tiền mua laptop vừa đủ cho việc học và đã có một phần ngân sách.",
+    "example": {
+      "amount": 9000000,
+      "other": 3000000,
+      "months": 12
+    }
+  },
+  {
+    "id": "tiet-kiem-dinh-ky",
+    "name": "Tiết kiệm định kỳ",
+    "category": "tiet-kiem",
+    "categoryLabel": "Tiết kiệm",
+    "months": 12,
+    "fee": 0,
+    "amount": 100000,
+    "summary": "Thử xây thói quen góp một khoản cố định mỗi tháng.",
+    "benefit": "Biết mỗi tháng cần dành bao nhiêu và theo dõi tiến độ bằng một mục tiêu cụ thể.",
+    "conditions": "Chuẩn bị số tiền mục tiêu, số tiền đã có và thời gian còn lại.",
+    "image": "assets/images/editorial/hero.webp",
+    "featured": false,
+    "faq": [
+      {
+        "question": "Nếu đổi thời hạn thì sao?",
+        "answer": "Rút ngắn thời hạn sẽ làm số tiền cần góp mỗi tháng tăng nếu mục tiêu và số tiền đã có giữ nguyên."
+      },
+      {
+        "question": "Có cần dùng thông tin tài chính thật không?",
+        "answer": "Bạn chỉ cần nhập dữ liệu giả định khi thực hành hoặc dùng biểu mẫu tư vấn mô phỏng."
+      }
+    ],
+    "scenario": "Bạn muốn để dành đều đặn từ tiền làm thêm để có 1,2 triệu đồng sau một năm.",
+    "example": {
+      "amount": 1200000,
+      "other": 0,
+      "months": 12
+    }
+  },
+  {
+    "id": "vay-giao-trinh",
+    "name": "Mô phỏng vay mua giáo trình",
+    "category": "vay",
+    "categoryLabel": "Khoản vay",
+    "months": 6,
+    "fee": 15000,
+    "amount": 1000000,
+    "summary": "Ước tính lịch trả cho khoản chi sách và tài liệu.",
+    "benefit": "Hiểu cách dư nợ, kỳ hạn và phí ảnh hưởng đến tổng chi phí.",
+    "conditions": "Nhập số tiền, kỳ hạn và mức lãi suất giả định vào công cụ tính khoản vay.",
+    "image": "assets/images/editorial/tin-hoat-dong.webp",
+    "featured": true,
+    "faq": [
+      {
+        "question": "Phí trong ví dụ có nằm trong kết quả Calculator không?",
+        "answer": "Biểu đồ và lịch trả nợ minh họa gốc và lãi. Khoản phí giả định trong danh mục được xem riêng."
+      },
+      {
+        "question": "Có cần dùng thông tin tài chính thật không?",
+        "answer": "Bạn chỉ cần nhập dữ liệu giả định khi thực hành hoặc dùng biểu mẫu tư vấn mô phỏng."
+      }
+    ],
+    "scenario": "Bạn cần mua giáo trình cho đầu kỳ. Dùng ví dụ này để xem một khoản vay nhỏ sẽ làm thay đổi ngân sách hằng tháng thế nào.",
+    "example": {
+      "amount": 1000000,
+      "other": 12,
+      "months": 6
+    }
+  },
+  {
+    "id": "vay-thiet-bi",
+    "name": "Mô phỏng vay mua thiết bị",
+    "category": "vay",
+    "categoryLabel": "Khoản vay",
+    "months": 12,
+    "fee": 25000,
+    "amount": 5000000,
+    "summary": "Xem tác động của kỳ hạn và lãi suất đến tổng phải trả.",
+    "benefit": "Hiểu cách dư nợ, kỳ hạn và phí ảnh hưởng đến tổng chi phí.",
+    "conditions": "Nhập số tiền, kỳ hạn và mức lãi suất giả định vào công cụ tính khoản vay.",
+    "image": "assets/images/editorial/lai-vay.webp",
+    "featured": false,
+    "faq": [
+      {
+        "question": "Phí trong ví dụ có nằm trong kết quả Calculator không?",
+        "answer": "Biểu đồ và lịch trả nợ minh họa gốc và lãi. Khoản phí giả định trong danh mục được xem riêng."
+      },
+      {
+        "question": "Có cần dùng thông tin tài chính thật không?",
+        "answer": "Bạn chỉ cần nhập dữ liệu giả định khi thực hành hoặc dùng biểu mẫu tư vấn mô phỏng."
+      }
+    ],
+    "scenario": "Laptop hỏng giữa kỳ và bạn cần thiết bị để học. Thử thay đổi kỳ hạn để xem khoản trả kỳ đầu và tổng tiền thay đổi ra sao.",
+    "example": {
+      "amount": 5000000,
+      "other": 12,
+      "months": 12
+    }
+  },
+  {
+    "id": "vay-hoc-phi",
+    "name": "Mô phỏng vay học phí",
+    "category": "vay",
+    "categoryLabel": "Khoản vay",
+    "months": 18,
+    "fee": 30000,
+    "amount": 8000000,
+    "summary": "Tìm hiểu cách khoản trả tháng thay đổi khi dư nợ giảm.",
+    "benefit": "Hiểu cách dư nợ, kỳ hạn và phí ảnh hưởng đến tổng chi phí.",
+    "conditions": "Nhập số tiền, kỳ hạn và mức lãi suất giả định vào công cụ tính khoản vay.",
+    "image": "assets/images/articles/hoc-phi-hoc-ky-toi.svg",
+    "featured": false,
+    "faq": [
+      {
+        "question": "Phí trong ví dụ có nằm trong kết quả Calculator không?",
+        "answer": "Biểu đồ và lịch trả nợ minh họa gốc và lãi. Khoản phí giả định trong danh mục được xem riêng."
+      },
+      {
+        "question": "Có cần dùng thông tin tài chính thật không?",
+        "answer": "Bạn chỉ cần nhập dữ liệu giả định khi thực hành hoặc dùng biểu mẫu tư vấn mô phỏng."
+      }
+    ],
+    "scenario": "Sắp đến hạn đóng học phí và bạn đang so sánh các phương án bù khoản thiếu. Dùng số giả định để thấy phần lãi và phí trong tổng chi.",
+    "example": {
+      "amount": 8000000,
+      "other": 12,
+      "months": 18
+    }
+  },
+  {
+    "id": "vay-hoc-nghe",
+    "name": "Mô phỏng vay chi phí học nghề",
+    "category": "vay",
+    "categoryLabel": "Khoản vay",
+    "months": 24,
+    "fee": 50000,
+    "amount": 12000000,
+    "summary": "So sánh tiền gốc, tiền lãi và phí giả định trong một ví dụ dài hạn.",
+    "benefit": "Hiểu cách dư nợ, kỳ hạn và phí ảnh hưởng đến tổng chi phí.",
+    "conditions": "Nhập số tiền, kỳ hạn và mức lãi suất giả định vào công cụ tính khoản vay.",
+    "image": "assets/images/editorial/ke-hoach-tra-no.webp",
+    "featured": false,
+    "faq": [
+      {
+        "question": "Phí trong ví dụ có nằm trong kết quả Calculator không?",
+        "answer": "Biểu đồ và lịch trả nợ minh họa gốc và lãi. Khoản phí giả định trong danh mục được xem riêng."
+      },
+      {
+        "question": "Có cần dùng thông tin tài chính thật không?",
+        "answer": "Bạn chỉ cần nhập dữ liệu giả định khi thực hành hoặc dùng biểu mẫu tư vấn mô phỏng."
+      }
+    ],
+    "scenario": "Bạn cân nhắc một khóa học nghề và muốn biết một khoản vay dài hơn sẽ ảnh hưởng thế nào đến tiền sinh hoạt.",
+    "example": {
+      "amount": 12000000,
+      "other": 12,
+      "months": 24
+    }
+  },
+  {
+    "id": "tai-khoan-chi-tieu",
+    "name": "Tài khoản chi tiêu",
+    "category": "thanh-toan",
+    "categoryLabel": "Thanh toán số",
+    "months": 0,
+    "fee": 0,
+    "amount": 0,
+    "summary": "Tìm hiểu cách theo dõi tiền vào và tiền ra hằng tháng.",
+    "benefit": "Dễ nhìn thấy giới hạn chi tiêu của từng khoản tiền.",
+    "conditions": "Dùng số dư và các khoản chi giả định để thực hành.",
+    "image": "assets/images/editorial/quan-ly-chi-tieu.webp",
+    "featured": true,
+    "faq": [
+      {
+        "question": "Số dư trong ví dụ có rút hoặc dùng để trả tiền được không?",
+        "answer": "Số dư trên trang chỉ là dữ liệu minh họa để thực hành quản lý chi tiêu."
+      },
+      {
+        "question": "Có cần dùng thông tin tài chính thật không?",
+        "answer": "Bạn chỉ cần nhập dữ liệu giả định khi thực hành hoặc dùng biểu mẫu tư vấn mô phỏng."
+      }
+    ],
+    "scenario": "Đầu tháng bạn có 4 triệu đồng và dự tính chi 3,5 triệu đồng. Kiểm tra phần còn lại trước khi đưa ra quyết định chi thêm.",
+    "example": {
+      "amount": 4000000,
+      "other": 3500000
+    }
+  },
+  {
+    "id": "vi-di-lai",
+    "name": "Ví chi phí đi lại",
+    "category": "thanh-toan",
+    "categoryLabel": "Thanh toán số",
+    "months": 0,
+    "fee": 0,
+    "amount": 100000,
+    "summary": "Tạo một hạn mức mẫu cho tiền xe và các chuyến đi.",
+    "benefit": "Dễ nhìn thấy giới hạn chi tiêu của từng khoản tiền.",
+    "conditions": "Dùng số dư và các khoản chi giả định để thực hành.",
+    "image": "assets/images/editorial/an-toan-so.webp",
+    "featured": false,
+    "faq": [
+      {
+        "question": "Số dư trong ví dụ có rút hoặc dùng để trả tiền được không?",
+        "answer": "Số dư trên trang chỉ là dữ liệu minh họa để thực hành quản lý chi tiêu."
+      },
+      {
+        "question": "Có cần dùng thông tin tài chính thật không?",
+        "answer": "Bạn chỉ cần nhập dữ liệu giả định khi thực hành hoặc dùng biểu mẫu tư vấn mô phỏng."
+      }
+    ],
+    "scenario": "Bạn đã tách 300 nghìn đồng cho xe buýt và gửi xe tháng này. Kiểm tra ngân sách sau khoản chi đi lại dự kiến.",
+    "example": {
+      "amount": 300000,
+      "other": 240000
+    }
+  },
+  {
+    "id": "vi-hoc-tap",
+    "name": "Ví chi phí học tập",
+    "category": "thanh-toan",
+    "categoryLabel": "Thanh toán số",
+    "months": 0,
+    "fee": 10000,
+    "amount": 200000,
+    "summary": "Thử tách tiền sách, in ấn và vật dụng khỏi ngân sách sinh hoạt.",
+    "benefit": "Dễ nhìn thấy giới hạn chi tiêu của từng khoản tiền.",
+    "conditions": "Dùng số dư và các khoản chi giả định để thực hành.",
+    "image": "assets/images/articles/ngan-sach-theo-tuan.svg",
+    "featured": false,
+    "faq": [
+      {
+        "question": "Số dư trong ví dụ có rút hoặc dùng để trả tiền được không?",
+        "answer": "Số dư trên trang chỉ là dữ liệu minh họa để thực hành quản lý chi tiêu."
+      },
+      {
+        "question": "Có cần dùng thông tin tài chính thật không?",
+        "answer": "Bạn chỉ cần nhập dữ liệu giả định khi thực hành hoặc dùng biểu mẫu tư vấn mô phỏng."
+      }
+    ],
+    "scenario": "Bạn có 500 nghìn đồng cho sách, in tài liệu và dụng cụ học tập. Thử tính phần còn lại sau khoản chi và phí giả định.",
+    "example": {
+      "amount": 500000,
+      "other": 350000
+    }
+  },
+  {
+    "id": "the-ghi-no-ao",
+    "name": "Thẻ ghi nợ ảo",
+    "category": "thanh-toan",
+    "categoryLabel": "Thanh toán số",
+    "months": 0,
+    "fee": 20000,
+    "amount": 0,
+    "summary": "Tìm hiểu thanh toán trong phạm vi số dư của một tài khoản giả định.",
+    "benefit": "Dễ nhìn thấy giới hạn chi tiêu của từng khoản tiền.",
+    "conditions": "Dùng số dư và các khoản chi giả định để thực hành.",
+    "image": "assets/images/editorial/the-tin-dung.webp",
+    "featured": false,
+    "faq": [
+      {
+        "question": "Số dư trong ví dụ có rút hoặc dùng để trả tiền được không?",
+        "answer": "Số dư trên trang chỉ là dữ liệu minh họa để thực hành quản lý chi tiêu."
+      },
+      {
+        "question": "Có cần dùng thông tin tài chính thật không?",
+        "answer": "Bạn chỉ cần nhập dữ liệu giả định khi thực hành hoặc dùng biểu mẫu tư vấn mô phỏng."
+      }
+    ],
+    "scenario": "Bạn cân nhắc một giao dịch trực tuyến. Nhập số dư và số tiền chi để xem khoản thanh toán có vượt số dư hay không.",
+    "example": {
+      "amount": 400000,
+      "other": 330000
+    }
+  }
 ]
