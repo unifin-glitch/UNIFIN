@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="630" viewBox="0 0 700 630" role="img" aria-labelledby="title desc">
+  <title id="title">Từ câu hỏi nhỏ đến kế hoạch tài chính rõ ràng</title>
+  <desc id="desc">Hình minh họa một bảng theo dõi chi tiêu, điện thoại và các thẻ tiết kiệm, khoản vay.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#F4F9FF"/></linearGradient>
+    <linearGradient id="phone" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1D5790"/><stop offset="1" stop-color="#0D3268"/></linearGradient>
+    <linearGradient id="graph" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#5BA3EF" stop-opacity=".34"/><stop offset="1" stop-color="#5BA3EF" stop-opacity="0"/></linearGradient>
+    <filter id="shadow" x="-35%" y="-35%" width="170%" height="180%"><feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#265888" flood-opacity=".17"/></filter>
+    <filter id="smallShadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="11" stdDeviation="12" flood-color="#174E84" flood-opacity=".14"/></filter>
+  </defs>
+  <circle cx="350" cy="310" r="235" fill="#C9E3FA" opacity=".38"/>
+  <circle cx="594" cy="112" r="20" fill="#FFD79B" opacity=".8"/>
+  <circle cx="94" cy="162" r="11" fill="#82B9EE" opacity=".65"/>
+  <path d="M90 486c107 50 301 81 488-2" fill="none" stroke="#B6D8F6" stroke-width="3" stroke-dasharray="8 16" stroke-linecap="round"/>
+  <!-- Web interface -->
+  <g filter="url(#shadow)">
+    <rect x="78" y="105" width="506" height="377" rx="26" fill="url(#panel)" stroke="#DCEAF7" stroke-width="2"/>
+    <path d="M104 105h454a26 26 0 0 1 26 26v41H78v-41a26 26 0 0 1 26-26Z" fill="#EDF5FC"/>
+    <circle cx="107" cy="139" r="6" fill="#F7AFAF"/><circle cx="127" cy="139" r="6" fill="#F6D090"/><circle cx="147" cy="139" r="6" fill="#81CEB5"/>
+    <rect x="187" y="131" width="175" height="15" rx="7.5" fill="#D7E6F5"/>
+    <text x="112" y="224" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#16416F">Kế hoạch của mình</text>
+    <rect x="111" y="241" width="172" height="84" rx="15" fill="#0E477E"/>
+    <text x="128" y="265" font-family="Arial,sans-serif" font-size="11" fill="#B6D9FA">Số tiền dự kiến</text>
+    <text x="128" y="298" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#fff">12.000.000₫</text>
+    <rect x="302" y="241" width="245" height="84" rx="15" fill="#F0F6FD"/>
+    <text x="322" y="269" font-family="Arial,sans-serif" font-size="11" fill="#6686A9">Mục tiêu tiết kiệm</text>
+    <rect x="322" y="283" width="202" height="11" rx="5.5" fill="#CFE2F7"/>
+    <rect x="322" y="283" width="130" height="11" rx="5.5" fill="#E8A234"/>
+    <text x="322" y="313" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#3E74A4">64% mục tiêu</text>
+    <line x1="112" x2="548" y1="352" y2="352" stroke="#E3EDF7"/>
+    <text x="113" y="381" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#2B5F91">Dòng tiền qua các tháng</text>
+    <path d="M130 445L182 424L239 438L292 406L347 417L399 385L466 393L523 365V465H130Z" fill="url(#graph)"/>
+    <path d="M130 445L182 424L239 438L292 406L347 417L399 385L466 393L523 365" fill="none" stroke="#297FCA" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="292" cy="406" r="6" fill="#fff" stroke="#297FCA" stroke-width="3"/>
+    <circle cx="399" cy="385" r="6" fill="#fff" stroke="#297FCA" stroke-width="3"/>
+    <circle cx="523" cy="365" r="6" fill="#fff" stroke="#297FCA" stroke-width="3"/>
+  </g>
+  <!-- savings mini card -->
+  <g filter="url(#smallShadow)">
+    <rect x="25" y="310" width="145" height="103" rx="17" fill="#fff" stroke="#DBEAF6"/>
+    <circle cx="59" cy="344" r="18" fill="#E5F7EB"/>
+    <path d="M59 331v26m-8-20h14a5 5 0 0 1 0 10H53a5 5 0 0 0 0 10h15" fill="none" stroke="#26A46D" stroke-width="2.7" stroke-linecap="round"/>
+    <text x="40" y="384" font-size="12" font-family="Arial,sans-serif" font-weight="700" fill="#265578">Tiết kiệm đều</text>
+    <text x="40" y="401" font-size="10" font-family="Arial,sans-serif" fill="#7792AB">Mỗi tháng một chút</text>
+  </g>
+  <!-- floating smartphone -->
+  <g transform="rotate(8 531 416)" filter="url(#shadow)">
+    <rect x="457" y="300" width="152" height="264" rx="28" fill="url(#phone)"/>
+    <rect x="468" y="314" width="130" height="235" rx="19" fill="#FCFEFF"/>
+    <rect x="509" y="321" width="50" height="8" rx="4" fill="#BBD2E8"/>
+    <text x="484" y="361" font-size="12" font-family="Arial,sans-serif" fill="#2F5C89" font-weight="700">Kế hoạch vay</text>
+    <text x="484" y="380" font-size="10" font-family="Arial,sans-serif" fill="#7894AE">Trả theo kỳ hạn</text>
+    <rect x="481" y="399" width="102" height="60" rx="12" fill="#E9F2FC"/>
+    <path d="M492 445l22-17 20 8 14-23 23 14" fill="none" stroke="#2B8AD4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="483" y1="481" x2="581" y2="481" stroke="#E3EDF7" stroke-width="2"/>
+    <rect x="482" y="496" width="68" height="7" rx="3.5" fill="#BDD3E7"/>
+    <rect x="482" y="513" width="49" height="7" rx="3.5" fill="#D2E1EF"/>
+    <circle cx="533" cy="535" r="5" fill="#B9CBDD"/>
+  </g>
+  <!-- golden saving target -->
+  <g filter="url(#smallShadow)">
+    <rect x="422" y="63" width="181" height="66" rx="15" fill="#fff" stroke="#E5EAF2"/>
+    <circle cx="451" cy="95" r="17" fill="#FFF1D9"/>
+    <path d="M451 82v27m-9-18h15a5 5 0 0 1 0 10h-13" fill="none" stroke="#E6A33B" stroke-width="2.6" stroke-linecap="round"/>
+    <text x="478" y="91" font-size="11" font-family="Arial,sans-serif" fill="#7189A1">Bắt đầu nhỏ</text>
+    <text x="478" y="109" font-size="13" font-family="Arial,sans-serif" font-weight="700" fill="#154B80">Hiểu rõ hơn</text>
+  </g>
+</svg>
